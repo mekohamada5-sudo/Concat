@@ -31,7 +31,9 @@ mod preview;
 mod render;
 mod view;
 
-pub use api::{ApiEvents, EditorApi};
+pub use api::{ApiEvents, EditorApi};mod relay;
+pub use relay::{AiLink, RelayEvents, RelayStatus};
+
 pub use preview::Preview;
 
 #[cfg(target_os = "android")]
