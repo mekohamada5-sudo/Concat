@@ -50,14 +50,15 @@ jobs:
           RUN: ${{ inputs.run_id }}
         run: |
           set -euo pipefail
-          gh release delete "$TAG" --yes 2>/dev/null || true
-          gh release create "$TAG" --title "Concat APK ($TAG)" \
+          repo="$GITHUB_REPOSITORY"
+          gh release delete "$TAG" -R "$repo" --yes 2>/dev/null || true
+          gh release create "$TAG" -R "$repo" --title "Concat APK ($TAG)" \
             --notes "Built by the Build for phones workflow, run $RUN: the arm64 APK, and the screenshots the emulator run left behind." \
             out/apk/*.apk
           shopt -s globstar nullglob
           for f in out/smoke-api30/**/screen.png out/smoke-api35/**/screen.png; do
             if [ -f "$f" ]; then
-              gh release upload "$TAG" "$f#$(echo "$f" | sed 's#out/##; s#/#-#g')"
+              gh release upload "$TAG" -R "$repo" "$f#$(echo "$f" | sed 's#out/##; s#/#-#g')"
             fi
           done
-          gh release view "$TAG" --json assets --jq '.assets[] | "\(.name) \(.size)"'
+          gh release view "$TAG" -R "$repo" --json assets --jq '.assets[] | "\(.name) \(.size)"'
