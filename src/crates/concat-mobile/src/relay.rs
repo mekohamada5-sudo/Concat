@@ -31,7 +31,7 @@ pub struct RelayStatus {
 
 /// Where the screen hears about the link changing: connected, dropped, or a
 /// relay it could not reach.
-#[uniffi:export(callback_interface)]
+#[uniffi::export(callback_interface)]
 pub trait RelayEvents: Send + Sync {
     /// Called on the link's own thread, so the screen must hop to its own.
     fn changed(&self, status: RelayStatus);
@@ -64,8 +64,8 @@ impl AiLink {
     }
 
     /// A fresh link token, for "new link". The old one stops working once the
-    /// relay is told to revoke it, which turning the link off and on again
-    /// does not do; a new token is a new link.
+    /// relay is told to revoke it, which a new token does at the relay: it is
+    /// a different link.
     pub fn mint(&self) -> Result<String, MobileError> {
         concat_relay::mint().map_err(|reason| MobileError::Failed { reason })
     }
