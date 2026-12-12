@@ -215,31 +215,19 @@ if [ -n "$export_clip" ]; then
   say "the clip to export"
   files_dir=/sdcard/Android/data/$package/files
   media_dir=/sdcard/Android/media/$package
-  adb shell "rm -f $media_dir/smoke-export.*" < /dev/null > /dev/null 2>&1 || true
-  # The app's own folder when the shell can see it, which it cannot on
-  # every Android: from 11 on, the shell may list Android/data and still not
-  # read into a package's folder, and a folder that cannot be read cannot be
-  # written to either. Then the clip goes into Android/media, where a file
-  # the shell writes belongs to the app.
-  if ! adb shell "[ -d $files_dir ]" < /dev/null; then
-    limit 180 adb shell am start -W -n "$activity" < /dev/null > /dev/null 2>&1 || true
-    for _ in $(seq 1 30); do
-      adb shell "[ -d $files_dir ]" < /dev/null && break
-      sleep 1
-    done
-    adb shell am force-stop "$package" < /dev/null || true
-  fi
-  if adb shell "[ -d $files_dir ]" < /dev/null; then
-    adb shell "rm -rf $files_dir/smoke $files_dir/smoke-export.*" < /dev/null
-    clip_dir=$files_dir
-  else
-    echo "the shell may not read $files_dir; the clip goes into $media_dir"
-    adb shell "mkdir -p $media_dir" < /dev/null || fail "could not make $media_dir"
-    clip_dir=$media_dir
-  fi
   ext=${export_clip##*.}
-  limit 120 adb push "$export_clip" "$clip_dir/smoke-export.$ext" < /dev/null \
-    || fail "could not push $export_clip to $clip_dir"
+  adb shell "rm -f $media_dir/smoke-export.*" < /dev/null > /dev/null 2>&1 || true
+  # Android/media first: a file the shell writes there is the app's to read,
+  # where from Android 11 on the shell may be shut out of Android/data and a
+  # file it does manage to write there is not one the app is given. The app's
+  # own folder is the fallback, for a device that has no media dir.
+  clip_dir=$media_dir
+  adb shell "mkdir -p $media_dir" < /dev/null || fail "could not make $media_dir"
+  if ! adb push "$export_clip" "$media_dir/smoke-export.$ext" < /dev/null 2>&1; then
+    clip_dir=$files_dir
+    adb push "$export_clip" "$files_dir/smoke-export.$ext" < /dev/null \
+      || fail "could not push $export_clip to $media_dir or $files_dir"
+  fi
   adb shell chmod 644 "$clip_dir/smoke-export.$ext" < /dev/null || true
   adb shell ls -l "$clip_dir/smoke-export.$ext" < /dev/null
 fi
