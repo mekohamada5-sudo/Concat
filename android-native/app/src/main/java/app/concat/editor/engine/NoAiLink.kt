@@ -34,8 +34,11 @@ class NoAiLink(context: Context) : AiLinkBridge {
 
     override fun newToken(): String = ""
 
+    override fun mcpUrl(worker: String, token: String): String =
+        "${worker.trimEnd('/').replaceFirst("wss://", "https://")}/v1/mcp/$token"
+
     override fun socketUrl(worker: String, token: String): String =
-        worker.trimEnd('/').replaceFirst("https://", "wss://").replaceFirst("http://", "ws://") + "/app?token=" + token
+        "${worker.trimEnd('/').replaceFirst("https://", "wss://").replaceFirst("http://", "ws://")}/app?token=$token"
 
     override fun qrRows(worker: String, token: String): List<String> = emptyList()
 
