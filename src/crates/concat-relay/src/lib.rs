@@ -393,3 +393,31 @@ mod tests {
         assert!(socket_url("relay.example.com", "nope").is_err());
     }
 }
+
+/// The address an AI's connector is given: `https://<worker>/v1/mcp/<token>`,
+/// the relay's Streamable HTTP endpoint for the Model Context Protocol.
+///
+/// The token is in the path because a connector can paste a URL but cannot
+/// always send a header, and a fragment after `#` never reaches the server.
+pub fn mcp_url(worker: &str, token: &str) -> Result<String, String> {
+    let worker = worker.trim();
+    if worker.is_empty() {
+        return Err("the relay address is empty".to_owned());
+    }
+    let token = token.trim();
+    if !looks_like_token(token) {
+        return Err("that is not a link token".to_owned());
+    }
+    let base = if let Some(rest) = worker.strip_prefix("https://") {
+        format!("https://{rest}")
+    } else if let Some(rest) = worker.strip_prefix("http://") {
+        format!("http://{rest}")
+    } else if let Some(rest) = worker.strip_prefix("wss://") {
+        format!("https://{rest}")
+    } else if let Some(rest) = worker.strip_prefix("ws://") {
+        format!("http://{rest}")
+    } else {
+        format!("https://{worker}")
+    };
+    Ok(format!("{}/v1/mcp/{token}", base.trim_end_matches('/')))
+}
