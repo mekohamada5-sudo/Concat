@@ -33,6 +33,9 @@ class NativeEngineBridge(context: Context) : EngineBridge {
     override val events: SharedFlow<String> = _events
 
     private val api: EditorApi
+    /** Made on first use: the socket is opened when the person turns it on. */
+    override val aiLink: AiLinkBridge by lazy { NativeAiLink(context, api) }
+
 
     /** Held for the process: the phone's text-to-speech stays bound while it lives. */
     private val phoneVoice: AndroidPhoneVoice
