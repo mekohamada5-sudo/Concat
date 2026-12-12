@@ -71,6 +71,8 @@ fun AiLinkSection(link: AiLinkBridge) {
     LaunchedEffect(token, worker) {
         if (token.isNotEmpty()) {
             url = link.socketUrl(worker, token)
+            url = link.mcpUrl(worker, token)
+
             rows = link.qrRows(worker, token)
         }
     }
