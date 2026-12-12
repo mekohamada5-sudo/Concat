@@ -35,7 +35,7 @@ pub trait ApiEvents: Send + Sync {
 /// "Phone voice". The engine calls [`PhoneVoice::say`] on a worker thread,
 /// once per piece of the text, and joins the files.
 
-}
+#[uniffi::export(callback_interface)]
 
 #[uniffi::export(callback_interface)]
 pub trait PhoneVoice: Send + Sync {
