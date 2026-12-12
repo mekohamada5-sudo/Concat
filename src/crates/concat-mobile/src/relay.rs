@@ -31,7 +31,7 @@ pub struct RelayStatus {
 
 /// Where the screen hears about the link changing: connected, dropped, or a
 /// relay it could not reach.
-#[uniffi::export(callback_interface)]
+#[uniffi:export(callback_interface)]
 pub trait RelayEvents: Send + Sync {
     /// Called on the link's own thread, so the screen must hop to its own.
     fn changed(&self, status: RelayStatus);
@@ -64,8 +64,8 @@ impl AiLink {
     }
 
     /// A fresh link token, for "new link". The old one stops working once the
-    /// relay is told to revoke it, which a new token does at the relay: it is
-    /// a different link.
+    /// relay is told to revoke it, which turning the link off and on again
+    /// does not do; a new token is a new link.
     pub fn mint(&self) -> Result<String, MobileError> {
         concat_relay::mint().map_err(|reason| MobileError::Failed { reason })
     }
@@ -76,10 +76,17 @@ impl AiLink {
         concat_relay::socket_url(&worker, &token).map_err(|reason| MobileError::Failed { reason })
     }
 
+    /// The address a connector is given: `https://<relay>/v1/mcp/<token>`,
+    /// which is also what the QR code holds. It is the one the person pastes
+    /// into Claude or ChatGPT; the socket address stays the app's own.
+    pub fn mcp_url(&self, worker: String, token: String) -> Result<String, MobileError> {
+        concat_relay::mcp_url(&worker, &token).map_err(|reason| MobileError::Failed { reason })
+    }
+
     /// The link as a QR code: rows of `0` and `1`, top row first, `1` dark.
     /// Empty when the address cannot be encoded.
     pub fn qr_rows(&self, worker: String, token: String) -> Result<Vec<String>, MobileError> {
-        let url = self.socket_url(worker, token)?;
+        let url = self.mcp_url(worker, token)?;
         Ok(concat_relay::qr_rows(&url))
     }
 
