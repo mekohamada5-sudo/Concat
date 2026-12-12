@@ -74,10 +74,17 @@ class NativeAiLink(context: Context, api: EditorApi) : AiLinkBridge {
         ""
     }
 
+    override fun mcpUrl(worker: String, token: String): String = try {
+        link.mcpUrl(worker, token)
+    } catch (error: Exception) {
+        Log.w(TAG, "the connector's address did not read: ${error.message}")
+        ""
+    }
+
     override fun socketUrl(worker: String, token: String): String = try {
         link.socketUrl(worker, token)
     } catch (error: Exception) {
-        Log.w(TAG, "the link address did not read: ${error.message}")
+        Log.w(TAG, "the link's address did not read: ${error.message}")
         ""
     }
 
