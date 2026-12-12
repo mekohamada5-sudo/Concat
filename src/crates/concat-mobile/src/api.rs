@@ -34,12 +34,7 @@ pub trait ApiEvents: Send + Sync {
 /// The phone's own text-to-speech, as the app hands it over: the read-aloud
 /// "Phone voice". The engine calls [`PhoneVoice::say`] on a worker thread,
 /// once per piece of the text, and joins the files.
-impl EditorApi {
-    /// The API this holds, for the AI link: the same one the screen edits
-    /// through, so an AI's call lands in the project that is open.
-    pub(crate) fn shared(&self) -> Arc<Mutex<Api>> {
-        Arc::clone(&self.api)
-    }
+
 }
 
 #[uniffi::export(callback_interface)]
