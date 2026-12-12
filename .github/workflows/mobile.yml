@@ -436,9 +436,11 @@ jobs:
           disable-animations: true
           script: |
             scripts/ci/smoke-android.sh --out smoke-android --wait 60 apk/Concat-*.apk
-            scripts/ci/smoke-android.sh --out smoke-android/export --no-install --export src/crates/concat-media/fixtures/picture-starts-late.mov apk/Concat-*.apk
             # The settings screen, where the AI link is: the screenshot CI keeps of it.
+            # First, so a later failure still leaves the picture.
             scripts/ci/smoke-android.sh --out smoke-android/settings --no-install --screen settings --wait 20 apk/Concat-*.apk
+            scripts/ci/smoke-android.sh --out smoke-android/export --no-install --export src/crates/concat-media/fixtures/picture-starts-late.mov apk/Concat-*.apk
+
 
       # The log, the screenshot and the rest, pass or fail.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
