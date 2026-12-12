@@ -732,3 +732,11 @@ mod tests {
         assert!(std::fs::metadata(&output).is_ok_and(|file| file.len() > 0));
     }
 }
+
+impl EditorApi {
+    /// The API this holds, for the AI link: the same one the screen edits
+    /// through, so an AI's call lands in the project that is open.
+    pub(crate) fn shared(&self) -> Arc<Mutex<Api>> {
+        Arc::clone(&self.api)
+    }
+}
