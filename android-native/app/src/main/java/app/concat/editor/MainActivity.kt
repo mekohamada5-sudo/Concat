@@ -48,8 +48,9 @@ class MainActivity : ComponentActivity() {
             return
         }
 
-        // The AI link the person left on, on again: it belongs to the process.
-        runCatching { concat.api.engine.aiLink.restore() }
+        // The AI link the person left on, on again: it belongs to the process,
+        // and it is not the first frame's business.
+        concat.scope.launch { runCatching { concat.api.engine.aiLink.restore() } }
         // The screen stays on while the engine runs a job (#695).
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
