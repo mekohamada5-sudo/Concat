@@ -4,7 +4,7 @@
 # the phone build ever runs what it packages.
 #
 #   smoke-android.sh [--out DIR] [--wait SECS] [--ready REGEX] [--no-install]
-#                    [--package NAME] [--export CLIP] APK
+#                    [--package NAME] [--export CLIP] [--screen NAME] APK
 #
 # On whatever device adb talks to (ANDROID_SERIAL picks one of several):
 # waits for it to finish booting; checks the device can run one of the
@@ -69,10 +69,11 @@ ready=""
 install=1
 package=app.concat.editor
 export_clip=""
+screen=""
 wait_given=""
 
 usage() {
-  echo "usage: $0 [--out DIR] [--wait SECS] [--ready REGEX] [--no-install] [--package NAME] [--export CLIP] APK" >&2
+  echo "usage: $0 [--out DIR] [--wait SECS] [--ready REGEX] [--no-install] [--package NAME] [--export CLIP] [--screen NAME] APK" >&2
   exit 2
 }
 
@@ -84,6 +85,7 @@ while [ $# -gt 0 ]; do
     --no-install) install=0; shift ;;
     --package) package=${2:?}; shift 2 ;;
     --export) export_clip=${2:?}; shift 2 ;;
+    --screen) screen=${2:?}; shift 2 ;;
     -h|--help) usage ;;
     --*) usage ;;
     *) break ;;
@@ -214,20 +216,24 @@ if [ -n "$export_clip" ]; then
   files_dir=/sdcard/Android/data/$package/files
   media_dir=/sdcard/Android/media/$package
   adb shell "rm -f $media_dir/smoke-export.*" < /dev/null > /dev/null 2>&1 || true
-  if adb shell "ls /sdcard/Android/data" < /dev/null > /dev/null 2>&1; then
-    if ! adb shell "[ -d $files_dir ]" < /dev/null; then
-      limit 180 adb shell am start -W -n "$activity" < /dev/null > /dev/null 2>&1 || true
-      for _ in $(seq 1 30); do
-        adb shell "[ -d $files_dir ]" < /dev/null && break
-        sleep 1
-      done
-      adb shell am force-stop "$package" < /dev/null || true
-    fi
-    adb shell "[ -d $files_dir ]" < /dev/null || fail "the app never made its files folder, $files_dir"
+  # The app's own folder when the shell can see it, which it cannot on
+  # every Android: from 11 on, the shell may list Android/data and still not
+  # read into a package's folder, and a folder that cannot be read cannot be
+  # written to either. Then the clip goes into Android/media, where a file
+  # the shell writes belongs to the app.
+  if ! adb shell "[ -d $files_dir ]" < /dev/null; then
+    limit 180 adb shell am start -W -n "$activity" < /dev/null > /dev/null 2>&1 || true
+    for _ in $(seq 1 30); do
+      adb shell "[ -d $files_dir ]" < /dev/null && break
+      sleep 1
+    done
+    adb shell am force-stop "$package" < /dev/null || true
+  fi
+  if adb shell "[ -d $files_dir ]" < /dev/null; then
     adb shell "rm -rf $files_dir/smoke $files_dir/smoke-export.*" < /dev/null
     clip_dir=$files_dir
   else
-    echo "the shell may not look into /sdcard/Android/data; the clip goes into $media_dir"
+    echo "the shell may not read $files_dir; the clip goes into $media_dir"
     adb shell "mkdir -p $media_dir" < /dev/null || fail "could not make $media_dir"
     clip_dir=$media_dir
   fi
@@ -248,7 +254,7 @@ adb logcat -G 16M > /dev/null 2>&1 || true
 adb logcat -c || true
 adb logcat -v threadtime > "$logcat_file" 2>&1 &
 logcat_pid=$!
-started=$(limit 180 adb shell am start -W -n "$activity" 2>&1 | tr -d '\r') \
+started=$(limit 180 adb shell am start -W -n "$activity" ${screen:+--es screen "$screen"} 2>&1 | tr -d '\r') \
   || fail "am start did not return within 180s"
 printf '%s\n' "$started"
 grep -q '^Status: ok' <<< "$started" || fail "am start did not report the launch as ok"
