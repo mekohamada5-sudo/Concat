@@ -42,6 +42,9 @@ class MainActivity : ComponentActivity() {
         // For a run driven over adb: --es open <project folder> [--es tool captions|speech]
         val opening = intent.getStringExtra("open")
         val openingTool = intent.getStringExtra("tool")
+        // For a run driven over adb: --es screen settings, which is how the
+        // smoke test photographs the AI link.
+        val openingScreen = intent.getStringExtra("screen")
         val failure = concat.engineFailure
         if (failure != null) {
             setContent { ConcatTheme { EngineFailedScreen(failure) } }
@@ -69,7 +72,7 @@ class MainActivity : ComponentActivity() {
                 var tool by rememberSaveable { mutableStateOf(openingTool) }
                 // A new editor each time a project opens, even the same one again.
                 var session by rememberSaveable { mutableIntStateOf(0) }
-                var settings by rememberSaveable { mutableStateOf(false) }
+                var settings by rememberSaveable { mutableStateOf(openingScreen == "settings") }
                 val path = open
                 if (path == null && settings) {
                     SettingsScreen(onBack = { settings = false })
