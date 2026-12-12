@@ -49,7 +49,11 @@ interface AiLinkBridge {
     /** A fresh token, which replaces the old one: a new link. */
     fun newToken(): String
 
-    /** The address an AI's connector is given, and the QR code holds. */
+    /** The address an AI's connector is given, and the QR code holds: the
+     *  relay's https MCP endpoint, with the token in its path. */
+    fun mcpUrl(worker: String, token: String): String
+
+    /** The app's own socket address. Internal: the screen does not show it. */
     fun socketUrl(worker: String, token: String): String
 
     /** The link as a QR code: rows of "0" and "1", top row first, "1" dark. */
