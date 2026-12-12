@@ -1,5 +1,4 @@
-        // The AI link the person left on, on again: it belongs to the process.
-        runCatching { concat.api.engine.aiLink.restore() }
+
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // SPDX-FileCopyrightText: 2026 Jareer Abdullah
 
@@ -48,7 +47,9 @@ class MainActivity : ComponentActivity() {
             setContent { ConcatTheme { EngineFailedScreen(failure) } }
             return
         }
-        Smoke.run(concat)
+
+        // The AI link the person left on, on again: it belongs to the process.
+        runCatching { concat.api.engine.aiLink.restore() }
         // The screen stays on while the engine runs a job (#695).
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
