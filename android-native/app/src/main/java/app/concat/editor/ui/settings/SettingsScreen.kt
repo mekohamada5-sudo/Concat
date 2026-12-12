@@ -110,7 +110,8 @@ fun SettingsScreen(onBack: () -> Unit, model: SettingsViewModel = viewModel()) {
             Modifier.fillMaxSize().padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            item { Heading(stringResource(R.string.settings_language)) }            item { Heading(stringResource(R.string.aiLink_heading)) }
+            item { Heading(stringResource(R.string.settings_language)) }
+            item { Heading(stringResource(R.string.aiLink_heading)) }
             item { AiLinkSection(model.link) }
 
             item { LanguageRow() }
