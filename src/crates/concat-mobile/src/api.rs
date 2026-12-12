@@ -36,8 +36,6 @@ pub trait ApiEvents: Send + Sync {
 /// once per piece of the text, and joins the files.
 
 #[uniffi::export(callback_interface)]
-
-#[uniffi::export(callback_interface)]
 pub trait PhoneVoice: Send + Sync {
     /// Says `text` into a WAV at `path`, at `rate` times the voice's own
     /// speed, and returns once the file is written: `None`, or why not.
