@@ -1,3 +1,11 @@
+,
+  "aiLink.connected": "Connected: an AI can reach this project",
+  "aiLink.copyLink": "Copy link",
+  "aiLink.heading": "AI link",
+  "aiLink.newLink": "New link",
+  "aiLink.off": "Off",
+  "aiLink.title": "Let an AI edit this project",
+  "aiLink.waiting": "On, waiting for the relay"
 {
   "_": {
     "name": "English"
