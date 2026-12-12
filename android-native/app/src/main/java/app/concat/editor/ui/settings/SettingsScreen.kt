@@ -67,7 +67,9 @@ import kotlinx.coroutines.launch
 
 class SettingsViewModel(application: Application) : AndroidViewModel(application) {
     private val app = application.concat
-    val models = app.models
+    val models = app.models    /** The AI link, as the whole app holds it. */
+    val link = app.api.engine.aiLink
+
     val fake get() = app.api.engine.isFake
     private val _version = MutableStateFlow<VersionInfo?>(null)
     val version: StateFlow<VersionInfo?> = _version
