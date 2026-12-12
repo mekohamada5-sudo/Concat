@@ -1,3 +1,5 @@
+        // The AI link the person left on, on again: it belongs to the process.
+        runCatching { concat.api.engine.aiLink.restore() }
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // SPDX-FileCopyrightText: 2026 Jareer Abdullah
 
