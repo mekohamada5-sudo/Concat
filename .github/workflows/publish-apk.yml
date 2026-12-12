@@ -31,18 +31,12 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/download-artifact@v4
         with:
-          name: smoke-android-api30
-          path: out/smoke-api30
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          name: smoke-android-api35
-          path: out/smoke-api35
+          pattern: smoke-android-*
+          path: out
           run-id: ${{ inputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: What was downloaded
-        run: find out -type f -printf '%p %s bytes\n' | head -60
+        run: find out -type f -printf '%p %s bytes\n' | sort | head -80
       - name: Publish the release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -51,14 +45,20 @@ jobs:
         run: |
           set -euo pipefail
           repo="$GITHUB_REPOSITORY"
-          gh release delete "$TAG" -R "$repo" --yes 2>/dev/null || true
-          gh release create "$TAG" -R "$repo" --title "Concat APK ($TAG)" \
-            --notes "Built by the Build for phones workflow, run $RUN: the arm64 APK, and the screenshots the emulator run left behind." \
-            out/apk/*.apk
+          mkdir -p shots
           shopt -s globstar nullglob
-          for f in out/smoke-api30/**/screen.png out/smoke-api35/**/screen.png; do
-            if [ -f "$f" ]; then
-              gh release upload "$TAG" -R "$repo" "$f#$(echo "$f" | sed 's#out/##; s#/#-#g')"
-            fi
+          # Each artifact unpacks into its own folder, and the folder path
+          # becomes the asset name: two runs both write screen.png, and the
+          # second must not replace the first.
+          for f in out/**/*.png; do
+            [ -f "$f" ] || continue
+            cp "$f" "shots/$(echo "$f" | sed 's#^out/##; s#/#-#g')"
           done
+          ls -l shots
+          if ! gh release view "$TAG" -R "$repo" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$repo" --title "Concat APK ($TAG)" \
+              --notes "Built by the Build for phones workflow, run $RUN: the arm64 APK, and the screenshots the emulator run left behind." \
+              out/apk/*.apk
+          fi
+          gh release upload "$TAG" -R "$repo" shots/*.png --clobber
           gh release view "$TAG" -R "$repo" --json assets --jq '.assets[] | "\(.name) \(.size)"'
