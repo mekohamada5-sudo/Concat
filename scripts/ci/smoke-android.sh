@@ -70,7 +70,8 @@ install=1
 package=app.concat.editor
 export_clip=""
 screen=""
-wait_given=""
+wait_given=""locale=""
+
 
 usage() {
   echo "usage: $0 [--out DIR] [--wait SECS] [--ready REGEX] [--no-install] [--package NAME] [--export CLIP] [--screen NAME] APK" >&2
