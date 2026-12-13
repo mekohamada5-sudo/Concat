@@ -251,7 +251,13 @@ adb shell am force-stop "$package" || true
 adb logcat -G 16M > /dev/null 2>&1 || true
 adb logcat -c || true
 adb logcat -v threadtime > "$logcat_file" 2>&1 &
-logcat_pid=$!
+logcat_pid=$!if [ -n "$locale" ]; then
+  say "the app's language: $locale"
+  # Android 13 and later: the app reads its own language without a reboot.
+  adb shell cmd locale set-app-locales "$package" --locales "$locale" < /dev/null > /dev/null 2>&1 \
+    || note "the device would not take $locale for $package"
+fi
+
 started=$(limit 180 adb shell am start -W -n "$activity" ${screen:+--es screen "$screen"} 2>&1 | tr -d '\r') \
   || fail "am start did not return within 180s"
 printf '%s\n' "$started"
