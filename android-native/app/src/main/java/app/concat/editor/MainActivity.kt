@@ -1,5 +1,3 @@
-        Smoke.run(concat)
-
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // SPDX-FileCopyrightText: 2026 Jareer Abdullah
 
@@ -43,18 +41,12 @@ class MainActivity : ComponentActivity() {
         // For a run driven over adb: --es open <project folder> [--es tool captions|speech]
         val opening = intent.getStringExtra("open")
         val openingTool = intent.getStringExtra("tool")
-        // For a run driven over adb: --es screen settings, which is how the
-        // smoke test photographs the AI link.
-        val openingScreen = intent.getStringExtra("screen")
-
+        val failure = concat.engineFailure
         if (failure != null) {
             setContent { ConcatTheme { EngineFailedScreen(failure) } }
             return
         }
-
-        // The AI link the person left on, on again: it belongs to the process,
-        // and it is not the first frame's business.
-        concat.scope.launch { runCatching { concat.api.engine.aiLink.restore() } }
+        Smoke.run(concat)
         // The screen stays on while the engine runs a job (#695).
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
@@ -73,7 +65,7 @@ class MainActivity : ComponentActivity() {
                 var tool by rememberSaveable { mutableStateOf(openingTool) }
                 // A new editor each time a project opens, even the same one again.
                 var session by rememberSaveable { mutableIntStateOf(0) }
-                var settings by rememberSaveable { mutableStateOf(openingScreen == "settings") }
+                var settings by rememberSaveable { mutableStateOf(false) }
                 val path = open
                 if (path == null && settings) {
                     SettingsScreen(onBack = { settings = false })
