@@ -60,6 +60,5 @@ jobs:
               --notes "Built by the Build for phones workflow, run $RUN: the arm64 APK, and the screenshots the emulator run left behind." \
               out/apk/*.apk
           fi
-          gh release upload "$TAG" -R "$repo" shots/*.png --clobber          gh release upload "$TAG" -R "$repo" out/apk/*.apk --clobber
 
           gh release view "$TAG" -R "$repo" --json assets --jq '.assets[] | "\(.name) \(.size)"'
