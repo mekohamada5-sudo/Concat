@@ -438,7 +438,7 @@ jobs:
             scripts/ci/smoke-android.sh --out smoke-android --wait 60 apk/Concat-*.apk
             # The settings screen, where the AI link is: the screenshot CI keeps of it.
             # First, so a later failure still leaves the picture.
-            scripts/ci/smoke-android.sh --out smoke-android/settings --no-install --screen settings --wait 20 apk/Concat-*.apk
+            scripts/ci/smoke-android.sh --out smoke-android/settings --no-install --screen settings --locale ar-EG --wait 20 apk/Concat-*.apk
             scripts/ci/smoke-android.sh --out smoke-android/export --no-install --export src/crates/concat-media/fixtures/picture-starts-late.mov apk/Concat-*.apk
 
 
