@@ -1,1312 +1,1319 @@
 {
   "_": {
-    "name": "فارسی"
+    "name": "ÙØ§Ø±Ø³Û"
   },
-  "account.account": "حساب",
-  "account.approve": "برای تکمیل ورود، این کد را در مرورگر خود تأیید کنید.",
-  "account.asking": "در حال گرفتن کد از Concat Hub…",
-  "account.copyCode": "کپی کد",
-  "account.denied": "ورود در Concat Hub رد شد.",
-  "account.elsewhere": "در دستگاهی دیگر، {0} را باز کنید و کد را وارد کنید.",
-  "account.expired": "کد پیش از تأیید منقضی شد.",
-  "account.failed": "دسترسی به Concat Hub ممکن نشد. اتصال خود را بررسی کنید یا بعداً دوباره تلاش کنید.",
-  "account.hubPage": "صفحهٔ من در Hub",
-  "account.noBrowser": "مرورگر باز نشد. خودتان صفحه را باز کنید و کد را وارد کنید.",
-  "account.openBrowser": "باز کردن مرورگر",
-  "account.optional": "ورود اختیاری است. همه‌چیز در این رایانه بدون آن هم کار می‌کند.",
-  "account.signIn": "ورود",
-  "account.signInTitle": "ورود به Concat Hub",
-  "account.signOut": "خروج",
-  "account.signedInAs": "وارد شده با نام {0}",
-  "account.signedOut": "خارج شدید",
-  "account.suspended": "این حساب تعلیق شده است.",
-  "account.tryAgain": "تلاش دوباره",
+  "account.account": "Ø­Ø³Ø§Ø¨",
+  "account.approve": "Ø¨Ø±Ø§Û ØªÚ©ÙÛÙ ÙØ±ÙØ¯Ø Ø§ÛÙ Ú©Ø¯ Ø±Ø§ Ø¯Ø± ÙØ±ÙØ±Ú¯Ø± Ø®ÙØ¯ ØªØ£ÛÛØ¯ Ú©ÙÛØ¯.",
+  "account.asking": "Ø¯Ø± Ø­Ø§Ù Ú¯Ø±ÙØªÙ Ú©Ø¯ Ø§Ø² Concat Hubâ¦",
+  "account.copyCode": "Ú©Ù¾Û Ú©Ø¯",
+  "account.denied": "ÙØ±ÙØ¯ Ø¯Ø± Concat Hub Ø±Ø¯ Ø´Ø¯.",
+  "account.elsewhere": "Ø¯Ø± Ø¯Ø³ØªÚ¯Ø§ÙÛ Ø¯ÛÚ¯Ø±Ø {0} Ø±Ø§ Ø¨Ø§Ø² Ú©ÙÛØ¯ Ù Ú©Ø¯ Ø±Ø§ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯.",
+  "account.expired": "Ú©Ø¯ Ù¾ÛØ´ Ø§Ø² ØªØ£ÛÛØ¯ ÙÙÙØ¶Û Ø´Ø¯.",
+  "account.failed": "Ø¯Ø³ØªØ±Ø³Û Ø¨Ù Concat Hub ÙÙÚ©Ù ÙØ´Ø¯. Ø§ØªØµØ§Ù Ø®ÙØ¯ Ø±Ø§ Ø¨Ø±Ø±Ø³Û Ú©ÙÛØ¯ ÛØ§ Ø¨Ø¹Ø¯Ø§Ù Ø¯ÙØ¨Ø§Ø±Ù ØªÙØ§Ø´ Ú©ÙÛØ¯.",
+  "account.hubPage": "ØµÙØ­ÙÙ ÙÙ Ø¯Ø± Hub",
+  "account.noBrowser": "ÙØ±ÙØ±Ú¯Ø± Ø¨Ø§Ø² ÙØ´Ø¯. Ø®ÙØ¯ØªØ§Ù ØµÙØ­Ù Ø±Ø§ Ø¨Ø§Ø² Ú©ÙÛØ¯ Ù Ú©Ø¯ Ø±Ø§ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯.",
+  "account.openBrowser": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù ÙØ±ÙØ±Ú¯Ø±",
+  "account.optional": "ÙØ±ÙØ¯ Ø§Ø®ØªÛØ§Ø±Û Ø§Ø³Øª. ÙÙÙâÚÛØ² Ø¯Ø± Ø§ÛÙ Ø±Ø§ÛØ§ÙÙ Ø¨Ø¯ÙÙ Ø¢Ù ÙÙ Ú©Ø§Ø± ÙÛâÚ©ÙØ¯.",
+  "account.signIn": "ÙØ±ÙØ¯",
+  "account.signInTitle": "ÙØ±ÙØ¯ Ø¨Ù Concat Hub",
+  "account.signOut": "Ø®Ø±ÙØ¬",
+  "account.signedInAs": "ÙØ§Ø±Ø¯ Ø´Ø¯Ù Ø¨Ø§ ÙØ§Ù {0}",
+  "account.signedOut": "Ø®Ø§Ø±Ø¬ Ø´Ø¯ÛØ¯",
+  "account.suspended": "Ø§ÛÙ Ø­Ø³Ø§Ø¨ ØªØ¹ÙÛÙ Ø´Ø¯Ù Ø§Ø³Øª.",
+  "account.tryAgain": "ØªÙØ§Ø´ Ø¯ÙØ¨Ø§Ø±Ù",
+  "aiLink.connected": "Connected: an AI can reach this project",
+  "aiLink.copyLink": "Copy link",
+  "aiLink.heading": "AI link",
+  "aiLink.newLink": "New link",
+  "aiLink.off": "Off",
+  "aiLink.title": "Let an AI edit this project",
+  "aiLink.waiting": "On, waiting for the relay",
   "beats.bpm": "{0} BPM",
-  "beats.cut": "برش روی ضرب‌ها",
-  "beats.cutNote": "کلیپ‌های روی این آهنگ را در هر نشانه برش می‌دهد، در یک مرحله که می‌توانید واگرد کنید.",
-  "beats.listening": "در حال گوش دادن به ضرب…",
-  "beats.marks": "نشانه‌ها",
-  "beats.marksBar": "هر میزان",
-  "beats.marksEvery": "هر ضرب",
-  "beats.marksSecond": "هر ۲ ضرب",
-  "beats.marksZoom": "متناسب با بزرگنمایی",
-  "beats.none": "در این صدا ضربی پیدا نشد.",
-  "beats.nothingToCut": "ابتدا کلیپ‌ها را روی یک ترک بالای آهنگ بگذارید: برش روی ضرب‌ها آن‌ها را برش می‌دهد.",
-  "beats.offNote": "ضرب‌های آهنگ را پیدا می‌کند، روی کلیپ علامت می‌زند و برش‌ها را به آن‌ها می‌چسباند.",
-  "beats.tempoLabel": "تمپو",
-  "beats.title": "ضرب‌ها",
-  "captionStyle.box": "جعبه",
-  "captionStyle.classic": "کلاسیک",
-  "captionStyle.flash": "فلش",
-  "captionStyle.highlight": "برجسته",
-  "captionStyle.karaoke": "کارائوکه",
-  "captionStyle.pop": "پاپ",
-  "captionStyle.subtle": "ملایم",
-  "captions.addCaptions": "افزودن زیرنویس",
-  "captions.addedCaptions": "{0} زیرنویس اضافه شد",
-  "captions.addedCaptionsMissed": "{0} زیرنویس افزوده شد. کلیپ‌هایی که پیاده‌سازی نشدند: {1}",
-  "captions.asTheStyle": "مطابق سبک",
-  "captions.autoDetect": "تشخیص خودکار",
-  "captions.captionList": "فهرست زیرنویس‌ها",
-  "captions.captions": "زیرنویس‌ها",
-  "captions.clipHasNoFile": "این کلیپ هیچ فایلای برای رونویسی ندارد",
-  "captions.clipNoLongerTimeline": "این کلیپ دیگر روی تایم‌لاین نیست",
-  "captions.couldNotReadSubtitles": "خواندن زیرنویس‌ها ممکن نبود: {0}",
-  "captions.couldNotWriteSubtitles": "نوشتن زیرنویس‌ها ممکن نبود: {0}",
-  "captions.downloadTranscriberModelFirst": "ابتدا یک مدل Transcriber را از «تنظیمات › Transcriber» دانلود کنید.",
-  "captions.earlier": "۰٫۱ ثانیه زودتر",
-  "captions.everyClip": "همهٔ کلیپ‌های صدادار",
-  "captions.exportSrt": "خروجی SRT…",
-  "captions.exportedBusiestLane": "{0} زیرنویس در {1} نوشته شد، از لاینی که بیشترین عنوان را دارد. برای نوشتن لاین دیگر، اول یکی از عنوان‌هایش را انتخاب کنید.",
-  "captions.exportedCaptions": "{0} زیرنویس در {1} نوشته شد",
-  "captions.find": "یافتن",
-  "captions.generateCaptions": "ساخت زیرنویس‌ها",
-  "captions.importSrt": "وارد کردن SRT…",
-  "captions.keyword": "کلیدواژه",
-  "captions.language": "زبان",
-  "captions.later": "۰٫۱ ثانیه دیرتر",
-  "captions.listEmpty": "زیرنویس‌ها را از سمت چپ اضافه کنید. هرکدام اینجا نشان داده می‌شود تا همین‌جا اصلاح، زمان‌بندی، تقسیم یا ادغام شود.",
-  "captions.listEmptyTitle": "هنوز زیرنویسی نیست",
-  "captions.loadingTheModel": "در حال بارگذاری مدل",
-  "captions.matchCase": "تطبیق بزرگی و کوچکی حروف",
-  "captions.mergeWithNext": "ادغام با بعدی",
-  "captions.noCaptionsToExport": "هیچ زیرنویسی روی تایم‌لاین برای خروجی گرفتن نیست",
-  "captions.noStylesMatch": "هیچ سبکی مطابقت ندارد",
-  "captions.noSubtitlesInFile": "این فایل هیچ زیرنویسی ندارد",
-  "captions.noVoiceOnTimeline": "هیچ کلیپی در خط زمان صدا ندارد",
-  "captions.nothingMatched": "چیزی پیدا نشد",
-  "captions.nothingSaidClip": "در آن کلیپ چیزی گفته نشده است",
-  "captions.nothingToCaptionYet": "هنوز چیزی برای زیرنویس کردن وجود ندارد",
-  "captions.readingTheSound": "در حال خواندن صدای کلیپ",
-  "captions.replaceAll": "جایگزینی همه",
-  "captions.replaceWith": "جایگزینی با",
-  "captions.replacedCount": "{0} جایگزین شد",
-  "captions.searchStyles": "جستجوی سبک‌ها",
-  "captions.splitAtCursor": "تقسیم در محل مکان‌نما",
-  "captions.splitOneWord": "یک کلمه",
-  "captions.splitShort": "خط کوتاه",
-  "captions.splitTwoLines": "دو خط",
-  "captions.subRipSubtitles": "زیرنویس‌های SubRip",
-  "captions.transcribeClipVoice": "رونویسی صدای دلخواه",
-  "captions.transcribing": "در حال رونویسی",
-  "captions.transcribingClipOf": "در حال پیاده‌سازی کلیپ {0} از {1}",
-  "captions.typeWordsPutScreen": "متنی را که باید روی صفحه نمایش داده شود وارد کنید…",
-  "captions.wholeWord": "کل کلمه",
-  "captions.wordsOnScreen": "کلمات روی صفحه",
-  "clipInspector.add": "افزودن",
-  "clipInspector.analysis": "تحلیل",
-  "clipInspector.audioTrack": "ترک صوتی",
-  "clipInspector.autoColour": "خودکار",
-  "clipInspector.autoRemoval": "حذف خودکار",
-  "clipInspector.autoRemovalKeepsWhat": "حذف خودکار چیزی را که مدل پیدا می‌کند نگه می‌دارد و بقیه را حذف می‌کند؛ مثلاً یک شخص یا سوژه اصلی تصویر. حذف سفارشی از همان ماسک شروع می‌کند و اصلاحاتی را که روی نمایشگر می‌کشید می‌پذیرد: قلم‌موی هوشمند کل چیزی را که لمس می‌کند نگه می‌دارد و پاک‌کن هوشمند آن را حذف می‌کند؛ قلم‌مو و پاک‌کن معمولی دقیقاً همان محدوده‌ای را که می‌کشید تغییر می‌دهند. اعمال نقاشی را تمام می‌کند. کروماکی به‌جای آن پردهٔ سبز یا آبی را حذف می‌کند — که خودش پیدا می‌کند یا با قطره‌چکان از تصویر برمی‌دارید — همراه با سایه‌ها، و رنگ آن را از لبه‌ها پاک می‌کند؛ «View» ماسکی را که می‌سازد نشان می‌دهد.",
-  "clipInspector.background": "پس‌زمینه",
-  "clipInspector.backgroundBlur": "محو",
-  "clipInspector.backgroundImage": "تصویر",
-  "clipInspector.backgroundNone": "هیچ",
-  "clipInspector.blend": "ترکیب",
-  "clipInspector.bringsClipBroadcastLevel": "سطح کلیپ را بدون نیاز به تغییر مداوم Fader به سطح مناسب پخش می‌رساند.",
-  "clipInspector.brush": "قلم‌مو",
-  "clipInspector.canvasHelp": "آنچه کادر را در جایی که این تصویر نمی‌رسد پر می‌کند، مانند نوارهای کنار یک نمای عریض در کادر عمودی. فقط تصاویر شیار اصلی آن را دارند. «اعمال روی همه» پس‌زمینهٔ این کلیپ را به همهٔ تصاویر شیار اصلی می‌دهد.",
-  "clipInspector.chainRunsTopBottom": "زنجیره از بالا به پایین اجرا می‌شود؛ با فلشها ترتیب آن را تغییر دهید. آیکون چشم یک مرحله را غیرفعال می‌کند بدون اینکه مقادیر تنظیم‌شده از بین بروند.",
-  "clipInspector.changePitchWithSpeed": "تغییر Pitch همراه با سرعت",
-  "clipInspector.chromaKey": "کروماکی",
-  "clipInspector.crop": "برش",
-  "clipInspector.customRemoval": "حذف سفارشی",
-  "clipInspector.darken": "تیره‌تر",
-  "clipInspector.effectLibrary": "افکت کتابخانه",
-  "clipInspector.enhanceAfter": "پس از · قدرت {0}%",
-  "clipInspector.enhanceAgain": "بهبود دوباره",
-  "clipInspector.enhanceAuto": "خودکار ({0})",
-  "clipInspector.enhanceBefore": "پیش از · بزرگ‌نمایی ساده",
-  "clipInspector.enhanceCustom": "سفارشی",
-  "clipInspector.enhanceEstimatedTime": "زمان تخمینی",
-  "clipInspector.enhanceExplain": "تصویر را با مدل بهبود بازسازی و بزرگ می‌کند و کلیپ سپس آن نسخه را نشان می‌دهد. برای فعال کردن این بخش تیک بزنید، برای سنجیدن تنظیمات پیش‌نمایش یک فریم را ببینید، سپس «بهبود» را بزنید تا کل فایل در پس‌زمینه پردازش شود. برداشتن تیک دوباره اصل را نشان می‌دهد؛ نسخه نگه داشته می‌شود.",
-  "clipInspector.enhanceFetchingModel": "در حال دانلود مدل…",
-  "clipInspector.enhanceFrames": "فریم‌ها",
-  "clipInspector.enhanceOutputSize": "اندازهٔ خروجی",
-  "clipInspector.enhancePreview": "پیش‌نمایش این فریم",
-  "clipInspector.enhancePreviewAgain": "پیش‌نمایش دوباره",
-  "clipInspector.enhancePreviewing": "در حال اجرای مدل روی میانهٔ فریمِ زیر نشانگر پخش…",
-  "clipInspector.enhanceRun": "بهبود",
-  "clipInspector.enhanceScale": "مقیاس",
-  "clipInspector.enhanceShowingCopy": "نسخهٔ بهبودیافته نمایش داده می‌شود. برای نمایش دوبارهٔ اصل، تیک را بردارید.",
-  "clipInspector.enhanceShowingOriginal": "اصل نمایش داده می‌شود. برای نمایش دوبارهٔ نسخهٔ بهبودیافته تیک بزنید.",
-  "clipInspector.enhanceStrength": "قدرت",
-  "clipInspector.enhanceStrengthExplain": "چه مقدار از کار مدل نگه داشته شود؛ باقی‌اش همان اصل است که به‌سادگی بزرگ شده. مقدار کمتر بافت واقعی بیشتری نگه می‌دارد، پس چهره‌ها کمتر مومی به نظر می‌رسند.",
-  "clipInspector.enhanceTerminate": "توقف",
-  "clipInspector.enhanceTimePerFrame": "زمان هر فریم",
-  "clipInspector.enhanceUpTo2k": "تا 2K",
-  "clipInspector.enhanceVoice": "بهبود صدا",
-  "clipInspector.enhanceWorking": "در حال بهبود فریم به فریم…",
-  "clipInspector.eraser": "پاک‌کن",
-  "clipInspector.exposureStopsRestSigned": "Exposure بر حسب Stop است؛ بقیه تنظیمات درصد مثبت یا منفی نسبت به تصویر اصلی هستند و مقدار 0 یعنی همان تصویر اولیه. برای بازنشانی کردن یک برچسب روی آن دوبار کلیک کنید؛ علامت لوزی مقدار پیچ را در نشانگر پخش به‌صورت کی‌فریم ثبت می‌کند.",
-  "clipInspector.fadeIn": "محو شدن ورودی",
-  "clipInspector.fadeOut": "محو شدن خروجی",
-  "clipInspector.feather": "نرمی لبه",
-  "clipInspector.fetchingTheModel": "در حال دریافت مدل… {0}%",
-  "clipInspector.fill": "پر کردن",
-  "clipInspector.findColour": "پیدا کردن خودکار رنگ",
-  "clipInspector.findingTheSubject": "در حال پیدا کردن سوژه… {0}%",
-  "clipInspector.fit": "جا دادن",
-  "clipInspector.flipHorizontal": "برگرداندن افقی",
-  "clipInspector.flipVertical": "برگرداندن عمودی",
-  "clipInspector.layerTreatsEverythingUnder": "یک Layer تا زمانی که اجرا می‌شود روی همه چیزهای زیر خودش اثر می‌گذارد. برای تغییر محدوده اثر، آن را روی تایم‌لاین، برش کنید.",
-  "clipInspector.liftsSpeechOutMix": "گفتار را در میکس جلوتر می‌آورد؛ کمی Presence و کمی Control.",
-  "clipInspector.lighten": "روشن‌تر",
-  "clipInspector.maxZoom": "حداکثر بزرگنمایی",
-  "clipInspector.measuringShake": "در حال اندازه‌گیری لرزش… {0}%",
-  "clipInspector.moveDown": "انتقال {0} به پایین",
-  "clipInspector.moveUp": "انتقال {0} به بالا",
-  "clipInspector.multiply": "ضرب (Multiply)",
-  "clipInspector.noMatchesThat": "هیچ {0} مطابقی پیدا نشد.",
-  "clipInspector.noStillsInBin": "برای استفاده در اینجا، تصویری را به سبد رسانه وارد کنید.",
-  "clipInspector.normal": "عادی",
-  "clipInspector.normalizeLoudness": "یکنواخت‌سازی بلندی صدا",
-  "clipInspector.notInstalled": "نصب نشده",
-  "clipInspector.nothingFoundKeepPicture": "چیزی برای نگه‌داشتن پیدا نشد، بنابراین تصویر به حالت اصلی نمایش داده می‌شود. سوژه دیگری را امتحان کنید یا از حذف سفارشی استفاده کنید.",
-  "clipInspector.nothingStarredYetHover": "هنوز چیزی ستاره نشده است؛ نشانگر را روی کاشی ببرید و ستاره آن را بزنید.",
-  "clipInspector.object": "شیء",
-  "clipInspector.oneStroke": "1 حرکت",
-  "clipInspector.person": "شخص",
-  "clipInspector.pickColour": "برداشتن رنگ از تصویر",
-  "clipInspector.pickStill": "یک تصویر انتخاب کنید",
-  "clipInspector.rampIn": "Ramp ورودی",
-  "clipInspector.rampOut": "Ramp خروجی",
-  "clipInspector.ramps": "Rampها",
-  "clipInspector.rateReTimesClip": "Rate زمان‌بندی کلیپ را در همان محل تغییر می‌دهد، بنابراین طول تایم‌لاین هم تغییر می‌کند. ابتدا Rate را تنظیم کنید و بعد برش کنید.",
-  "clipInspector.reduceNoise": "کاهش نویز",
-  "clipInspector.remove": "حذف {0}",
-  "clipInspector.removeBackground": "حذف پس‌زمینه",
-  "clipInspector.reversing": "در حال معکوس‌کردن… {0}٪",
-  "clipInspector.scalePositionFractionsOutput": "مقیاس و موقعیت به‌صورت نسبت‌هایی از فریم خروجی محاسبه می‌شوند؛ بنابراین اگر اندازه پروژه تغییر کند، کادربندی کلیپ حفظ می‌شود. همان اعداد همراه با کادر روی نمایشگر جابه‌جا می‌شوند. عرض و ارتفاع یک محور را مستقل از مقیاس می‌کشند و دستگیرههای لبه روی نمایشگر نیز همین کار را انجام می‌دهند.",
-  "clipInspector.screen": "صفحه",
-  "clipInspector.smartBrush": "قلم‌موی هوشمند",
-  "clipInspector.smartEraser": "پاک‌کن هوشمند",
-  "clipInspector.smoothness": "نرمی",
-  "clipInspector.softness": "نرمی",
-  "clipInspector.soundLayerTreatsTheMix": "لایهٔ صدا تا وقتی اجرا می‌شود روی هر چیزی که شنیده می‌شود اثر می‌گذارد. برای تغییر محدوده‌اش، آن را روی خط زمان کوتاه کنید.",
-  "clipInspector.source": "منبع",
-  "clipInspector.stabilize": "لرزش‌گیر",
-  "clipInspector.stabilizeEased": "تا {0}% بزرگ شد. ثابت کردن همهٔ فریم‌ها به {1}% نیاز دارد، پس لرزان‌ترین لحظه‌ها کمتر ثابت می‌شوند؛ برای ثابت کردن کامل، حداکثر بزرگنمایی را بیشتر کنید.",
-  "clipInspector.stabilizeHelp": "لرزش دوربین را حذف می‌کند. لرزش یک بار در پس‌زمینه اندازه‌گیری می‌شود و تا آن زمان کلیپ همان‌طور که فیلم‌برداری شده نمایش داده می‌شود. نرمی تعیین می‌کند چه مقدار از حرکت دوربین نرم شود، حداکثر بزرگنمایی تعیین می‌کند تصویر تا چه اندازه بزرگ شود تا لبه‌های متحرک پنهان شوند، و سه‌پایه کادر را کاملاً ثابت نگه می‌دارد.",
-  "clipInspector.stabilizeZoom": "برای پنهان کردن لبه‌ها تا {0}% بزرگ شد.",
-  "clipInspector.still": "تصویر",
-  "clipInspector.strength": "قدرت",
+  "beats.cut": "Ø¨Ø±Ø´ Ø±ÙÛ Ø¶Ø±Ø¨âÙØ§",
+  "beats.cutNote": "Ú©ÙÛÙ¾âÙØ§Û Ø±ÙÛ Ø§ÛÙ Ø¢ÙÙÚ¯ Ø±Ø§ Ø¯Ø± ÙØ± ÙØ´Ø§ÙÙ Ø¨Ø±Ø´ ÙÛâØ¯ÙØ¯Ø Ø¯Ø± ÛÚ© ÙØ±Ø­ÙÙ Ú©Ù ÙÛâØªÙØ§ÙÛØ¯ ÙØ§Ú¯Ø±Ø¯ Ú©ÙÛØ¯.",
+  "beats.listening": "Ø¯Ø± Ø­Ø§Ù Ú¯ÙØ´ Ø¯Ø§Ø¯Ù Ø¨Ù Ø¶Ø±Ø¨â¦",
+  "beats.marks": "ÙØ´Ø§ÙÙâÙØ§",
+  "beats.marksBar": "ÙØ± ÙÛØ²Ø§Ù",
+  "beats.marksEvery": "ÙØ± Ø¶Ø±Ø¨",
+  "beats.marksSecond": "ÙØ± Û² Ø¶Ø±Ø¨",
+  "beats.marksZoom": "ÙØªÙØ§Ø³Ø¨ Ø¨Ø§ Ø¨Ø²Ø±Ú¯ÙÙØ§ÛÛ",
+  "beats.none": "Ø¯Ø± Ø§ÛÙ ØµØ¯Ø§ Ø¶Ø±Ø¨Û Ù¾ÛØ¯Ø§ ÙØ´Ø¯.",
+  "beats.nothingToCut": "Ø§Ø¨ØªØ¯Ø§ Ú©ÙÛÙ¾âÙØ§ Ø±Ø§ Ø±ÙÛ ÛÚ© ØªØ±Ú© Ø¨Ø§ÙØ§Û Ø¢ÙÙÚ¯ Ø¨Ú¯Ø°Ø§Ø±ÛØ¯: Ø¨Ø±Ø´ Ø±ÙÛ Ø¶Ø±Ø¨âÙØ§ Ø¢ÙâÙØ§ Ø±Ø§ Ø¨Ø±Ø´ ÙÛâØ¯ÙØ¯.",
+  "beats.offNote": "Ø¶Ø±Ø¨âÙØ§Û Ø¢ÙÙÚ¯ Ø±Ø§ Ù¾ÛØ¯Ø§ ÙÛâÚ©ÙØ¯Ø Ø±ÙÛ Ú©ÙÛÙ¾ Ø¹ÙØ§ÙØª ÙÛâØ²ÙØ¯ Ù Ø¨Ø±Ø´âÙØ§ Ø±Ø§ Ø¨Ù Ø¢ÙâÙØ§ ÙÛâÚØ³Ø¨Ø§ÙØ¯.",
+  "beats.tempoLabel": "ØªÙÙ¾Ù",
+  "beats.title": "Ø¶Ø±Ø¨âÙØ§",
+  "captionStyle.box": "Ø¬Ø¹Ø¨Ù",
+  "captionStyle.classic": "Ú©ÙØ§Ø³ÛÚ©",
+  "captionStyle.flash": "ÙÙØ´",
+  "captionStyle.highlight": "Ø¨Ø±Ø¬Ø³ØªÙ",
+  "captionStyle.karaoke": "Ú©Ø§Ø±Ø§Ø¦ÙÚ©Ù",
+  "captionStyle.pop": "Ù¾Ø§Ù¾",
+  "captionStyle.subtle": "ÙÙØ§ÛÙ",
+  "captions.addCaptions": "Ø§ÙØ²ÙØ¯Ù Ø²ÛØ±ÙÙÛØ³",
+  "captions.addedCaptions": "{0} Ø²ÛØ±ÙÙÛØ³ Ø§Ø¶Ø§ÙÙ Ø´Ø¯",
+  "captions.addedCaptionsMissed": "{0} Ø²ÛØ±ÙÙÛØ³ Ø§ÙØ²ÙØ¯Ù Ø´Ø¯. Ú©ÙÛÙ¾âÙØ§ÛÛ Ú©Ù Ù¾ÛØ§Ø¯ÙâØ³Ø§Ø²Û ÙØ´Ø¯ÙØ¯: {1}",
+  "captions.asTheStyle": "ÙØ·Ø§Ø¨Ù Ø³Ø¨Ú©",
+  "captions.autoDetect": "ØªØ´Ø®ÛØµ Ø®ÙØ¯Ú©Ø§Ø±",
+  "captions.captionList": "ÙÙØ±Ø³Øª Ø²ÛØ±ÙÙÛØ³âÙØ§",
+  "captions.captions": "Ø²ÛØ±ÙÙÛØ³âÙØ§",
+  "captions.clipHasNoFile": "Ø§ÛÙ Ú©ÙÛÙ¾ ÙÛÚ ÙØ§ÛÙØ§Û Ø¨Ø±Ø§Û Ø±ÙÙÙÛØ³Û ÙØ¯Ø§Ø±Ø¯",
+  "captions.clipNoLongerTimeline": "Ø§ÛÙ Ú©ÙÛÙ¾ Ø¯ÛÚ¯Ø± Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ ÙÛØ³Øª",
+  "captions.couldNotReadSubtitles": "Ø®ÙØ§ÙØ¯Ù Ø²ÛØ±ÙÙÛØ³âÙØ§ ÙÙÚ©Ù ÙØ¨ÙØ¯: {0}",
+  "captions.couldNotWriteSubtitles": "ÙÙØ´ØªÙ Ø²ÛØ±ÙÙÛØ³âÙØ§ ÙÙÚ©Ù ÙØ¨ÙØ¯: {0}",
+  "captions.downloadTranscriberModelFirst": "Ø§Ø¨ØªØ¯Ø§ ÛÚ© ÙØ¯Ù Transcriber Ø±Ø§ Ø§Ø² Â«ØªÙØ¸ÛÙØ§Øª âº TranscriberÂ» Ø¯Ø§ÙÙÙØ¯ Ú©ÙÛØ¯.",
+  "captions.earlier": "Û°Ù«Û± Ø«Ø§ÙÛÙ Ø²ÙØ¯ØªØ±",
+  "captions.everyClip": "ÙÙÙÙ Ú©ÙÛÙ¾âÙØ§Û ØµØ¯Ø§Ø¯Ø§Ø±",
+  "captions.exportSrt": "Ø®Ø±ÙØ¬Û SRTâ¦",
+  "captions.exportedBusiestLane": "{0} Ø²ÛØ±ÙÙÛØ³ Ø¯Ø± {1} ÙÙØ´ØªÙ Ø´Ø¯Ø Ø§Ø² ÙØ§ÛÙÛ Ú©Ù Ø¨ÛØ´ØªØ±ÛÙ Ø¹ÙÙØ§Ù Ø±Ø§ Ø¯Ø§Ø±Ø¯. Ø¨Ø±Ø§Û ÙÙØ´ØªÙ ÙØ§ÛÙ Ø¯ÛÚ¯Ø±Ø Ø§ÙÙ ÛÚ©Û Ø§Ø² Ø¹ÙÙØ§ÙâÙØ§ÛØ´ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "captions.exportedCaptions": "{0} Ø²ÛØ±ÙÙÛØ³ Ø¯Ø± {1} ÙÙØ´ØªÙ Ø´Ø¯",
+  "captions.find": "ÛØ§ÙØªÙ",
+  "captions.generateCaptions": "Ø³Ø§Ø®Øª Ø²ÛØ±ÙÙÛØ³âÙØ§",
+  "captions.importSrt": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù SRTâ¦",
+  "captions.keyword": "Ú©ÙÛØ¯ÙØ§ÚÙ",
+  "captions.language": "Ø²Ø¨Ø§Ù",
+  "captions.later": "Û°Ù«Û± Ø«Ø§ÙÛÙ Ø¯ÛØ±ØªØ±",
+  "captions.listEmpty": "Ø²ÛØ±ÙÙÛØ³âÙØ§ Ø±Ø§ Ø§Ø² Ø³ÙØª ÚÙ¾ Ø§Ø¶Ø§ÙÙ Ú©ÙÛØ¯. ÙØ±Ú©Ø¯Ø§Ù Ø§ÛÙØ¬Ø§ ÙØ´Ø§Ù Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯ ØªØ§ ÙÙÛÙâØ¬Ø§ Ø§ØµÙØ§Ø­Ø Ø²ÙØ§ÙâØ¨ÙØ¯ÛØ ØªÙØ³ÛÙ ÛØ§ Ø§Ø¯ØºØ§Ù Ø´ÙØ¯.",
+  "captions.listEmptyTitle": "ÙÙÙØ² Ø²ÛØ±ÙÙÛØ³Û ÙÛØ³Øª",
+  "captions.loadingTheModel": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û ÙØ¯Ù",
+  "captions.matchCase": "ØªØ·Ø¨ÛÙ Ø¨Ø²Ø±Ú¯Û Ù Ú©ÙÚÚ©Û Ø­Ø±ÙÙ",
+  "captions.mergeWithNext": "Ø§Ø¯ØºØ§Ù Ø¨Ø§ Ø¨Ø¹Ø¯Û",
+  "captions.noCaptionsToExport": "ÙÛÚ Ø²ÛØ±ÙÙÛØ³Û Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ Ø¨Ø±Ø§Û Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙÛØ³Øª",
+  "captions.noStylesMatch": "ÙÛÚ Ø³Ø¨Ú©Û ÙØ·Ø§Ø¨ÙØª ÙØ¯Ø§Ø±Ø¯",
+  "captions.noSubtitlesInFile": "Ø§ÛÙ ÙØ§ÛÙ ÙÛÚ Ø²ÛØ±ÙÙÛØ³Û ÙØ¯Ø§Ø±Ø¯",
+  "captions.noVoiceOnTimeline": "ÙÛÚ Ú©ÙÛÙ¾Û Ø¯Ø± Ø®Ø· Ø²ÙØ§Ù ØµØ¯Ø§ ÙØ¯Ø§Ø±Ø¯",
+  "captions.nothingMatched": "ÚÛØ²Û Ù¾ÛØ¯Ø§ ÙØ´Ø¯",
+  "captions.nothingSaidClip": "Ø¯Ø± Ø¢Ù Ú©ÙÛÙ¾ ÚÛØ²Û Ú¯ÙØªÙ ÙØ´Ø¯Ù Ø§Ø³Øª",
+  "captions.nothingToCaptionYet": "ÙÙÙØ² ÚÛØ²Û Ø¨Ø±Ø§Û Ø²ÛØ±ÙÙÛØ³ Ú©Ø±Ø¯Ù ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯",
+  "captions.readingTheSound": "Ø¯Ø± Ø­Ø§Ù Ø®ÙØ§ÙØ¯Ù ØµØ¯Ø§Û Ú©ÙÛÙ¾",
+  "captions.replaceAll": "Ø¬Ø§ÛÚ¯Ø²ÛÙÛ ÙÙÙ",
+  "captions.replaceWith": "Ø¬Ø§ÛÚ¯Ø²ÛÙÛ Ø¨Ø§",
+  "captions.replacedCount": "{0} Ø¬Ø§ÛÚ¯Ø²ÛÙ Ø´Ø¯",
+  "captions.searchStyles": "Ø¬Ø³ØªØ¬ÙÛ Ø³Ø¨Ú©âÙØ§",
+  "captions.splitAtCursor": "ØªÙØ³ÛÙ Ø¯Ø± ÙØ­Ù ÙÚ©Ø§ÙâÙÙØ§",
+  "captions.splitOneWord": "ÛÚ© Ú©ÙÙÙ",
+  "captions.splitShort": "Ø®Ø· Ú©ÙØªØ§Ù",
+  "captions.splitTwoLines": "Ø¯Ù Ø®Ø·",
+  "captions.subRipSubtitles": "Ø²ÛØ±ÙÙÛØ³âÙØ§Û SubRip",
+  "captions.transcribeClipVoice": "Ø±ÙÙÙÛØ³Û ØµØ¯Ø§Û Ø¯ÙØ®ÙØ§Ù",
+  "captions.transcribing": "Ø¯Ø± Ø­Ø§Ù Ø±ÙÙÙÛØ³Û",
+  "captions.transcribingClipOf": "Ø¯Ø± Ø­Ø§Ù Ù¾ÛØ§Ø¯ÙâØ³Ø§Ø²Û Ú©ÙÛÙ¾ {0} Ø§Ø² {1}",
+  "captions.typeWordsPutScreen": "ÙØªÙÛ Ø±Ø§ Ú©Ù Ø¨Ø§ÛØ¯ Ø±ÙÛ ØµÙØ­Ù ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù Ø´ÙØ¯ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯â¦",
+  "captions.wholeWord": "Ú©Ù Ú©ÙÙÙ",
+  "captions.wordsOnScreen": "Ú©ÙÙØ§Øª Ø±ÙÛ ØµÙØ­Ù",
+  "clipInspector.add": "Ø§ÙØ²ÙØ¯Ù",
+  "clipInspector.analysis": "ØªØ­ÙÛÙ",
+  "clipInspector.audioTrack": "ØªØ±Ú© ØµÙØªÛ",
+  "clipInspector.autoColour": "Ø®ÙØ¯Ú©Ø§Ø±",
+  "clipInspector.autoRemoval": "Ø­Ø°Ù Ø®ÙØ¯Ú©Ø§Ø±",
+  "clipInspector.autoRemovalKeepsWhat": "Ø­Ø°Ù Ø®ÙØ¯Ú©Ø§Ø± ÚÛØ²Û Ø±Ø§ Ú©Ù ÙØ¯Ù Ù¾ÛØ¯Ø§ ÙÛâÚ©ÙØ¯ ÙÚ¯Ù ÙÛâØ¯Ø§Ø±Ø¯ Ù Ø¨ÙÛÙ Ø±Ø§ Ø­Ø°Ù ÙÛâÚ©ÙØ¯Ø ÙØ«ÙØ§Ù ÛÚ© Ø´Ø®Øµ ÛØ§ Ø³ÙÚÙ Ø§ØµÙÛ ØªØµÙÛØ±. Ø­Ø°Ù Ø³ÙØ§Ø±Ø´Û Ø§Ø² ÙÙØ§Ù ÙØ§Ø³Ú© Ø´Ø±ÙØ¹ ÙÛâÚ©ÙØ¯ Ù Ø§ØµÙØ§Ø­Ø§ØªÛ Ø±Ø§ Ú©Ù Ø±ÙÛ ÙÙØ§ÛØ´Ú¯Ø± ÙÛâÚ©Ø´ÛØ¯ ÙÛâÙ¾Ø°ÛØ±Ø¯: ÙÙÙâÙÙÛ ÙÙØ´ÙÙØ¯ Ú©Ù ÚÛØ²Û Ø±Ø§ Ú©Ù ÙÙØ³ ÙÛâÚ©ÙØ¯ ÙÚ¯Ù ÙÛâØ¯Ø§Ø±Ø¯ Ù Ù¾Ø§Ú©âÚ©Ù ÙÙØ´ÙÙØ¯ Ø¢Ù Ø±Ø§ Ø­Ø°Ù ÙÛâÚ©ÙØ¯Ø ÙÙÙâÙÙ Ù Ù¾Ø§Ú©âÚ©Ù ÙØ¹ÙÙÙÛ Ø¯ÙÛÙØ§Ù ÙÙØ§Ù ÙØ­Ø¯ÙØ¯ÙâØ§Û Ø±Ø§ Ú©Ù ÙÛâÚ©Ø´ÛØ¯ ØªØºÛÛØ± ÙÛâØ¯ÙÙØ¯. Ø§Ø¹ÙØ§Ù ÙÙØ§Ø´Û Ø±Ø§ ØªÙØ§Ù ÙÛâÚ©ÙØ¯. Ú©Ø±ÙÙØ§Ú©Û Ø¨ÙâØ¬Ø§Û Ø¢Ù Ù¾Ø±Ø¯ÙÙ Ø³Ø¨Ø² ÛØ§ Ø¢Ø¨Û Ø±Ø§ Ø­Ø°Ù ÙÛâÚ©ÙØ¯ â Ú©Ù Ø®ÙØ¯Ø´ Ù¾ÛØ¯Ø§ ÙÛâÚ©ÙØ¯ ÛØ§ Ø¨Ø§ ÙØ·Ø±ÙâÚÚ©Ø§Ù Ø§Ø² ØªØµÙÛØ± Ø¨Ø±ÙÛâØ¯Ø§Ø±ÛØ¯ â ÙÙØ±Ø§Ù Ø¨Ø§ Ø³Ø§ÛÙâÙØ§Ø Ù Ø±ÙÚ¯ Ø¢Ù Ø±Ø§ Ø§Ø² ÙØ¨ÙâÙØ§ Ù¾Ø§Ú© ÙÛâÚ©ÙØ¯Ø Â«ViewÂ» ÙØ§Ø³Ú©Û Ø±Ø§ Ú©Ù ÙÛâØ³Ø§Ø²Ø¯ ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯.",
+  "clipInspector.background": "Ù¾Ø³âØ²ÙÛÙÙ",
+  "clipInspector.backgroundBlur": "ÙØ­Ù",
+  "clipInspector.backgroundImage": "ØªØµÙÛØ±",
+  "clipInspector.backgroundNone": "ÙÛÚ",
+  "clipInspector.blend": "ØªØ±Ú©ÛØ¨",
+  "clipInspector.bringsClipBroadcastLevel": "Ø³Ø·Ø­ Ú©ÙÛÙ¾ Ø±Ø§ Ø¨Ø¯ÙÙ ÙÛØ§Ø² Ø¨Ù ØªØºÛÛØ± ÙØ¯Ø§ÙÙ Fader Ø¨Ù Ø³Ø·Ø­ ÙÙØ§Ø³Ø¨ Ù¾Ø®Ø´ ÙÛâØ±Ø³Ø§ÙØ¯.",
+  "clipInspector.brush": "ÙÙÙâÙÙ",
+  "clipInspector.canvasHelp": "Ø¢ÙÚÙ Ú©Ø§Ø¯Ø± Ø±Ø§ Ø¯Ø± Ø¬Ø§ÛÛ Ú©Ù Ø§ÛÙ ØªØµÙÛØ± ÙÙÛâØ±Ø³Ø¯ Ù¾Ø± ÙÛâÚ©ÙØ¯Ø ÙØ§ÙÙØ¯ ÙÙØ§Ø±ÙØ§Û Ú©ÙØ§Ø± ÛÚ© ÙÙØ§Û Ø¹Ø±ÛØ¶ Ø¯Ø± Ú©Ø§Ø¯Ø± Ø¹ÙÙØ¯Û. ÙÙØ· ØªØµØ§ÙÛØ± Ø´ÛØ§Ø± Ø§ØµÙÛ Ø¢Ù Ø±Ø§ Ø¯Ø§Ø±ÙØ¯. Â«Ø§Ø¹ÙØ§Ù Ø±ÙÛ ÙÙÙÂ» Ù¾Ø³âØ²ÙÛÙÙÙ Ø§ÛÙ Ú©ÙÛÙ¾ Ø±Ø§ Ø¨Ù ÙÙÙÙ ØªØµØ§ÙÛØ± Ø´ÛØ§Ø± Ø§ØµÙÛ ÙÛâØ¯ÙØ¯.",
+  "clipInspector.chainRunsTopBottom": "Ø²ÙØ¬ÛØ±Ù Ø§Ø² Ø¨Ø§ÙØ§ Ø¨Ù Ù¾Ø§ÛÛÙ Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯Ø Ø¨Ø§ ÙÙØ´ÙØ§ ØªØ±ØªÛØ¨ Ø¢Ù Ø±Ø§ ØªØºÛÛØ± Ø¯ÙÛØ¯. Ø¢ÛÚ©ÙÙ ÚØ´Ù ÛÚ© ÙØ±Ø­ÙÙ Ø±Ø§ ØºÛØ±ÙØ¹Ø§Ù ÙÛâÚ©ÙØ¯ Ø¨Ø¯ÙÙ Ø§ÛÙÚ©Ù ÙÙØ§Ø¯ÛØ± ØªÙØ¸ÛÙâØ´Ø¯Ù Ø§Ø² Ø¨ÛÙ Ø¨Ø±ÙÙØ¯.",
+  "clipInspector.changePitchWithSpeed": "ØªØºÛÛØ± Pitch ÙÙØ±Ø§Ù Ø¨Ø§ Ø³Ø±Ø¹Øª",
+  "clipInspector.chromaKey": "Ú©Ø±ÙÙØ§Ú©Û",
+  "clipInspector.crop": "Ø¨Ø±Ø´",
+  "clipInspector.customRemoval": "Ø­Ø°Ù Ø³ÙØ§Ø±Ø´Û",
+  "clipInspector.darken": "ØªÛØ±ÙâØªØ±",
+  "clipInspector.effectLibrary": "Ø§ÙÚ©Øª Ú©ØªØ§Ø¨Ø®Ø§ÙÙ",
+  "clipInspector.enhanceAfter": "Ù¾Ø³ Ø§Ø² Â· ÙØ¯Ø±Øª {0}%",
+  "clipInspector.enhanceAgain": "Ø¨ÙØ¨ÙØ¯ Ø¯ÙØ¨Ø§Ø±Ù",
+  "clipInspector.enhanceAuto": "Ø®ÙØ¯Ú©Ø§Ø± ({0})",
+  "clipInspector.enhanceBefore": "Ù¾ÛØ´ Ø§Ø² Â· Ø¨Ø²Ø±Ú¯âÙÙØ§ÛÛ Ø³Ø§Ø¯Ù",
+  "clipInspector.enhanceCustom": "Ø³ÙØ§Ø±Ø´Û",
+  "clipInspector.enhanceEstimatedTime": "Ø²ÙØ§Ù ØªØ®ÙÛÙÛ",
+  "clipInspector.enhanceExplain": "ØªØµÙÛØ± Ø±Ø§ Ø¨Ø§ ÙØ¯Ù Ø¨ÙØ¨ÙØ¯ Ø¨Ø§Ø²Ø³Ø§Ø²Û Ù Ø¨Ø²Ø±Ú¯ ÙÛâÚ©ÙØ¯ Ù Ú©ÙÛÙ¾ Ø³Ù¾Ø³ Ø¢Ù ÙØ³Ø®Ù Ø±Ø§ ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯. Ø¨Ø±Ø§Û ÙØ¹Ø§Ù Ú©Ø±Ø¯Ù Ø§ÛÙ Ø¨Ø®Ø´ ØªÛÚ© Ø¨Ø²ÙÛØ¯Ø Ø¨Ø±Ø§Û Ø³ÙØ¬ÛØ¯Ù ØªÙØ¸ÛÙØ§Øª Ù¾ÛØ´âÙÙØ§ÛØ´ ÛÚ© ÙØ±ÛÙ Ø±Ø§ Ø¨Ø¨ÛÙÛØ¯Ø Ø³Ù¾Ø³ Â«Ø¨ÙØ¨ÙØ¯Â» Ø±Ø§ Ø¨Ø²ÙÛØ¯ ØªØ§ Ú©Ù ÙØ§ÛÙ Ø¯Ø± Ù¾Ø³âØ²ÙÛÙÙ Ù¾Ø±Ø¯Ø§Ø²Ø´ Ø´ÙØ¯. Ø¨Ø±Ø¯Ø§Ø´ØªÙ ØªÛÚ© Ø¯ÙØ¨Ø§Ø±Ù Ø§ØµÙ Ø±Ø§ ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯Ø ÙØ³Ø®Ù ÙÚ¯Ù Ø¯Ø§Ø´ØªÙ ÙÛâØ´ÙØ¯.",
+  "clipInspector.enhanceFetchingModel": "Ø¯Ø± Ø­Ø§Ù Ø¯Ø§ÙÙÙØ¯ ÙØ¯Ùâ¦",
+  "clipInspector.enhanceFrames": "ÙØ±ÛÙâÙØ§",
+  "clipInspector.enhanceOutputSize": "Ø§ÙØ¯Ø§Ø²ÙÙ Ø®Ø±ÙØ¬Û",
+  "clipInspector.enhancePreview": "Ù¾ÛØ´âÙÙØ§ÛØ´ Ø§ÛÙ ÙØ±ÛÙ",
+  "clipInspector.enhancePreviewAgain": "Ù¾ÛØ´âÙÙØ§ÛØ´ Ø¯ÙØ¨Ø§Ø±Ù",
+  "clipInspector.enhancePreviewing": "Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§Û ÙØ¯Ù Ø±ÙÛ ÙÛØ§ÙÙÙ ÙØ±ÛÙÙ Ø²ÛØ± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´â¦",
+  "clipInspector.enhanceRun": "Ø¨ÙØ¨ÙØ¯",
+  "clipInspector.enhanceScale": "ÙÙÛØ§Ø³",
+  "clipInspector.enhanceShowingCopy": "ÙØ³Ø®ÙÙ Ø¨ÙØ¨ÙØ¯ÛØ§ÙØªÙ ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯. Ø¨Ø±Ø§Û ÙÙØ§ÛØ´ Ø¯ÙØ¨Ø§Ø±ÙÙ Ø§ØµÙØ ØªÛÚ© Ø±Ø§ Ø¨Ø±Ø¯Ø§Ø±ÛØ¯.",
+  "clipInspector.enhanceShowingOriginal": "Ø§ØµÙ ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯. Ø¨Ø±Ø§Û ÙÙØ§ÛØ´ Ø¯ÙØ¨Ø§Ø±ÙÙ ÙØ³Ø®ÙÙ Ø¨ÙØ¨ÙØ¯ÛØ§ÙØªÙ ØªÛÚ© Ø¨Ø²ÙÛØ¯.",
+  "clipInspector.enhanceStrength": "ÙØ¯Ø±Øª",
+  "clipInspector.enhanceStrengthExplain": "ÚÙ ÙÙØ¯Ø§Ø± Ø§Ø² Ú©Ø§Ø± ÙØ¯Ù ÙÚ¯Ù Ø¯Ø§Ø´ØªÙ Ø´ÙØ¯Ø Ø¨Ø§ÙÛâØ§Ø´ ÙÙØ§Ù Ø§ØµÙ Ø§Ø³Øª Ú©Ù Ø¨ÙâØ³Ø§Ø¯Ú¯Û Ø¨Ø²Ø±Ú¯ Ø´Ø¯Ù. ÙÙØ¯Ø§Ø± Ú©ÙØªØ± Ø¨Ø§ÙØª ÙØ§ÙØ¹Û Ø¨ÛØ´ØªØ±Û ÙÚ¯Ù ÙÛâØ¯Ø§Ø±Ø¯Ø Ù¾Ø³ ÚÙØ±ÙâÙØ§ Ú©ÙØªØ± ÙÙÙÛ Ø¨Ù ÙØ¸Ø± ÙÛâØ±Ø³ÙØ¯.",
+  "clipInspector.enhanceTerminate": "ØªÙÙÙ",
+  "clipInspector.enhanceTimePerFrame": "Ø²ÙØ§Ù ÙØ± ÙØ±ÛÙ",
+  "clipInspector.enhanceUpTo2k": "ØªØ§ 2K",
+  "clipInspector.enhanceVoice": "Ø¨ÙØ¨ÙØ¯ ØµØ¯Ø§",
+  "clipInspector.enhanceWorking": "Ø¯Ø± Ø­Ø§Ù Ø¨ÙØ¨ÙØ¯ ÙØ±ÛÙ Ø¨Ù ÙØ±ÛÙâ¦",
+  "clipInspector.eraser": "Ù¾Ø§Ú©âÚ©Ù",
+  "clipInspector.exposureStopsRestSigned": "Exposure Ø¨Ø± Ø­Ø³Ø¨ Stop Ø§Ø³ØªØ Ø¨ÙÛÙ ØªÙØ¸ÛÙØ§Øª Ø¯Ø±ØµØ¯ ÙØ«Ø¨Øª ÛØ§ ÙÙÙÛ ÙØ³Ø¨Øª Ø¨Ù ØªØµÙÛØ± Ø§ØµÙÛ ÙØ³ØªÙØ¯ Ù ÙÙØ¯Ø§Ø± 0 ÛØ¹ÙÛ ÙÙØ§Ù ØªØµÙÛØ± Ø§ÙÙÛÙ. Ø¨Ø±Ø§Û Ø¨Ø§Ø²ÙØ´Ø§ÙÛ Ú©Ø±Ø¯Ù ÛÚ© Ø¨Ø±ÚØ³Ø¨ Ø±ÙÛ Ø¢Ù Ø¯ÙØ¨Ø§Ø± Ú©ÙÛÚ© Ú©ÙÛØ¯Ø Ø¹ÙØ§ÙØª ÙÙØ²Û ÙÙØ¯Ø§Ø± Ù¾ÛÚ Ø±Ø§ Ø¯Ø± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø¨ÙâØµÙØ±Øª Ú©ÛâÙØ±ÛÙ Ø«Ø¨Øª ÙÛâÚ©ÙØ¯.",
+  "clipInspector.fadeIn": "ÙØ­Ù Ø´Ø¯Ù ÙØ±ÙØ¯Û",
+  "clipInspector.fadeOut": "ÙØ­Ù Ø´Ø¯Ù Ø®Ø±ÙØ¬Û",
+  "clipInspector.feather": "ÙØ±ÙÛ ÙØ¨Ù",
+  "clipInspector.fetchingTheModel": "Ø¯Ø± Ø­Ø§Ù Ø¯Ø±ÛØ§ÙØª ÙØ¯Ùâ¦ {0}%",
+  "clipInspector.fill": "Ù¾Ø± Ú©Ø±Ø¯Ù",
+  "clipInspector.findColour": "Ù¾ÛØ¯Ø§ Ú©Ø±Ø¯Ù Ø®ÙØ¯Ú©Ø§Ø± Ø±ÙÚ¯",
+  "clipInspector.findingTheSubject": "Ø¯Ø± Ø­Ø§Ù Ù¾ÛØ¯Ø§ Ú©Ø±Ø¯Ù Ø³ÙÚÙâ¦ {0}%",
+  "clipInspector.fit": "Ø¬Ø§ Ø¯Ø§Ø¯Ù",
+  "clipInspector.flipHorizontal": "Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙØ¯Ù Ø§ÙÙÛ",
+  "clipInspector.flipVertical": "Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙØ¯Ù Ø¹ÙÙØ¯Û",
+  "clipInspector.layerTreatsEverythingUnder": "ÛÚ© Layer ØªØ§ Ø²ÙØ§ÙÛ Ú©Ù Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯ Ø±ÙÛ ÙÙÙ ÚÛØ²ÙØ§Û Ø²ÛØ± Ø®ÙØ¯Ø´ Ø§Ø«Ø± ÙÛâÚ¯Ø°Ø§Ø±Ø¯. Ø¨Ø±Ø§Û ØªØºÛÛØ± ÙØ­Ø¯ÙØ¯Ù Ø§Ø«Ø±Ø Ø¢Ù Ø±Ø§ Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙØ Ø¨Ø±Ø´ Ú©ÙÛØ¯.",
+  "clipInspector.liftsSpeechOutMix": "Ú¯ÙØªØ§Ø± Ø±Ø§ Ø¯Ø± ÙÛÚ©Ø³ Ø¬ÙÙØªØ± ÙÛâØ¢ÙØ±Ø¯Ø Ú©ÙÛ Presence Ù Ú©ÙÛ Control.",
+  "clipInspector.lighten": "Ø±ÙØ´ÙâØªØ±",
+  "clipInspector.maxZoom": "Ø­Ø¯Ø§Ú©Ø«Ø± Ø¨Ø²Ø±Ú¯ÙÙØ§ÛÛ",
+  "clipInspector.measuringShake": "Ø¯Ø± Ø­Ø§Ù Ø§ÙØ¯Ø§Ø²ÙâÚ¯ÛØ±Û ÙØ±Ø²Ø´â¦ {0}%",
+  "clipInspector.moveDown": "Ø§ÙØªÙØ§Ù {0} Ø¨Ù Ù¾Ø§ÛÛÙ",
+  "clipInspector.moveUp": "Ø§ÙØªÙØ§Ù {0} Ø¨Ù Ø¨Ø§ÙØ§",
+  "clipInspector.multiply": "Ø¶Ø±Ø¨ (Multiply)",
+  "clipInspector.noMatchesThat": "ÙÛÚ {0} ÙØ·Ø§Ø¨ÙÛ Ù¾ÛØ¯Ø§ ÙØ´Ø¯.",
+  "clipInspector.noStillsInBin": "Ø¨Ø±Ø§Û Ø§Ø³ØªÙØ§Ø¯Ù Ø¯Ø± Ø§ÛÙØ¬Ø§Ø ØªØµÙÛØ±Û Ø±Ø§ Ø¨Ù Ø³Ø¨Ø¯ Ø±Ø³Ø§ÙÙ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯.",
+  "clipInspector.normal": "Ø¹Ø§Ø¯Û",
+  "clipInspector.normalizeLoudness": "ÛÚ©ÙÙØ§Ø®ØªâØ³Ø§Ø²Û Ø¨ÙÙØ¯Û ØµØ¯Ø§",
+  "clipInspector.notInstalled": "ÙØµØ¨ ÙØ´Ø¯Ù",
+  "clipInspector.nothingFoundKeepPicture": "ÚÛØ²Û Ø¨Ø±Ø§Û ÙÚ¯ÙâØ¯Ø§Ø´ØªÙ Ù¾ÛØ¯Ø§ ÙØ´Ø¯Ø Ø¨ÙØ§Ø¨Ø±Ø§ÛÙ ØªØµÙÛØ± Ø¨Ù Ø­Ø§ÙØª Ø§ØµÙÛ ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯. Ø³ÙÚÙ Ø¯ÛÚ¯Ø±Û Ø±Ø§ Ø§ÙØªØ­Ø§Ù Ú©ÙÛØ¯ ÛØ§ Ø§Ø² Ø­Ø°Ù Ø³ÙØ§Ø±Ø´Û Ø§Ø³ØªÙØ§Ø¯Ù Ú©ÙÛØ¯.",
+  "clipInspector.nothingStarredYetHover": "ÙÙÙØ² ÚÛØ²Û Ø³ØªØ§Ø±Ù ÙØ´Ø¯Ù Ø§Ø³ØªØ ÙØ´Ø§ÙÚ¯Ø± Ø±Ø§ Ø±ÙÛ Ú©Ø§Ø´Û Ø¨Ø¨Ø±ÛØ¯ Ù Ø³ØªØ§Ø±Ù Ø¢Ù Ø±Ø§ Ø¨Ø²ÙÛØ¯.",
+  "clipInspector.object": "Ø´ÛØ¡",
+  "clipInspector.oneStroke": "1 Ø­Ø±Ú©Øª",
+  "clipInspector.person": "Ø´Ø®Øµ",
+  "clipInspector.pickColour": "Ø¨Ø±Ø¯Ø§Ø´ØªÙ Ø±ÙÚ¯ Ø§Ø² ØªØµÙÛØ±",
+  "clipInspector.pickStill": "ÛÚ© ØªØµÙÛØ± Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "clipInspector.rampIn": "Ramp ÙØ±ÙØ¯Û",
+  "clipInspector.rampOut": "Ramp Ø®Ø±ÙØ¬Û",
+  "clipInspector.ramps": "RampÙØ§",
+  "clipInspector.rateReTimesClip": "Rate Ø²ÙØ§ÙâØ¨ÙØ¯Û Ú©ÙÛÙ¾ Ø±Ø§ Ø¯Ø± ÙÙØ§Ù ÙØ­Ù ØªØºÛÛØ± ÙÛâØ¯ÙØ¯Ø Ø¨ÙØ§Ø¨Ø±Ø§ÛÙ Ø·ÙÙ ØªØ§ÛÙâÙØ§ÛÙ ÙÙ ØªØºÛÛØ± ÙÛâÚ©ÙØ¯. Ø§Ø¨ØªØ¯Ø§ Rate Ø±Ø§ ØªÙØ¸ÛÙ Ú©ÙÛØ¯ Ù Ø¨Ø¹Ø¯ Ø¨Ø±Ø´ Ú©ÙÛØ¯.",
+  "clipInspector.reduceNoise": "Ú©Ø§ÙØ´ ÙÙÛØ²",
+  "clipInspector.remove": "Ø­Ø°Ù {0}",
+  "clipInspector.removeBackground": "Ø­Ø°Ù Ù¾Ø³âØ²ÙÛÙÙ",
+  "clipInspector.reversing": "Ø¯Ø± Ø­Ø§Ù ÙØ¹Ú©ÙØ³âÚ©Ø±Ø¯Ùâ¦ {0}Ùª",
+  "clipInspector.scalePositionFractionsOutput": "ÙÙÛØ§Ø³ Ù ÙÙÙØ¹ÛØª Ø¨ÙâØµÙØ±Øª ÙØ³Ø¨ØªâÙØ§ÛÛ Ø§Ø² ÙØ±ÛÙ Ø®Ø±ÙØ¬Û ÙØ­Ø§Ø³Ø¨Ù ÙÛâØ´ÙÙØ¯Ø Ø¨ÙØ§Ø¨Ø±Ø§ÛÙ Ø§Ú¯Ø± Ø§ÙØ¯Ø§Ø²Ù Ù¾Ø±ÙÚÙ ØªØºÛÛØ± Ú©ÙØ¯Ø Ú©Ø§Ø¯Ø±Ø¨ÙØ¯Û Ú©ÙÛÙ¾ Ø­ÙØ¸ ÙÛâØ´ÙØ¯. ÙÙØ§Ù Ø§Ø¹Ø¯Ø§Ø¯ ÙÙØ±Ø§Ù Ø¨Ø§ Ú©Ø§Ø¯Ø± Ø±ÙÛ ÙÙØ§ÛØ´Ú¯Ø± Ø¬Ø§Ø¨ÙâØ¬Ø§ ÙÛâØ´ÙÙØ¯. Ø¹Ø±Ø¶ Ù Ø§Ø±ØªÙØ§Ø¹ ÛÚ© ÙØ­ÙØ± Ø±Ø§ ÙØ³ØªÙÙ Ø§Ø² ÙÙÛØ§Ø³ ÙÛâÚ©Ø´ÙØ¯ Ù Ø¯Ø³ØªÚ¯ÛØ±ÙÙØ§Û ÙØ¨Ù Ø±ÙÛ ÙÙØ§ÛØ´Ú¯Ø± ÙÛØ² ÙÙÛÙ Ú©Ø§Ø± Ø±Ø§ Ø§ÙØ¬Ø§Ù ÙÛâØ¯ÙÙØ¯.",
+  "clipInspector.screen": "ØµÙØ­Ù",
+  "clipInspector.smartBrush": "ÙÙÙâÙÙÛ ÙÙØ´ÙÙØ¯",
+  "clipInspector.smartEraser": "Ù¾Ø§Ú©âÚ©Ù ÙÙØ´ÙÙØ¯",
+  "clipInspector.smoothness": "ÙØ±ÙÛ",
+  "clipInspector.softness": "ÙØ±ÙÛ",
+  "clipInspector.soundLayerTreatsTheMix": "ÙØ§ÛÙÙ ØµØ¯Ø§ ØªØ§ ÙÙØªÛ Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯ Ø±ÙÛ ÙØ± ÚÛØ²Û Ú©Ù Ø´ÙÛØ¯Ù ÙÛâØ´ÙØ¯ Ø§Ø«Ø± ÙÛâÚ¯Ø°Ø§Ø±Ø¯. Ø¨Ø±Ø§Û ØªØºÛÛØ± ÙØ­Ø¯ÙØ¯ÙâØ§Ø´Ø Ø¢Ù Ø±Ø§ Ø±ÙÛ Ø®Ø· Ø²ÙØ§Ù Ú©ÙØªØ§Ù Ú©ÙÛØ¯.",
+  "clipInspector.source": "ÙÙØ¨Ø¹",
+  "clipInspector.stabilize": "ÙØ±Ø²Ø´âÚ¯ÛØ±",
+  "clipInspector.stabilizeEased": "ØªØ§ {0}% Ø¨Ø²Ø±Ú¯ Ø´Ø¯. Ø«Ø§Ø¨Øª Ú©Ø±Ø¯Ù ÙÙÙÙ ÙØ±ÛÙâÙØ§ Ø¨Ù {1}% ÙÛØ§Ø² Ø¯Ø§Ø±Ø¯Ø Ù¾Ø³ ÙØ±Ø²Ø§ÙâØªØ±ÛÙ ÙØ­Ø¸ÙâÙØ§ Ú©ÙØªØ± Ø«Ø§Ø¨Øª ÙÛâØ´ÙÙØ¯Ø Ø¨Ø±Ø§Û Ø«Ø§Ø¨Øª Ú©Ø±Ø¯Ù Ú©Ø§ÙÙØ Ø­Ø¯Ø§Ú©Ø«Ø± Ø¨Ø²Ø±Ú¯ÙÙØ§ÛÛ Ø±Ø§ Ø¨ÛØ´ØªØ± Ú©ÙÛØ¯.",
+  "clipInspector.stabilizeHelp": "ÙØ±Ø²Ø´ Ø¯ÙØ±Ø¨ÛÙ Ø±Ø§ Ø­Ø°Ù ÙÛâÚ©ÙØ¯. ÙØ±Ø²Ø´ ÛÚ© Ø¨Ø§Ø± Ø¯Ø± Ù¾Ø³âØ²ÙÛÙÙ Ø§ÙØ¯Ø§Ø²ÙâÚ¯ÛØ±Û ÙÛâØ´ÙØ¯ Ù ØªØ§ Ø¢Ù Ø²ÙØ§Ù Ú©ÙÛÙ¾ ÙÙØ§ÙâØ·ÙØ± Ú©Ù ÙÛÙÙâØ¨Ø±Ø¯Ø§Ø±Û Ø´Ø¯Ù ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯. ÙØ±ÙÛ ØªØ¹ÛÛÙ ÙÛâÚ©ÙØ¯ ÚÙ ÙÙØ¯Ø§Ø± Ø§Ø² Ø­Ø±Ú©Øª Ø¯ÙØ±Ø¨ÛÙ ÙØ±Ù Ø´ÙØ¯Ø Ø­Ø¯Ø§Ú©Ø«Ø± Ø¨Ø²Ø±Ú¯ÙÙØ§ÛÛ ØªØ¹ÛÛÙ ÙÛâÚ©ÙØ¯ ØªØµÙÛØ± ØªØ§ ÚÙ Ø§ÙØ¯Ø§Ø²Ù Ø¨Ø²Ø±Ú¯ Ø´ÙØ¯ ØªØ§ ÙØ¨ÙâÙØ§Û ÙØªØ­Ø±Ú© Ù¾ÙÙØ§Ù Ø´ÙÙØ¯Ø Ù Ø³ÙâÙ¾Ø§ÛÙ Ú©Ø§Ø¯Ø± Ø±Ø§ Ú©Ø§ÙÙØ§Ù Ø«Ø§Ø¨Øª ÙÚ¯Ù ÙÛâØ¯Ø§Ø±Ø¯.",
+  "clipInspector.stabilizeZoom": "Ø¨Ø±Ø§Û Ù¾ÙÙØ§Ù Ú©Ø±Ø¯Ù ÙØ¨ÙâÙØ§ ØªØ§ {0}% Ø¨Ø²Ø±Ú¯ Ø´Ø¯.",
+  "clipInspector.still": "ØªØµÙÛØ±",
+  "clipInspector.strength": "ÙØ¯Ø±Øª",
   "clipInspector.strokes": "{0} Stroke",
-  "clipInspector.subject": "سوژه",
-  "clipInspector.takesRoomsHissHum": "هیس و Hum محیط را از زیر صدا حذف می‌کند.",
-  "clipInspector.transform": "تبدیل (Transform)",
+  "clipInspector.subject": "Ø³ÙÚÙ",
+  "clipInspector.takesRoomsHissHum": "ÙÛØ³ Ù Hum ÙØ­ÛØ· Ø±Ø§ Ø§Ø² Ø²ÛØ± ØµØ¯Ø§ Ø­Ø°Ù ÙÛâÚ©ÙØ¯.",
+  "clipInspector.transform": "ØªØ¨Ø¯ÛÙ (Transform)",
   "clipInspector.transition": "Transition",
-  "clipInspector.transitionInto": "به {0}",
-  "clipInspector.treatments": "پردازش‌ها",
-  "clipInspector.treatmentsBatch": "این کلیدها روی همهٔ {0} کلیپ انتخاب‌شده اثر می‌گذارند. هر کلیپ تنظیمات خودش را نگه می‌دارد.",
-  "clipInspector.tripod": "سه‌پایه",
-  "clipInspector.volumeLevel": "سطح صدا",
-  "clipInspector.zoomPercent": "بزرگنمایی {0}%",
-  "close.quitWithoutSaving": "خروج بدون ذخیره",
-  "close.unsavedMessage": "Concat نتوانست این پروژه را ذخیره کند: {0}\n\nبا این حال خارج شوید و تغییرات پس از آخرین ذخیره را از دست بدهید، یا لغو کنید تا پنجره باز بماند و وقتی دیسک برگشت دوباره امتحان کنید.",
-  "close.unsavedTitle": "خروج بدون ذخیره؟",
-  "common.aboutLeft": "حدود {0}:{1} مانده",
-  "common.adjust": "تنظیم",
-  "common.all": "همه",
-  "common.apply": "اعمال",
-  "common.audio": "صدا",
-  "common.audioEffect": "صدا افکت",
-  "common.auto": "خودکار",
-  "common.autoValue": "خودکار",
-  "common.bottom": "پایین",
-  "common.cancel": "لغو",
-  "common.color": "رنگ",
-  "common.colourRange": "محدوده رنگ",
-  "common.copy": "کپی",
-  "common.custom": "سفارشی",
-  "common.delete": "حذف",
-  "common.duration": "مدت",
-  "common.effect": "افکت",
-  "common.effects": "افکت‌ها",
-  "common.enhance": "بهبود کیفیت",
-  "common.export": "خروجی گرفتن",
-  "common.frame": "فریم",
-  "common.frameRate": "نرخ فریم",
-  "common.full": "کامل",
-  "common.goToEnd": "رفتن به انتها",
-  "common.goToStart": "رفتن به ابتدا",
-  "common.height": "ارتفاع",
-  "common.keyframes": "کی‌فریم‌ها",
-  "common.language": "زبان",
-  "common.large": "بزرگ",
-  "common.layer": "لایه",
-  "common.left": "چپ",
-  "common.level": "سطح",
-  "common.limited": "محدود",
-  "common.linkage": "پیوند",
-  "common.magneticTimeline": "تایم‌لاین مغناطیسی",
-  "common.media": "رسانه",
-  "common.medium": "متوسط",
-  "common.mode": "حالت",
-  "common.model": "مدل",
-  "common.name": "نام",
-  "common.none": "هیچ‌کدام",
-  "common.noneInstalled": "هیچ موردی نصب نشده",
-  "common.off": "خاموش",
-  "common.opacity": "شفافیت",
-  "common.positionX": "موقعیت X",
-  "common.positionY": "موقعیت Y",
-  "common.preview": "پیش‌نمایش",
-  "common.rate": "نرخ (Rate)",
-  "common.remove": "حذف",
-  "common.reverse": "معکوس",
-  "common.right": "راست",
-  "common.rotation": "چرخش",
-  "common.saved": "ذخیره شد",
-  "common.scale": "مقیاس",
-  "common.script": "اسکریپت",
-  "common.searchKind": "جستجوی {0}",
-  "common.settings": "تنظیمات",
-  "common.size": "اندازه",
-  "common.small": "کوچک",
-  "common.snapToEdges": "چسبیدن به لبه‌ها",
-  "common.speech": "گفتار",
-  "common.speed": "سرعت",
-  "common.text": "متن",
-  "common.top": "بالا",
-  "common.transcriber": "رونویس‌گر (Transcriber)",
-  "common.untitledProject": "پروژه بدون عنوان",
-  "common.video": "ویدئو",
-  "common.width": "عرض",
-  "common.zoomIn": "بزرگ‌نمایی",
-  "common.zoomOut": "کوچک‌نمایی",
-  "configPane.audioEffects": "افکت‌های صوتی",
-  "configPane.basic": "پایه",
-  "configPane.clips": "کلیپ‌ها",
-  "configPane.contents": "محتوا",
-  "configPane.details": "جزئیات",
-  "configPane.filter": "فیلتر",
-  "configPane.folder": "پوشه",
-  "configPane.modify": "ویرایش",
-  "configPane.noEffectClipYet": "هنوز هیچ افکتی روی این کلیپ نیست. یکی را از صفحه Effects در کتابخانه انتخاب کنید.",
-  "configPane.notShown": "نمایش داده نشده",
-  "configPane.notShownPartOne": "1 بخش",
-  "configPane.notShownPartsMany": "{0} بخش",
-  "configPane.project": "پروژه",
-  "configPane.timeline": "تایم‌لاین",
-  "configPane.timelineOne": "تایم‌لاین 1",
-  "configPane.tracks": "ترک‌ها",
-  "configPane.vectorImage": "تصویر برداری",
-  "controls.centred": "وسط‌چین",
+  "clipInspector.transitionInto": "Ø¨Ù {0}",
+  "clipInspector.treatments": "Ù¾Ø±Ø¯Ø§Ø²Ø´âÙØ§",
+  "clipInspector.treatmentsBatch": "Ø§ÛÙ Ú©ÙÛØ¯ÙØ§ Ø±ÙÛ ÙÙÙÙ {0} Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø§Ø«Ø± ÙÛâÚ¯Ø°Ø§Ø±ÙØ¯. ÙØ± Ú©ÙÛÙ¾ ØªÙØ¸ÛÙØ§Øª Ø®ÙØ¯Ø´ Ø±Ø§ ÙÚ¯Ù ÙÛâØ¯Ø§Ø±Ø¯.",
+  "clipInspector.tripod": "Ø³ÙâÙ¾Ø§ÛÙ",
+  "clipInspector.volumeLevel": "Ø³Ø·Ø­ ØµØ¯Ø§",
+  "clipInspector.zoomPercent": "Ø¨Ø²Ø±Ú¯ÙÙØ§ÛÛ {0}%",
+  "close.quitWithoutSaving": "Ø®Ø±ÙØ¬ Ø¨Ø¯ÙÙ Ø°Ø®ÛØ±Ù",
+  "close.unsavedMessage": "Concat ÙØªÙØ§ÙØ³Øª Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø±Ø§ Ø°Ø®ÛØ±Ù Ú©ÙØ¯: {0}\n\nØ¨Ø§ Ø§ÛÙ Ø­Ø§Ù Ø®Ø§Ø±Ø¬ Ø´ÙÛØ¯ Ù ØªØºÛÛØ±Ø§Øª Ù¾Ø³ Ø§Ø² Ø¢Ø®Ø±ÛÙ Ø°Ø®ÛØ±Ù Ø±Ø§ Ø§Ø² Ø¯Ø³Øª Ø¨Ø¯ÙÛØ¯Ø ÛØ§ ÙØºÙ Ú©ÙÛØ¯ ØªØ§ Ù¾ÙØ¬Ø±Ù Ø¨Ø§Ø² Ø¨ÙØ§ÙØ¯ Ù ÙÙØªÛ Ø¯ÛØ³Ú© Ø¨Ø±Ú¯Ø´Øª Ø¯ÙØ¨Ø§Ø±Ù Ø§ÙØªØ­Ø§Ù Ú©ÙÛØ¯.",
+  "close.unsavedTitle": "Ø®Ø±ÙØ¬ Ø¨Ø¯ÙÙ Ø°Ø®ÛØ±ÙØ",
+  "common.aboutLeft": "Ø­Ø¯ÙØ¯ {0}:{1} ÙØ§ÙØ¯Ù",
+  "common.adjust": "ØªÙØ¸ÛÙ",
+  "common.all": "ÙÙÙ",
+  "common.apply": "Ø§Ø¹ÙØ§Ù",
+  "common.audio": "ØµØ¯Ø§",
+  "common.audioEffect": "ØµØ¯Ø§ Ø§ÙÚ©Øª",
+  "common.auto": "Ø®ÙØ¯Ú©Ø§Ø±",
+  "common.autoValue": "Ø®ÙØ¯Ú©Ø§Ø±",
+  "common.bottom": "Ù¾Ø§ÛÛÙ",
+  "common.cancel": "ÙØºÙ",
+  "common.color": "Ø±ÙÚ¯",
+  "common.colourRange": "ÙØ­Ø¯ÙØ¯Ù Ø±ÙÚ¯",
+  "common.copy": "Ú©Ù¾Û",
+  "common.custom": "Ø³ÙØ§Ø±Ø´Û",
+  "common.delete": "Ø­Ø°Ù",
+  "common.duration": "ÙØ¯Øª",
+  "common.effect": "Ø§ÙÚ©Øª",
+  "common.effects": "Ø§ÙÚ©ØªâÙØ§",
+  "common.enhance": "Ø¨ÙØ¨ÙØ¯ Ú©ÛÙÛØª",
+  "common.export": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ",
+  "common.frame": "ÙØ±ÛÙ",
+  "common.frameRate": "ÙØ±Ø® ÙØ±ÛÙ",
+  "common.full": "Ú©Ø§ÙÙ",
+  "common.goToEnd": "Ø±ÙØªÙ Ø¨Ù Ø§ÙØªÙØ§",
+  "common.goToStart": "Ø±ÙØªÙ Ø¨Ù Ø§Ø¨ØªØ¯Ø§",
+  "common.height": "Ø§Ø±ØªÙØ§Ø¹",
+  "common.keyframes": "Ú©ÛâÙØ±ÛÙâÙØ§",
+  "common.language": "Ø²Ø¨Ø§Ù",
+  "common.large": "Ø¨Ø²Ø±Ú¯",
+  "common.layer": "ÙØ§ÛÙ",
+  "common.left": "ÚÙ¾",
+  "common.level": "Ø³Ø·Ø­",
+  "common.limited": "ÙØ­Ø¯ÙØ¯",
+  "common.linkage": "Ù¾ÛÙÙØ¯",
+  "common.magneticTimeline": "ØªØ§ÛÙâÙØ§ÛÙ ÙØºÙØ§Ø·ÛØ³Û",
+  "common.media": "Ø±Ø³Ø§ÙÙ",
+  "common.medium": "ÙØªÙØ³Ø·",
+  "common.mode": "Ø­Ø§ÙØª",
+  "common.model": "ÙØ¯Ù",
+  "common.name": "ÙØ§Ù",
+  "common.none": "ÙÛÚâÚ©Ø¯Ø§Ù",
+  "common.noneInstalled": "ÙÛÚ ÙÙØ±Ø¯Û ÙØµØ¨ ÙØ´Ø¯Ù",
+  "common.off": "Ø®Ø§ÙÙØ´",
+  "common.opacity": "Ø´ÙØ§ÙÛØª",
+  "common.positionX": "ÙÙÙØ¹ÛØª X",
+  "common.positionY": "ÙÙÙØ¹ÛØª Y",
+  "common.preview": "Ù¾ÛØ´âÙÙØ§ÛØ´",
+  "common.rate": "ÙØ±Ø® (Rate)",
+  "common.remove": "Ø­Ø°Ù",
+  "common.reverse": "ÙØ¹Ú©ÙØ³",
+  "common.right": "Ø±Ø§Ø³Øª",
+  "common.rotation": "ÚØ±Ø®Ø´",
+  "common.saved": "Ø°Ø®ÛØ±Ù Ø´Ø¯",
+  "common.scale": "ÙÙÛØ§Ø³",
+  "common.script": "Ø§Ø³Ú©Ø±ÛÙ¾Øª",
+  "common.searchKind": "Ø¬Ø³ØªØ¬ÙÛ {0}",
+  "common.settings": "ØªÙØ¸ÛÙØ§Øª",
+  "common.size": "Ø§ÙØ¯Ø§Ø²Ù",
+  "common.small": "Ú©ÙÚÚ©",
+  "common.snapToEdges": "ÚØ³Ø¨ÛØ¯Ù Ø¨Ù ÙØ¨ÙâÙØ§",
+  "common.speech": "Ú¯ÙØªØ§Ø±",
+  "common.speed": "Ø³Ø±Ø¹Øª",
+  "common.text": "ÙØªÙ",
+  "common.top": "Ø¨Ø§ÙØ§",
+  "common.transcriber": "Ø±ÙÙÙÛØ³âÚ¯Ø± (Transcriber)",
+  "common.untitledProject": "Ù¾Ø±ÙÚÙ Ø¨Ø¯ÙÙ Ø¹ÙÙØ§Ù",
+  "common.video": "ÙÛØ¯Ø¦Ù",
+  "common.width": "Ø¹Ø±Ø¶",
+  "common.zoomIn": "Ø¨Ø²Ø±Ú¯âÙÙØ§ÛÛ",
+  "common.zoomOut": "Ú©ÙÚÚ©âÙÙØ§ÛÛ",
+  "configPane.audioEffects": "Ø§ÙÚ©ØªâÙØ§Û ØµÙØªÛ",
+  "configPane.basic": "Ù¾Ø§ÛÙ",
+  "configPane.clips": "Ú©ÙÛÙ¾âÙØ§",
+  "configPane.contents": "ÙØ­ØªÙØ§",
+  "configPane.details": "Ø¬Ø²Ø¦ÛØ§Øª",
+  "configPane.filter": "ÙÛÙØªØ±",
+  "configPane.folder": "Ù¾ÙØ´Ù",
+  "configPane.modify": "ÙÛØ±Ø§ÛØ´",
+  "configPane.noEffectClipYet": "ÙÙÙØ² ÙÛÚ Ø§ÙÚ©ØªÛ Ø±ÙÛ Ø§ÛÙ Ú©ÙÛÙ¾ ÙÛØ³Øª. ÛÚ©Û Ø±Ø§ Ø§Ø² ØµÙØ­Ù Effects Ø¯Ø± Ú©ØªØ§Ø¨Ø®Ø§ÙÙ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "configPane.notShown": "ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙØ´Ø¯Ù",
+  "configPane.notShownPartOne": "1 Ø¨Ø®Ø´",
+  "configPane.notShownPartsMany": "{0} Ø¨Ø®Ø´",
+  "configPane.project": "Ù¾Ø±ÙÚÙ",
+  "configPane.timeline": "ØªØ§ÛÙâÙØ§ÛÙ",
+  "configPane.timelineOne": "ØªØ§ÛÙâÙØ§ÛÙ 1",
+  "configPane.tracks": "ØªØ±Ú©âÙØ§",
+  "configPane.vectorImage": "ØªØµÙÛØ± Ø¨Ø±Ø¯Ø§Ø±Û",
+  "controls.centred": "ÙØ³Ø·âÚÛÙ",
   "controls.hertz": "{0} Hz",
   "controls.kelvin": "{0} K",
-  "controls.silent": "بی‌صدا",
-  "export.asTheTimeline": "مانند تایم‌لاین",
-  "export.bitrate": "نرخ بیت (Bitrate)",
-  "export.browse": "مرور",
-  "export.cancelExport": "لغو خروجی گرفتن",
+  "controls.silent": "Ø¨ÛâØµØ¯Ø§",
+  "export.asTheTimeline": "ÙØ§ÙÙØ¯ ØªØ§ÛÙâÙØ§ÛÙ",
+  "export.bitrate": "ÙØ±Ø® Ø¨ÛØª (Bitrate)",
+  "export.browse": "ÙØ±ÙØ±",
+  "export.cancelExport": "ÙØºÙ Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ",
   "export.codec": "Codec",
-  "export.contents": "محتوا",
-  "export.contentsClips": "{0} کلیپ",
-  "export.contentsClipsTitles": "{0} کلیپ · {1} عنوان",
-  "export.couldNotShowFile": "نمایش فایل ممکن نشد: {0}",
-  "export.destination": "مقصد",
-  "export.exportAgain": "خروجی گرفتن مجدد",
-  "export.exportEstimate": "خروجی · ~",
-  "export.exportFailed": "خروجی گرفتن ناموفق بود: {0}",
-  "export.exportFinished": "خروجی گرفتن تمام شد",
-  "export.exportTo": "خروجی گرفتن به",
-  "export.exportedAt": "خروجی گرفتن شد: {0}، به‌طور میانگین {1} Mbps",
-  "export.finalisingFile": "در حال نهایی‌سازی فایل",
-  "export.format": "فرمت",
-  "export.halfTheSize": "نصف اندازه",
-  "export.hardware": "سخت‌افزار",
-  "export.keepsTransparencyMov": "شفاف · برای نرم‌افزارهای تدوین، بزرگ",
-  "export.keepsTransparencyWebm": "شفاف · برای وب و OBS، کوچک",
-  "export.mixingAudio": "در حال میکس کردن صدا",
-  "export.nameNeedsToBeAFileName": "نام باید نام یک فایل باشد: خالی نباشد و بدون / \\ : * ? \" < > |",
-  "export.noTransparency": "این قالب شفافیت را نگه نمی‌دارد: بخش‌های شفاف سیاه می‌شوند. ProRes 4444 یا VP9 alpha آن را نگه می‌دارند.",
-  "export.notOnThisDevice": "در این دستگاه نیست",
-  "export.nothingTimelineExport": "چیزی روی تایم‌لاین برای خروجی گرفتن وجود ندارد",
-  "export.nothingToExport": "چیزی برای خروجی گرفتن وجود ندارد",
-  "export.output": "خروجی",
-  "export.playsEverywhere": "همه‌جا قابل پخش است",
-  "export.preparing": "در حال آماده‌سازی…",
-  "export.renderingInSoftware": "رندر دوباره با رمزگذار کندتر",
-  "export.renderingVideo": "در حال رندر کردن ویدئو",
-  "export.replace": "جایگزینی",
-  "export.replaceFileMessage": "{0} از قبل وجود دارد. خروجی گرفتن آن را جایگزین می‌کند.",
-  "export.replaceFileTitle": "فایل جایگزین شود؟",
-  "export.resolution": "رزولوشن",
-  "export.showInFolder": "نمایش در پوشه",
-  "export.smallest": "کوچک‌ترین",
-  "export.summary": "خلاصه",
-  "export.tenBitColour": "رنگ 10-bit",
-  "export.timelineSize": "خط زمان",
-  "export.toneMapped": "با Tone Mapping، همه‌جا پخش می‌شود",
-  "format.almostDone": "تقریباً تمام شد",
-  "format.anHourAgo": "یک ساعت پیش",
-  "format.daysAgo": "{0} روز پیش",
-  "format.hoursAgo": "{0} ساعت پیش",
-  "format.hoursMinutes": "{0} ساعت و {1} دقیقه",
-  "format.justNow": "همین الان",
-  "format.minutes": "{0} دقیقه",
-  "format.minutesAgo": "{0} دقیقه پیش",
-  "format.minutesSecondsLeft": "{0}m {1}s باقی مانده",
-  "format.monthsAgo": "{0} ماه پیش",
-  "format.sLeft": "{0}s باقی مانده",
-  "format.seconds": "{0} ثانیه",
-  "format.yesterday": "دیروز",
-  "keyframesPane.addRemoveKeyPlayhead": "افزودن یا حذف کی‌فریم در جای نشانگر پخش",
-  "keyframesPane.clearAllKeys": "حذف همهٔ کی‌فریم‌ها",
-  "keyframesPane.curves": "منحنی‌ها",
-  "keyframesPane.dopesheet": "برگهٔ کی‌فریم‌ها",
-  "keyframesPane.easeIn": "نرم در ورود",
-  "keyframesPane.easeInAndOut": "نرم در ورود و خروج",
-  "keyframesPane.easeOut": "نرم در خروج",
-  "keyframesPane.linear": "خطی",
-  "keyframesPane.nextKey": "کی‌فریم بعدی",
-  "keyframesPane.previousKey": "کی‌فریم قبلی",
-  "keyframesPane.selectClipEditKeyframes": "برای ویرایش کی‌فریم‌ها یک کلیپ انتخاب کنید",
-  "lib.exportAudio": "ذخیره صدا به‌عنوان",
-  "lib.fonts": "قلم‌ها",
-  "lib.importFont": "وارد کردن قلم",
-  "lib.importMedia": "وارد کردن رسانه",
-  "lib.pickEffectFilterLibrary": "یک افکت یا فیلتر از کتابخانه انتخاب کنید",
-  "lib.pngImage": "تصویر PNG",
-  "lib.saveFrame": "ذخیرهٔ فریم ویدیو به‌عنوان",
-  "lib.wavAudio": "صدای WAV",
-  "mask.add": "افزودن",
-  "mask.addShape": "افزودن {0}",
-  "mask.circle": "دایره",
-  "mask.count": "{0} ماسک",
-  "mask.expand": "گسترش",
-  "mask.heart": "قلب",
-  "mask.intersect": "اشتراک",
-  "mask.invert": "وارونه",
-  "mask.linear": "خطی",
-  "mask.mirror": "آینه",
-  "mask.numbered": "ماسک {0}",
-  "mask.rectangle": "مستطیل",
-  "mask.roundness": "گردی گوشه‌ها",
-  "mask.star": "ستاره",
-  "mask.subtract": "تفریق",
-  "mask.thickness": "ضخامت",
-  "mask.title": "ماسک",
-  "mediaBin.importedFiles": "{0} فایل وارد کردن شد",
-  "mediaBin.importedOneFile": "1 فایل وارد کردن شد",
-  "mediaPane.adjustment": "تنظیم",
-  "mediaPane.adjustmentLayer": "لایه تنظیم",
-  "mediaPane.adjustmentLayerHint": "تا زمانی که اجرا می‌شود رنگ همه چیزهای زیر خودش را تنظیم می‌کند. آن را بگذارید، رنگش را تنظیم کنید، فیلتر یا LUT به آن اضافه کنید و آن را به بازه‌ای که باید بپوشاند برش دهید.",
-  "mediaPane.adjustments": "تنظیمات رنگ",
-  "mediaPane.allMedia": "همه رسانه‌ها",
-  "mediaPane.audioEffects": "افکت‌های صوتی",
-  "mediaPane.autoCaptions": "زیرنویس خودکار",
-  "mediaPane.dropToImport": "برای وارد کردن، فایل‌های ویدیویی و صوتی را در هر جای پنجره رها کنید.",
-  "mediaPane.filter": "فیلتر",
-  "mediaPane.filters": "فیلترها",
-  "mediaPane.generated": "تولیدشده",
-  "mediaPane.images": "تصاویر",
-  "mediaPane.import": "وارد کردن",
-  "mediaPane.importALut": "وارد کردن LUT (.cube)",
-  "mediaPane.importing": "در حال وارد کردن…",
-  "mediaPane.languages": "زبان‌ها",
-  "mediaPane.luts": "LUTها",
-  "mediaPane.lutsHint": "برای اعمال یک LUT روی کلیپ انتخاب‌شده روی آن کلیک کنید، یا آن را به‌عنوان لایه روی خط زمان بکشید.",
-  "mediaPane.myTemplates": "قالبهای من",
-  "mediaPane.noLutsYet": "هنوز LUTی ندارید. یک فایل ‎.cube از هر ابزار اصلاح رنگ وارد کنید تا اینجا از آن استفاده کنید.",
-  "mediaPane.noTemplatesYetMark": "هنوز قالبای وجود ندارد. Media را به‌عنوان Slot علامت بزنید و سپس این پروژه را به‌صورت قالب ذخیره کنید.",
-  "mediaPane.nothingKindProject": "هیچ موردی از این نوع در این پروژه وجود ندارد.",
-  "mediaPane.nothingReadAloudYet": "هنوز چیزی خوانده نشده است. تبدیل متن به گفتار صدای خود را اینجا می‌گذارد.",
-  "mediaPane.nothingRenderedYetRight": "هنوز چیزی رندر نشده است. روی یک کلیپ در تایم‌لاین راست‌کلیک کنید و صدای آن را رندر کنید تا اینجا قرار بگیرد.",
-  "mediaPane.preparing": "در حال آماده‌سازی {0}٪",
-  "mediaPane.processed": "پردازش‌شده",
-  "mediaPane.reloadCustomEffects": "بارگذاری مجدد افکت‌های سفارشی",
-  "mediaPane.saveProjectTemplate": "ذخیره این پروژه به‌عنوان قالب",
-  "mediaPane.shapeArrow": "پیکان",
-  "mediaPane.shapeCircle": "دایره",
-  "mediaPane.shapeDoubleArrow": "پیکان دوطرفه",
-  "mediaPane.shapeHeart": "قلب",
-  "mediaPane.shapeHexagon": "شش‌ضلعی",
-  "mediaPane.shapeLine": "خط",
-  "mediaPane.shapeParallelogram": "متوازی‌الاضلاع",
-  "mediaPane.shapePentagon": "پنج‌ضلعی",
-  "mediaPane.shapePill": "کپسول",
-  "mediaPane.shapeRing": "حلقه",
-  "mediaPane.shapeRounded": "مربع گوشه‌گرد",
-  "mediaPane.shapeSquare": "مربع",
-  "mediaPane.shapeStar": "ستاره",
-  "mediaPane.shapeTrapezoid": "ذوزنقه",
-  "mediaPane.shapeTriangle": "مثلث",
-  "mediaPane.shapes": "شکل‌ها",
-  "mediaPane.soon": "به‌زودی",
-  "mediaPane.sortAdded": "مرتب‌سازی: زمان افزودن",
-  "mediaPane.sortName": "مرتب‌سازی: نام",
-  "mediaPane.sortType": "مرتب‌سازی: نوع",
-  "mediaPane.stickers": "استیکرها",
-  "mediaPane.styles": "سبک‌ها",
-  "mediaPane.templates": "قالب‌ها",
+  "export.contents": "ÙØ­ØªÙØ§",
+  "export.contentsClips": "{0} Ú©ÙÛÙ¾",
+  "export.contentsClipsTitles": "{0} Ú©ÙÛÙ¾ Â· {1} Ø¹ÙÙØ§Ù",
+  "export.couldNotShowFile": "ÙÙØ§ÛØ´ ÙØ§ÛÙ ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "export.destination": "ÙÙØµØ¯",
+  "export.exportAgain": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙØ¬Ø¯Ø¯",
+  "export.exportEstimate": "Ø®Ø±ÙØ¬Û Â· ~",
+  "export.exportFailed": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙØ§ÙÙÙÙ Ø¨ÙØ¯: {0}",
+  "export.exportFinished": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ØªÙØ§Ù Ø´Ø¯",
+  "export.exportTo": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø¨Ù",
+  "export.exportedAt": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø´Ø¯: {0}Ø Ø¨ÙâØ·ÙØ± ÙÛØ§ÙÚ¯ÛÙ {1} Mbps",
+  "export.finalisingFile": "Ø¯Ø± Ø­Ø§Ù ÙÙØ§ÛÛâØ³Ø§Ø²Û ÙØ§ÛÙ",
+  "export.format": "ÙØ±ÙØª",
+  "export.halfTheSize": "ÙØµÙ Ø§ÙØ¯Ø§Ø²Ù",
+  "export.hardware": "Ø³Ø®ØªâØ§ÙØ²Ø§Ø±",
+  "export.keepsTransparencyMov": "Ø´ÙØ§Ù Â· Ø¨Ø±Ø§Û ÙØ±ÙâØ§ÙØ²Ø§Ø±ÙØ§Û ØªØ¯ÙÛÙØ Ø¨Ø²Ø±Ú¯",
+  "export.keepsTransparencyWebm": "Ø´ÙØ§Ù Â· Ø¨Ø±Ø§Û ÙØ¨ Ù OBSØ Ú©ÙÚÚ©",
+  "export.mixingAudio": "Ø¯Ø± Ø­Ø§Ù ÙÛÚ©Ø³ Ú©Ø±Ø¯Ù ØµØ¯Ø§",
+  "export.nameNeedsToBeAFileName": "ÙØ§Ù Ø¨Ø§ÛØ¯ ÙØ§Ù ÛÚ© ÙØ§ÛÙ Ø¨Ø§Ø´Ø¯: Ø®Ø§ÙÛ ÙØ¨Ø§Ø´Ø¯ Ù Ø¨Ø¯ÙÙ / \\ : * ? \" < > |",
+  "export.noTransparency": "Ø§ÛÙ ÙØ§ÙØ¨ Ø´ÙØ§ÙÛØª Ø±Ø§ ÙÚ¯Ù ÙÙÛâØ¯Ø§Ø±Ø¯: Ø¨Ø®Ø´âÙØ§Û Ø´ÙØ§Ù Ø³ÛØ§Ù ÙÛâØ´ÙÙØ¯. ProRes 4444 ÛØ§ VP9 alpha Ø¢Ù Ø±Ø§ ÙÚ¯Ù ÙÛâØ¯Ø§Ø±ÙØ¯.",
+  "export.notOnThisDevice": "Ø¯Ø± Ø§ÛÙ Ø¯Ø³ØªÚ¯Ø§Ù ÙÛØ³Øª",
+  "export.nothingTimelineExport": "ÚÛØ²Û Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ Ø¨Ø±Ø§Û Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯",
+  "export.nothingToExport": "ÚÛØ²Û Ø¨Ø±Ø§Û Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯",
+  "export.output": "Ø®Ø±ÙØ¬Û",
+  "export.playsEverywhere": "ÙÙÙâØ¬Ø§ ÙØ§Ø¨Ù Ù¾Ø®Ø´ Ø§Ø³Øª",
+  "export.preparing": "Ø¯Ø± Ø­Ø§Ù Ø¢ÙØ§Ø¯ÙâØ³Ø§Ø²Ûâ¦",
+  "export.renderingInSoftware": "Ø±ÙØ¯Ø± Ø¯ÙØ¨Ø§Ø±Ù Ø¨Ø§ Ø±ÙØ²Ú¯Ø°Ø§Ø± Ú©ÙØ¯ØªØ±",
+  "export.renderingVideo": "Ø¯Ø± Ø­Ø§Ù Ø±ÙØ¯Ø± Ú©Ø±Ø¯Ù ÙÛØ¯Ø¦Ù",
+  "export.replace": "Ø¬Ø§ÛÚ¯Ø²ÛÙÛ",
+  "export.replaceFileMessage": "{0} Ø§Ø² ÙØ¨Ù ÙØ¬ÙØ¯ Ø¯Ø§Ø±Ø¯. Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø¢Ù Ø±Ø§ Ø¬Ø§ÛÚ¯Ø²ÛÙ ÙÛâÚ©ÙØ¯.",
+  "export.replaceFileTitle": "ÙØ§ÛÙ Ø¬Ø§ÛÚ¯Ø²ÛÙ Ø´ÙØ¯Ø",
+  "export.resolution": "Ø±Ø²ÙÙÙØ´Ù",
+  "export.showInFolder": "ÙÙØ§ÛØ´ Ø¯Ø± Ù¾ÙØ´Ù",
+  "export.smallest": "Ú©ÙÚÚ©âØªØ±ÛÙ",
+  "export.summary": "Ø®ÙØ§ØµÙ",
+  "export.tenBitColour": "Ø±ÙÚ¯ 10-bit",
+  "export.timelineSize": "Ø®Ø· Ø²ÙØ§Ù",
+  "export.toneMapped": "Ø¨Ø§ Tone MappingØ ÙÙÙâØ¬Ø§ Ù¾Ø®Ø´ ÙÛâØ´ÙØ¯",
+  "format.almostDone": "ØªÙØ±ÛØ¨Ø§Ù ØªÙØ§Ù Ø´Ø¯",
+  "format.anHourAgo": "ÛÚ© Ø³Ø§Ø¹Øª Ù¾ÛØ´",
+  "format.daysAgo": "{0} Ø±ÙØ² Ù¾ÛØ´",
+  "format.hoursAgo": "{0} Ø³Ø§Ø¹Øª Ù¾ÛØ´",
+  "format.hoursMinutes": "{0} Ø³Ø§Ø¹Øª Ù {1} Ø¯ÙÛÙÙ",
+  "format.justNow": "ÙÙÛÙ Ø§ÙØ§Ù",
+  "format.minutes": "{0} Ø¯ÙÛÙÙ",
+  "format.minutesAgo": "{0} Ø¯ÙÛÙÙ Ù¾ÛØ´",
+  "format.minutesSecondsLeft": "{0}m {1}s Ø¨Ø§ÙÛ ÙØ§ÙØ¯Ù",
+  "format.monthsAgo": "{0} ÙØ§Ù Ù¾ÛØ´",
+  "format.sLeft": "{0}s Ø¨Ø§ÙÛ ÙØ§ÙØ¯Ù",
+  "format.seconds": "{0} Ø«Ø§ÙÛÙ",
+  "format.yesterday": "Ø¯ÛØ±ÙØ²",
+  "keyframesPane.addRemoveKeyPlayhead": "Ø§ÙØ²ÙØ¯Ù ÛØ§ Ø­Ø°Ù Ú©ÛâÙØ±ÛÙ Ø¯Ø± Ø¬Ø§Û ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "keyframesPane.clearAllKeys": "Ø­Ø°Ù ÙÙÙÙ Ú©ÛâÙØ±ÛÙâÙØ§",
+  "keyframesPane.curves": "ÙÙØ­ÙÛâÙØ§",
+  "keyframesPane.dopesheet": "Ø¨Ø±Ú¯ÙÙ Ú©ÛâÙØ±ÛÙâÙØ§",
+  "keyframesPane.easeIn": "ÙØ±Ù Ø¯Ø± ÙØ±ÙØ¯",
+  "keyframesPane.easeInAndOut": "ÙØ±Ù Ø¯Ø± ÙØ±ÙØ¯ Ù Ø®Ø±ÙØ¬",
+  "keyframesPane.easeOut": "ÙØ±Ù Ø¯Ø± Ø®Ø±ÙØ¬",
+  "keyframesPane.linear": "Ø®Ø·Û",
+  "keyframesPane.nextKey": "Ú©ÛâÙØ±ÛÙ Ø¨Ø¹Ø¯Û",
+  "keyframesPane.previousKey": "Ú©ÛâÙØ±ÛÙ ÙØ¨ÙÛ",
+  "keyframesPane.selectClipEditKeyframes": "Ø¨Ø±Ø§Û ÙÛØ±Ø§ÛØ´ Ú©ÛâÙØ±ÛÙâÙØ§ ÛÚ© Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "lib.exportAudio": "Ø°Ø®ÛØ±Ù ØµØ¯Ø§ Ø¨ÙâØ¹ÙÙØ§Ù",
+  "lib.fonts": "ÙÙÙâÙØ§",
+  "lib.importFont": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù ÙÙÙ",
+  "lib.importMedia": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù Ø±Ø³Ø§ÙÙ",
+  "lib.pickEffectFilterLibrary": "ÛÚ© Ø§ÙÚ©Øª ÛØ§ ÙÛÙØªØ± Ø§Ø² Ú©ØªØ§Ø¨Ø®Ø§ÙÙ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "lib.pngImage": "ØªØµÙÛØ± PNG",
+  "lib.saveFrame": "Ø°Ø®ÛØ±ÙÙ ÙØ±ÛÙ ÙÛØ¯ÛÙ Ø¨ÙâØ¹ÙÙØ§Ù",
+  "lib.wavAudio": "ØµØ¯Ø§Û WAV",
+  "mask.add": "Ø§ÙØ²ÙØ¯Ù",
+  "mask.addShape": "Ø§ÙØ²ÙØ¯Ù {0}",
+  "mask.circle": "Ø¯Ø§ÛØ±Ù",
+  "mask.count": "{0} ÙØ§Ø³Ú©",
+  "mask.expand": "Ú¯Ø³ØªØ±Ø´",
+  "mask.heart": "ÙÙØ¨",
+  "mask.intersect": "Ø§Ø´ØªØ±Ø§Ú©",
+  "mask.invert": "ÙØ§Ø±ÙÙÙ",
+  "mask.linear": "Ø®Ø·Û",
+  "mask.mirror": "Ø¢ÛÙÙ",
+  "mask.numbered": "ÙØ§Ø³Ú© {0}",
+  "mask.rectangle": "ÙØ³ØªØ·ÛÙ",
+  "mask.roundness": "Ú¯Ø±Ø¯Û Ú¯ÙØ´ÙâÙØ§",
+  "mask.star": "Ø³ØªØ§Ø±Ù",
+  "mask.subtract": "ØªÙØ±ÛÙ",
+  "mask.thickness": "Ø¶Ø®Ø§ÙØª",
+  "mask.title": "ÙØ§Ø³Ú©",
+  "mediaBin.importedFiles": "{0} ÙØ§ÛÙ ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù Ø´Ø¯",
+  "mediaBin.importedOneFile": "1 ÙØ§ÛÙ ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù Ø´Ø¯",
+  "mediaPane.adjustment": "ØªÙØ¸ÛÙ",
+  "mediaPane.adjustmentLayer": "ÙØ§ÛÙ ØªÙØ¸ÛÙ",
+  "mediaPane.adjustmentLayerHint": "ØªØ§ Ø²ÙØ§ÙÛ Ú©Ù Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯ Ø±ÙÚ¯ ÙÙÙ ÚÛØ²ÙØ§Û Ø²ÛØ± Ø®ÙØ¯Ø´ Ø±Ø§ ØªÙØ¸ÛÙ ÙÛâÚ©ÙØ¯. Ø¢Ù Ø±Ø§ Ø¨Ú¯Ø°Ø§Ø±ÛØ¯Ø Ø±ÙÚ¯Ø´ Ø±Ø§ ØªÙØ¸ÛÙ Ú©ÙÛØ¯Ø ÙÛÙØªØ± ÛØ§ LUT Ø¨Ù Ø¢Ù Ø§Ø¶Ø§ÙÙ Ú©ÙÛØ¯ Ù Ø¢Ù Ø±Ø§ Ø¨Ù Ø¨Ø§Ø²ÙâØ§Û Ú©Ù Ø¨Ø§ÛØ¯ Ø¨Ù¾ÙØ´Ø§ÙØ¯ Ø¨Ø±Ø´ Ø¯ÙÛØ¯.",
+  "mediaPane.adjustments": "ØªÙØ¸ÛÙØ§Øª Ø±ÙÚ¯",
+  "mediaPane.allMedia": "ÙÙÙ Ø±Ø³Ø§ÙÙâÙØ§",
+  "mediaPane.audioEffects": "Ø§ÙÚ©ØªâÙØ§Û ØµÙØªÛ",
+  "mediaPane.autoCaptions": "Ø²ÛØ±ÙÙÛØ³ Ø®ÙØ¯Ú©Ø§Ø±",
+  "mediaPane.dropToImport": "Ø¨Ø±Ø§Û ÙØ§Ø±Ø¯ Ú©Ø±Ø¯ÙØ ÙØ§ÛÙâÙØ§Û ÙÛØ¯ÛÙÛÛ Ù ØµÙØªÛ Ø±Ø§ Ø¯Ø± ÙØ± Ø¬Ø§Û Ù¾ÙØ¬Ø±Ù Ø±ÙØ§ Ú©ÙÛØ¯.",
+  "mediaPane.filter": "ÙÛÙØªØ±",
+  "mediaPane.filters": "ÙÛÙØªØ±ÙØ§",
+  "mediaPane.generated": "ØªÙÙÛØ¯Ø´Ø¯Ù",
+  "mediaPane.images": "ØªØµØ§ÙÛØ±",
+  "mediaPane.import": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù",
+  "mediaPane.importALut": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù LUT (.cube)",
+  "mediaPane.importing": "Ø¯Ø± Ø­Ø§Ù ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ùâ¦",
+  "mediaPane.languages": "Ø²Ø¨Ø§ÙâÙØ§",
+  "mediaPane.luts": "LUTÙØ§",
+  "mediaPane.lutsHint": "Ø¨Ø±Ø§Û Ø§Ø¹ÙØ§Ù ÛÚ© LUT Ø±ÙÛ Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø±ÙÛ Ø¢Ù Ú©ÙÛÚ© Ú©ÙÛØ¯Ø ÛØ§ Ø¢Ù Ø±Ø§ Ø¨ÙâØ¹ÙÙØ§Ù ÙØ§ÛÙ Ø±ÙÛ Ø®Ø· Ø²ÙØ§Ù Ø¨Ú©Ø´ÛØ¯.",
+  "mediaPane.myTemplates": "ÙØ§ÙØ¨ÙØ§Û ÙÙ",
+  "mediaPane.noLutsYet": "ÙÙÙØ² LUTÛ ÙØ¯Ø§Ø±ÛØ¯. ÛÚ© ÙØ§ÛÙ â.cube Ø§Ø² ÙØ± Ø§Ø¨Ø²Ø§Ø± Ø§ØµÙØ§Ø­ Ø±ÙÚ¯ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯ ØªØ§ Ø§ÛÙØ¬Ø§ Ø§Ø² Ø¢Ù Ø§Ø³ØªÙØ§Ø¯Ù Ú©ÙÛØ¯.",
+  "mediaPane.noTemplatesYetMark": "ÙÙÙØ² ÙØ§ÙØ¨Ø§Û ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯. Media Ø±Ø§ Ø¨ÙâØ¹ÙÙØ§Ù Slot Ø¹ÙØ§ÙØª Ø¨Ø²ÙÛØ¯ Ù Ø³Ù¾Ø³ Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø±Ø§ Ø¨ÙâØµÙØ±Øª ÙØ§ÙØ¨ Ø°Ø®ÛØ±Ù Ú©ÙÛØ¯.",
+  "mediaPane.nothingKindProject": "ÙÛÚ ÙÙØ±Ø¯Û Ø§Ø² Ø§ÛÙ ÙÙØ¹ Ø¯Ø± Ø§ÛÙ Ù¾Ø±ÙÚÙ ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯.",
+  "mediaPane.nothingReadAloudYet": "ÙÙÙØ² ÚÛØ²Û Ø®ÙØ§ÙØ¯Ù ÙØ´Ø¯Ù Ø§Ø³Øª. ØªØ¨Ø¯ÛÙ ÙØªÙ Ø¨Ù Ú¯ÙØªØ§Ø± ØµØ¯Ø§Û Ø®ÙØ¯ Ø±Ø§ Ø§ÛÙØ¬Ø§ ÙÛâÚ¯Ø°Ø§Ø±Ø¯.",
+  "mediaPane.nothingRenderedYetRight": "ÙÙÙØ² ÚÛØ²Û Ø±ÙØ¯Ø± ÙØ´Ø¯Ù Ø§Ø³Øª. Ø±ÙÛ ÛÚ© Ú©ÙÛÙ¾ Ø¯Ø± ØªØ§ÛÙâÙØ§ÛÙ Ø±Ø§Ø³ØªâÚ©ÙÛÚ© Ú©ÙÛØ¯ Ù ØµØ¯Ø§Û Ø¢Ù Ø±Ø§ Ø±ÙØ¯Ø± Ú©ÙÛØ¯ ØªØ§ Ø§ÛÙØ¬Ø§ ÙØ±Ø§Ø± Ø¨Ú¯ÛØ±Ø¯.",
+  "mediaPane.preparing": "Ø¯Ø± Ø­Ø§Ù Ø¢ÙØ§Ø¯ÙâØ³Ø§Ø²Û {0}Ùª",
+  "mediaPane.processed": "Ù¾Ø±Ø¯Ø§Ø²Ø´âØ´Ø¯Ù",
+  "mediaPane.reloadCustomEffects": "Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û ÙØ¬Ø¯Ø¯ Ø§ÙÚ©ØªâÙØ§Û Ø³ÙØ§Ø±Ø´Û",
+  "mediaPane.saveProjectTemplate": "Ø°Ø®ÛØ±Ù Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨ÙâØ¹ÙÙØ§Ù ÙØ§ÙØ¨",
+  "mediaPane.shapeArrow": "Ù¾ÛÚ©Ø§Ù",
+  "mediaPane.shapeCircle": "Ø¯Ø§ÛØ±Ù",
+  "mediaPane.shapeDoubleArrow": "Ù¾ÛÚ©Ø§Ù Ø¯ÙØ·Ø±ÙÙ",
+  "mediaPane.shapeHeart": "ÙÙØ¨",
+  "mediaPane.shapeHexagon": "Ø´Ø´âØ¶ÙØ¹Û",
+  "mediaPane.shapeLine": "Ø®Ø·",
+  "mediaPane.shapeParallelogram": "ÙØªÙØ§Ø²ÛâØ§ÙØ§Ø¶ÙØ§Ø¹",
+  "mediaPane.shapePentagon": "Ù¾ÙØ¬âØ¶ÙØ¹Û",
+  "mediaPane.shapePill": "Ú©Ù¾Ø³ÙÙ",
+  "mediaPane.shapeRing": "Ø­ÙÙÙ",
+  "mediaPane.shapeRounded": "ÙØ±Ø¨Ø¹ Ú¯ÙØ´ÙâÚ¯Ø±Ø¯",
+  "mediaPane.shapeSquare": "ÙØ±Ø¨Ø¹",
+  "mediaPane.shapeStar": "Ø³ØªØ§Ø±Ù",
+  "mediaPane.shapeTrapezoid": "Ø°ÙØ²ÙÙÙ",
+  "mediaPane.shapeTriangle": "ÙØ«ÙØ«",
+  "mediaPane.shapes": "Ø´Ú©ÙâÙØ§",
+  "mediaPane.soon": "Ø¨ÙâØ²ÙØ¯Û",
+  "mediaPane.sortAdded": "ÙØ±ØªØ¨âØ³Ø§Ø²Û: Ø²ÙØ§Ù Ø§ÙØ²ÙØ¯Ù",
+  "mediaPane.sortName": "ÙØ±ØªØ¨âØ³Ø§Ø²Û: ÙØ§Ù",
+  "mediaPane.sortType": "ÙØ±ØªØ¨âØ³Ø§Ø²Û: ÙÙØ¹",
+  "mediaPane.stickers": "Ø§Ø³ØªÛÚ©Ø±ÙØ§",
+  "mediaPane.styles": "Ø³Ø¨Ú©âÙØ§",
+  "mediaPane.templates": "ÙØ§ÙØ¨âÙØ§",
   "mediaPane.transition": "Transition",
-  "mediaPane.transitions": "Transitionها",
-  "mediaPane.useTemplate": "استفاده از الگو",
-  "mediaPane.videoEffects": "افکت‌های ویدئویی",
-  "meters.clipLight": "چراغ کلیپ: وقتی میکس به حداکثر سطح برسد قرمز می‌شود.",
-  "meters.clipped": "میکس کلیپ شد: یک نمونه به حداکثر سطح رسید. برای پاک کردن کلیک کنید.",
-  "meters.peak": "اوج: بلندترین سطح لحظهٔ اخیر، به dB زیر مقیاس کامل.",
-  "modal.copied": "کپی شد",
-  "monitor.drawnSlowly": "Concat پیش‌نمایش را به روش کند و بدون افکت رسم می‌کند، تا زمانی که دوباره راه‌اندازی شود.",
-  "monitor.previewFailed": "پیش‌نمایش ناموفق بود: {0}",
-  "monitor.previewMissing": "پیش‌نمایش ناموفق بود: {0} گم شده است.",
-  "motion.amount": "مقدار",
-  "motion.animate": "پویانمایی",
-  "motion.breathe": "نفس",
-  "motion.drop": "افتادن",
-  "motion.fade": "محو",
-  "motion.flicker": "سوسو",
-  "motion.flip": "برگرداندن",
-  "motion.float": "شناور",
-  "motion.heartbeat": "ضربان قلب",
-  "motion.in": "ورود",
-  "motion.jitter": "لرزه",
-  "motion.lap": "دور",
-  "motion.length": "مدت",
-  "motion.loop": "حلقه",
-  "motion.out": "خروج",
-  "motion.pop": "پرش",
-  "motion.pulse": "تپش",
-  "motion.rise": "برخاستن",
-  "motion.slideDown": "لغزش به پایین",
-  "motion.slideLeft": "لغزش به چپ",
-  "motion.slideRight": "لغزش به راست",
-  "motion.slideUp": "لغزش به بالا",
-  "motion.spin": "چرخش",
-  "motion.spinLoop": "چرخش",
-  "motion.squash": "فشردگی",
-  "motion.sway": "تاب",
-  "motion.swing": "تاب خوردن",
-  "motion.wiggle": "لرزش",
-  "motion.zoomIn": "بزرگ‌نمایی",
-  "motion.zoomOut": "کوچک‌نمایی",
-  "paneSwitcher.addAPanel": "افزودن پنل",
-  "paneSwitcher.changeWhatPanelShows": "محتوای این پنل را تغییر دهید یا آن را روی پنل دیگری بکشید",
-  "paneSwitcher.inspector": "بازرس",
-  "paneSwitcher.library": "کتابخانه",
-  "paneSwitcher.onlyPanel": "فقط همین پنل",
-  "paneSwitcher.removePanel": "حذف پنل",
-  "paneSwitcher.timeline": "تایم‌لاین",
-  "phone.canvas": "بوم",
-  "phoneCaptions.arabic": "عربی",
-  "phoneCaptions.carriesOn": "اگر این پنل را ببندی ادامه پیدا می‌کند.",
-  "phoneCaptions.clip": "کلیپ",
-  "phoneCaptions.clipAt": "{0} در {1}",
-  "phoneCaptions.didNotStart": "زیرنویس‌ها شروع نشدند.",
-  "phoneCaptions.discard": "دور انداختن",
-  "phoneCaptions.dutch": "هلندی",
-  "phoneCaptions.english": "انگلیسی",
-  "phoneCaptions.german": "آلمانی",
-  "phoneCaptions.korean": "کره‌ای",
-  "phoneCaptions.linesHeard": "{0} خط شنیده شد. پیش از قرار دادن، اصلاحشان کن.",
-  "phoneCaptions.noSound": "اول یک ویدیو یا صدای دارای گفتار اضافه کن.",
-  "phoneCaptions.nothingSaid": "در آن کلیپ چیزی گفته نشد.",
-  "phoneCaptions.oneLineHeard": "۱ خط شنیده شد. پیش از قرار دادن، اصلاحش کن.",
-  "phoneCaptions.place": "قرار دادن",
-  "phoneCaptions.russian": "روسی",
-  "phoneCaptions.speechModel": "مدل گفتار",
-  "phoneCaptions.transcribe": "تبدیل به متن",
-  "phoneCaptions.turkish": "ترکی",
-  "phoneCaptions.urdu": "اردو",
-  "phoneCatalogue.didNotLoad": "فهرست بارگذاری نشد.",
-  "phoneCatalogue.nothingApplied": "هنوز چیزی اعمال نشده: یکی را از مرور انتخاب کن.",
-  "phoneCatalogue.nothingMatches": "موردی پیدا نشد.",
-  "phoneCatalogue.nothingToAdjust": "چیزی برای تنظیم نیست.",
-  "phoneCatalogue.search": "جستجو در {0}",
-  "phoneCatalogue.selectToAdjust": "یک کلیپ انتخاب کن تا موارد روی آن را تنظیم کنی.",
-  "phoneCatalogue.selectToApply": "یک کلیپ انتخاب کن تا اعمال کنی.",
-  "phoneClipLook.allAlong": "در تمام مدت",
-  "phoneClipLook.animation": "انیمیشن",
-  "phoneClipLook.band": "نوار",
-  "phoneClipLook.box": "کادر",
-  "phoneClipLook.comesOn": "هنگام ورود",
-  "phoneClipLook.goesOff": "هنگام خروج",
-  "phoneClipLook.keepInside": "نگه داشتن درون",
-  "phoneClipLook.keepOutside": "نگه داشتن بیرون",
-  "phoneClipLook.oneLap": "یک دور",
-  "phoneClipLook.slideDown": "لغزش به پایین",
-  "phoneClipLook.slideLeft": "لغزش به چپ",
-  "phoneClipLook.slideRight": "لغزش به راست",
-  "phoneClipLook.slideUp": "لغزش به بالا",
-  "phoneClipLook.zoomIn": "بزرگ‌نمایی",
-  "phoneClipLook.zoomOut": "کوچک‌نمایی",
-  "phoneCommon.back": "بازگشت",
-  "phoneCommon.done": "تمام",
-  "phoneCommon.loading": "در حال بارگذاری...",
-  "phoneCommon.none": "هیچ",
-  "phoneCommon.ok": "تأیید",
-  "phoneCommon.rename": "تغییر نام",
-  "phoneCommon.reset": "بازنشانی",
-  "phoneCommon.search": "جستجو",
-  "phoneCommon.volume": "بلندی صدا",
-  "phoneCover.fromPhotos": "از عکس‌ها",
-  "phoneCover.image": "کاور",
-  "phoneCover.named": "روی کارت پروژه نمایش داده می‌شود.",
-  "phoneCover.thisFrame": "این فریم",
-  "phoneCover.title": "کاور",
-  "phoneCover.unnamed": "یک فریم از ابتدای ویرایش، تا وقتی خودت یکی انتخاب کنی.",
-  "phoneCover.useEdits": "استفاده از فریم ویرایش",
-  "phoneEditor.aspect": "نسبت",
-  "phoneEditor.change": "تغییر",
-  "phoneEditor.didNotWork": "{0} انجام نشد.",
-  "phoneEditor.exportNotStarted": "خروجی گرفتن شروع نشد.",
-  "phoneEditor.exportSettings": "تنظیمات خروجی",
-  "phoneEditor.fullScreen": "تمام‌صفحه",
-  "phoneEditor.keyframe": "کی‌فریم",
-  "phoneEditor.leaveFullScreen": "خروج از تمام‌صفحه",
-  "phoneEditor.move": "جابه‌جایی",
-  "phoneEditor.moveInsideToFreeze": "برای ثابت کردن، نشانگر پخش را داخل کلیپ ببر.",
-  "phoneEditor.overlay": "رویه",
-  "phoneEditor.reverseNotStarted": "معکوس‌سازی شروع نشد.",
-  "phoneEditor.reverseRunning": "یک معکوس‌سازی از قبل در حال اجراست.",
-  "phoneEditor.reversing": "در حال معکوس‌سازی {0}٪",
-  "phoneEditor.saveAndClose": "ذخیره و بستن",
-  "phoneEditor.selectClipFirst": "اول یک کلیپ انتخاب کن.",
-  "phoneEditor.slowerPreview": "پیش‌نمایش در این گوشی در حالت کندتری اجرا می‌شود. خروجی تحت تأثیر نیست.",
-  "phoneEditor.split": "برش",
-  "phoneEditor.sticker": "استیکر",
-  "phoneEditor.trim": "کوتاه کردن",
-  "phoneEditor.unmute": "باز کردن بی‌صدایی",
-  "phoneEditor.wouldNotOpen": "پروژه باز نشد.",
-  "phoneEngine.noEngine": "این نسخه از Concat بدون موتورش ساخته شده است.",
-  "phoneEngine.wouldNotStart": "موتور Concat شروع نشد: {0}",
-  "phoneEngineFailed.body": "پروژه‌هایت دست‌نخورده‌اند. نصب دوباره Concat معمولاً این مشکل را حل می‌کند؛ اگر نشد، آن را همراه با مدل گوشی‌ات در github.com/jub0t/Concat/issues گزارش کن.",
-  "phoneEngineFailed.title": "Concat شروع نمی‌شود",
-  "phoneExport.alreadyRunning": "یک خروجی گرفتن از قبل در حال اجراست.",
-  "phoneExport.cancelled": "لغو شد",
-  "phoneExport.channel": "خروجی‌ها",
-  "phoneExport.estimate": "حدود {0}",
-  "phoneExport.higher": "کیفیت بالاتر",
-  "phoneExport.quality": "کیفیت",
-  "phoneExport.recommended": "پیشنهادی",
-  "phoneExport.savedInAppOnly": "فقط در برنامه ذخیره شد: {0}",
-  "phoneExport.savedToMovies": "در Movies/Concat ذخیره شد",
-  "phoneExport.shareVideo": "اشتراک‌گذاری ویدیو",
-  "phoneExport.smaller": "فایل کوچک‌تر",
-  "phoneJobs.didNotWork": "انجام نشد.",
-  "phoneModels.builtIn": "داخلی",
-  "phonePanels.addText": "افزودن متن",
-  "phonePanels.aspectRatio": "نسبت تصویر",
-  "phonePanels.backgroundNote": "پشت ترک اصلی، جایی که تصویر کادر را پر نمی‌کند.",
-  "phonePanels.black": "سیاه",
-  "phonePanels.caption": "زیرنویس",
-  "phonePanels.captionNote": "کلمات مال این زیرنویس هستند؛ ظاهر، همه زیرنویس‌ها را تغییر می‌دهد.",
-  "phonePanels.duration": "مدت {0} ثانیه با سرعت {1}x",
-  "phonePanels.enterText": "متن را وارد کن",
-  "phonePanels.muteClip": "بی‌صدا کردن این کلیپ",
-  "phonePanels.mutedTap": "بی‌صدا: برای صدا بزن",
-  "phoneProjects.copyFailed": "کپی انجام نشد.",
-  "phoneProjects.copyName": "کپی {0}",
-  "phoneProjects.defaultName": "پروژه {0}",
-  "phoneProjects.deleteBody": "پروژه و پوشه‌اش برای همیشه حذف می‌شوند. رسانه‌ای که از گوشی انتخاب شده روی گوشی می‌ماند.",
-  "phoneProjects.deleteTitle": "«{0}» حذف شود؟",
-  "phoneProjects.inMemory": "موتور درون حافظه: بدون کتابخانه بومی ساخته شده",
-  "phoneProjects.newTagline": "ویدیو، عکس و صدا، روی گوشی تدوین می‌شود",
-  "phoneProjects.noMatch": "موردی برای «{0}» پیدا نشد.",
-  "phoneProjects.none": "هنوز پروژه‌ای نیست. از بالا یکی شروع کن.",
-  "phoneProjects.projects": "پروژه‌ها",
-  "phoneProjects.renameProject": "تغییر نام پروژه",
-  "phoneProjects.stopSearching": "توقف جستجو",
-  "phoneProjects.untitled": "بدون عنوان",
-  "phoneSettings.app": "برنامه",
-  "phoneSettings.captionsModels": "مدل‌های زیرنویس",
-  "phoneSettings.copied": "کپی شد",
-  "phoneSettings.copyDetails": "کپی جزئیات برای گزارش خطا",
-  "phoneSettings.deleteModel": "{0} حذف شود؟ {1} آزاد می‌کند؛ دوباره قابل دانلود است.",
-  "phoneSettings.keep": "نگه داشتن",
-  "phoneSettings.logSubject": "گزارش Concat {0}",
-  "phoneSettings.noLog": "هنوز گزارشی نیست.",
-  "phoneSettings.readAloudModels": "مدل‌های بلندخوانی",
-  "phoneSettings.ready": "آماده",
-  "phoneSettings.shareLog": "اشتراک‌گذاری گزارش",
-  "phoneSheetParts.englishOnly": "فقط انگلیسی",
-  "phoneSheetParts.noModels": "مدلی برای ارائه نیست.",
-  "phoneSheetParts.unpacking": "در حال بازکردن",
-  "phoneSheets.cancelled": "خروجی گرفتن لغو شد",
-  "phoneSheets.carriesOn": "اگر از برنامه بیرون بروی ادامه پیدا می‌کند.",
-  "phoneSheets.exported": "خروجی گرفته شد",
-  "phoneSheets.exporting": "در حال خروجی گرفتن از {0}",
-  "phoneSheets.failed": "خروجی گرفتن ناموفق بود",
-  "phoneSheets.progress": "{0}٪ - {1}",
-  "phoneSheets.share": "اشتراک‌گذاری",
-  "phoneSpeech.didNotStart": "خواندن شروع نشد.",
-  "phoneSpeech.hint": "چه چیزی گفته شود",
-  "phoneSpeech.phoneDefault": "پیش‌فرض گوشی",
-  "phoneSpeech.readAloud": "بلندخوانی",
-  "phoneSpeech.speak": "بگو و روی نشانگر پخش قرار بده",
-  "phoneStickers.add": "افزودن {0}",
-  "phoneStickers.none": "استیکرها در راه‌اند.",
-  "phoneTemplates.needsFiles": "این قالب به {0} فایل نیاز دارد. شما {1} انتخاب کردید.",
-  "phoneTemplates.none": "هنوز قالبی نیست. در پروژه، هر کلیپی را که باید کسی فایل خودش را جایش بگذارد انتخاب کنید و جای قالب را بزنید، سپس از منوی پروژه در اینجا ذخیره به‌عنوان قالب را انتخاب کنید.",
-  "phoneTemplates.oneSlot": "۱ جا",
-  "phoneTemplates.saveAs": "ذخیره به‌عنوان قالب",
-  "phoneTemplates.savedNoSlots": "قالب «{0}» ذخیره شد. هنوز جایی ندارد: در پروژه، هر کلیپی را که باید کسی فایل خودش را جایش بگذارد انتخاب کنید و جای قالب را بزنید.",
-  "phoneTemplates.slot": "جای قالب",
-  "phoneTemplates.slots": "{0} جا",
-  "phoneTimeline.addMedia": "افزودن رسانه",
-  "phoneTimeline.muted": "بی‌صدا",
-  "phoneVoiceover.discard": "دور انداختن",
-  "phoneVoiceover.hint": "از میکروفون ضبط می‌کند و روی نشانگر پخش قرار می‌گیرد.",
-  "phoneVoiceover.micFailed": "میکروفون شروع نشد.",
-  "phoneVoiceover.rec": "ضبط",
-  "phoneVoiceover.recording": "ضبط {0}",
-  "phoneVoiceover.stopAndPlace": "توقف و قرار دادن",
-  "previewPane.backToTimeline": "بازگشت به خط زمانی",
-  "previewPane.cropFree": "آزاد",
-  "previewPane.cropOriginal": "اصلی",
-  "previewPane.exitFullScreen": "خروج از تمام‌صفحه",
-  "previewPane.fitFramePane": "جای‌دادن فریم در پنل",
-  "previewPane.fullScreen": "پیش‌نمایش تمام‌صفحه",
-  "previewPane.half": "نصف",
-  "previewPane.lookPreview": "پیش‌نمایش · برای افزودن، روی کارت دوبار کلیک کنید",
-  "previewPane.nextFrame": "فریم بعدی",
-  "previewPane.nothingUnderThePlayhead": "چیزی زیر نشانگر پخش نیست",
-  "previewPane.pause": "مکث",
-  "previewPane.play": "پخش",
-  "previewPane.previousFrame": "فریم قبلی",
-  "previewPane.quarter": "یک‌چهارم",
-  "previewPane.saveFrameAs": "ذخیرهٔ فریم ویدیو به‌عنوان…",
-  "previewPane.source": "منبع",
-  "project.hdrMonitorNote": "مانیتور تا رسیدن پیش‌نمایش HDR، تایم‌لاین HDR را با Tone Mapping به SDR نشان می‌دهد.",
-  "project.output": "خروجی · {0}",
-  "project.project": "پروژه",
-  "relink.cantFind": "Concat این فایل‌ها را پیدا نمی‌کند. کلیپ‌هایشان تا وقتی آن‌ها را پیدا کنید، آفلاین روی تایم‌لاین می‌مانند.",
-  "relink.clips": "{0} کلیپ",
-  "relink.found": "{0} از {1} فایل گم‌شده پیدا شد",
-  "relink.locate": "پیدا کردن…",
-  "relink.locateFile": "پیدا کردن {0}",
-  "relink.missingMedia": "رسانه گمشده",
-  "relink.notInFolder": "هیچ‌یک از فایل‌های گم‌شده در {0} نیست",
-  "relink.notNow": "الان نه",
-  "relink.oneClip": "۱ کلیپ",
-  "relink.removeFromProject": "حذف از پروژه",
-  "relink.removed": "{0} از پروژه حذف شد",
-  "relink.searchFolder": "جستجو در یک پوشه…",
-  "relink.selectFolderContainingMedia": "پوشه حاوی فایل رسانه‌ایها را انتخاب کنید",
-  "settings.about": "درباره",
-  "settings.accent": "رنگ تأکید",
-  "settings.address": "آدرس",
-  "settings.addressHint": "جایی که اسکریپت‌ها و برنامه‌ها وصل می‌شوند: یک آدرس و یک پورت. 127.0.0.1 فقط همین دستگاه است.",
-  "settings.addressNote": "هنوز نشانی نیست. نشانی این‌طور است: 127.0.0.1.",
-  "settings.agentsConnectWithMcp": "عامل‌های هوش مصنوعی مانند Claude از راه MCP وصل می‌شوند: عامل را با ‎--mcp به این برنامه نشانی دهید. تا وقتی این روشن است، از راه این سرور کار می‌کنند و به پروژه‌ی روی صفحه دست نمی‌زنند.",
-  "settings.aheadOfReleases": "این ساخت، {0}، از هر نسخهٔ منتشرشده جدیدتر است.",
-  "settings.amber": "کهربایی",
-  "settings.appearance": "ظاهر",
-  "settings.applyAndStop": "اعمال و توقف",
-  "settings.automatic": "خودکار",
-  "settings.automation": "خودکارسازی",
-  "settings.checkForUpdates": "بررسی به‌روزرسانی‌ها",
-  "settings.checkingForUpdates": "در حال بررسی…",
-  "settings.chooseFile": "انتخاب فایل",
-  "settings.chooseModelFile": "فایل مدل بارگیری‌شده را انتخاب کنید",
-  "settings.clickMovesPlayhead": "کلیک نشانگر پخش را جابه‌جا می‌کند",
-  "settings.clickMovesPlayheadHint": "در حالت روشن، کلیک در هر جای تایم‌لاین نشانگر پخش را به همان‌جا می‌برد، چه روی یک کلیپ و چه روی یک ترک خالی. در حالت خاموش، فقط کلیک روی خط‌کش آن را جابه‌جا می‌کند و کلیک روی کلیپ فقط آن را انتخاب می‌کند.",
+  "mediaPane.transitions": "TransitionÙØ§",
+  "mediaPane.useTemplate": "Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø² Ø§ÙÚ¯Ù",
+  "mediaPane.videoEffects": "Ø§ÙÚ©ØªâÙØ§Û ÙÛØ¯Ø¦ÙÛÛ",
+  "meters.clipLight": "ÚØ±Ø§Øº Ú©ÙÛÙ¾: ÙÙØªÛ ÙÛÚ©Ø³ Ø¨Ù Ø­Ø¯Ø§Ú©Ø«Ø± Ø³Ø·Ø­ Ø¨Ø±Ø³Ø¯ ÙØ±ÙØ² ÙÛâØ´ÙØ¯.",
+  "meters.clipped": "ÙÛÚ©Ø³ Ú©ÙÛÙ¾ Ø´Ø¯: ÛÚ© ÙÙÙÙÙ Ø¨Ù Ø­Ø¯Ø§Ú©Ø«Ø± Ø³Ø·Ø­ Ø±Ø³ÛØ¯. Ø¨Ø±Ø§Û Ù¾Ø§Ú© Ú©Ø±Ø¯Ù Ú©ÙÛÚ© Ú©ÙÛØ¯.",
+  "meters.peak": "Ø§ÙØ¬: Ø¨ÙÙØ¯ØªØ±ÛÙ Ø³Ø·Ø­ ÙØ­Ø¸ÙÙ Ø§Ø®ÛØ±Ø Ø¨Ù dB Ø²ÛØ± ÙÙÛØ§Ø³ Ú©Ø§ÙÙ.",
+  "modal.copied": "Ú©Ù¾Û Ø´Ø¯",
+  "monitor.drawnSlowly": "Concat Ù¾ÛØ´âÙÙØ§ÛØ´ Ø±Ø§ Ø¨Ù Ø±ÙØ´ Ú©ÙØ¯ Ù Ø¨Ø¯ÙÙ Ø§ÙÚ©Øª Ø±Ø³Ù ÙÛâÚ©ÙØ¯Ø ØªØ§ Ø²ÙØ§ÙÛ Ú©Ù Ø¯ÙØ¨Ø§Ø±Ù Ø±Ø§ÙâØ§ÙØ¯Ø§Ø²Û Ø´ÙØ¯.",
+  "monitor.previewFailed": "Ù¾ÛØ´âÙÙØ§ÛØ´ ÙØ§ÙÙÙÙ Ø¨ÙØ¯: {0}",
+  "monitor.previewMissing": "Ù¾ÛØ´âÙÙØ§ÛØ´ ÙØ§ÙÙÙÙ Ø¨ÙØ¯: {0} Ú¯Ù Ø´Ø¯Ù Ø§Ø³Øª.",
+  "motion.amount": "ÙÙØ¯Ø§Ø±",
+  "motion.animate": "Ù¾ÙÛØ§ÙÙØ§ÛÛ",
+  "motion.breathe": "ÙÙØ³",
+  "motion.drop": "Ø§ÙØªØ§Ø¯Ù",
+  "motion.fade": "ÙØ­Ù",
+  "motion.flicker": "Ø³ÙØ³Ù",
+  "motion.flip": "Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙØ¯Ù",
+  "motion.float": "Ø´ÙØ§ÙØ±",
+  "motion.heartbeat": "Ø¶Ø±Ø¨Ø§Ù ÙÙØ¨",
+  "motion.in": "ÙØ±ÙØ¯",
+  "motion.jitter": "ÙØ±Ø²Ù",
+  "motion.lap": "Ø¯ÙØ±",
+  "motion.length": "ÙØ¯Øª",
+  "motion.loop": "Ø­ÙÙÙ",
+  "motion.out": "Ø®Ø±ÙØ¬",
+  "motion.pop": "Ù¾Ø±Ø´",
+  "motion.pulse": "ØªÙ¾Ø´",
+  "motion.rise": "Ø¨Ø±Ø®Ø§Ø³ØªÙ",
+  "motion.slideDown": "ÙØºØ²Ø´ Ø¨Ù Ù¾Ø§ÛÛÙ",
+  "motion.slideLeft": "ÙØºØ²Ø´ Ø¨Ù ÚÙ¾",
+  "motion.slideRight": "ÙØºØ²Ø´ Ø¨Ù Ø±Ø§Ø³Øª",
+  "motion.slideUp": "ÙØºØ²Ø´ Ø¨Ù Ø¨Ø§ÙØ§",
+  "motion.spin": "ÚØ±Ø®Ø´",
+  "motion.spinLoop": "ÚØ±Ø®Ø´",
+  "motion.squash": "ÙØ´Ø±Ø¯Ú¯Û",
+  "motion.sway": "ØªØ§Ø¨",
+  "motion.swing": "ØªØ§Ø¨ Ø®ÙØ±Ø¯Ù",
+  "motion.wiggle": "ÙØ±Ø²Ø´",
+  "motion.zoomIn": "Ø¨Ø²Ø±Ú¯âÙÙØ§ÛÛ",
+  "motion.zoomOut": "Ú©ÙÚÚ©âÙÙØ§ÛÛ",
+  "paneSwitcher.addAPanel": "Ø§ÙØ²ÙØ¯Ù Ù¾ÙÙ",
+  "paneSwitcher.changeWhatPanelShows": "ÙØ­ØªÙØ§Û Ø§ÛÙ Ù¾ÙÙ Ø±Ø§ ØªØºÛÛØ± Ø¯ÙÛØ¯ ÛØ§ Ø¢Ù Ø±Ø§ Ø±ÙÛ Ù¾ÙÙ Ø¯ÛÚ¯Ø±Û Ø¨Ú©Ø´ÛØ¯",
+  "paneSwitcher.inspector": "Ø¨Ø§Ø²Ø±Ø³",
+  "paneSwitcher.library": "Ú©ØªØ§Ø¨Ø®Ø§ÙÙ",
+  "paneSwitcher.onlyPanel": "ÙÙØ· ÙÙÛÙ Ù¾ÙÙ",
+  "paneSwitcher.removePanel": "Ø­Ø°Ù Ù¾ÙÙ",
+  "paneSwitcher.timeline": "ØªØ§ÛÙâÙØ§ÛÙ",
+  "phone.canvas": "Ø¨ÙÙ",
+  "phoneCaptions.arabic": "Ø¹Ø±Ø¨Û",
+  "phoneCaptions.carriesOn": "Ø§Ú¯Ø± Ø§ÛÙ Ù¾ÙÙ Ø±Ø§ Ø¨Ø¨ÙØ¯Û Ø§Ø¯Ø§ÙÙ Ù¾ÛØ¯Ø§ ÙÛâÚ©ÙØ¯.",
+  "phoneCaptions.clip": "Ú©ÙÛÙ¾",
+  "phoneCaptions.clipAt": "{0} Ø¯Ø± {1}",
+  "phoneCaptions.didNotStart": "Ø²ÛØ±ÙÙÛØ³âÙØ§ Ø´Ø±ÙØ¹ ÙØ´Ø¯ÙØ¯.",
+  "phoneCaptions.discard": "Ø¯ÙØ± Ø§ÙØ¯Ø§Ø®ØªÙ",
+  "phoneCaptions.dutch": "ÙÙÙØ¯Û",
+  "phoneCaptions.english": "Ø§ÙÚ¯ÙÛØ³Û",
+  "phoneCaptions.german": "Ø¢ÙÙØ§ÙÛ",
+  "phoneCaptions.korean": "Ú©Ø±ÙâØ§Û",
+  "phoneCaptions.linesHeard": "{0} Ø®Ø· Ø´ÙÛØ¯Ù Ø´Ø¯. Ù¾ÛØ´ Ø§Ø² ÙØ±Ø§Ø± Ø¯Ø§Ø¯ÙØ Ø§ØµÙØ§Ø­Ø´Ø§Ù Ú©Ù.",
+  "phoneCaptions.noSound": "Ø§ÙÙ ÛÚ© ÙÛØ¯ÛÙ ÛØ§ ØµØ¯Ø§Û Ø¯Ø§Ø±Ø§Û Ú¯ÙØªØ§Ø± Ø§Ø¶Ø§ÙÙ Ú©Ù.",
+  "phoneCaptions.nothingSaid": "Ø¯Ø± Ø¢Ù Ú©ÙÛÙ¾ ÚÛØ²Û Ú¯ÙØªÙ ÙØ´Ø¯.",
+  "phoneCaptions.oneLineHeard": "Û± Ø®Ø· Ø´ÙÛØ¯Ù Ø´Ø¯. Ù¾ÛØ´ Ø§Ø² ÙØ±Ø§Ø± Ø¯Ø§Ø¯ÙØ Ø§ØµÙØ§Ø­Ø´ Ú©Ù.",
+  "phoneCaptions.place": "ÙØ±Ø§Ø± Ø¯Ø§Ø¯Ù",
+  "phoneCaptions.russian": "Ø±ÙØ³Û",
+  "phoneCaptions.speechModel": "ÙØ¯Ù Ú¯ÙØªØ§Ø±",
+  "phoneCaptions.transcribe": "ØªØ¨Ø¯ÛÙ Ø¨Ù ÙØªÙ",
+  "phoneCaptions.turkish": "ØªØ±Ú©Û",
+  "phoneCaptions.urdu": "Ø§Ø±Ø¯Ù",
+  "phoneCatalogue.didNotLoad": "ÙÙØ±Ø³Øª Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û ÙØ´Ø¯.",
+  "phoneCatalogue.nothingApplied": "ÙÙÙØ² ÚÛØ²Û Ø§Ø¹ÙØ§Ù ÙØ´Ø¯Ù: ÛÚ©Û Ø±Ø§ Ø§Ø² ÙØ±ÙØ± Ø§ÙØªØ®Ø§Ø¨ Ú©Ù.",
+  "phoneCatalogue.nothingMatches": "ÙÙØ±Ø¯Û Ù¾ÛØ¯Ø§ ÙØ´Ø¯.",
+  "phoneCatalogue.nothingToAdjust": "ÚÛØ²Û Ø¨Ø±Ø§Û ØªÙØ¸ÛÙ ÙÛØ³Øª.",
+  "phoneCatalogue.search": "Ø¬Ø³ØªØ¬Ù Ø¯Ø± {0}",
+  "phoneCatalogue.selectToAdjust": "ÛÚ© Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨ Ú©Ù ØªØ§ ÙÙØ§Ø±Ø¯ Ø±ÙÛ Ø¢Ù Ø±Ø§ ØªÙØ¸ÛÙ Ú©ÙÛ.",
+  "phoneCatalogue.selectToApply": "ÛÚ© Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨ Ú©Ù ØªØ§ Ø§Ø¹ÙØ§Ù Ú©ÙÛ.",
+  "phoneClipLook.allAlong": "Ø¯Ø± ØªÙØ§Ù ÙØ¯Øª",
+  "phoneClipLook.animation": "Ø§ÙÛÙÛØ´Ù",
+  "phoneClipLook.band": "ÙÙØ§Ø±",
+  "phoneClipLook.box": "Ú©Ø§Ø¯Ø±",
+  "phoneClipLook.comesOn": "ÙÙÚ¯Ø§Ù ÙØ±ÙØ¯",
+  "phoneClipLook.goesOff": "ÙÙÚ¯Ø§Ù Ø®Ø±ÙØ¬",
+  "phoneClipLook.keepInside": "ÙÚ¯Ù Ø¯Ø§Ø´ØªÙ Ø¯Ø±ÙÙ",
+  "phoneClipLook.keepOutside": "ÙÚ¯Ù Ø¯Ø§Ø´ØªÙ Ø¨ÛØ±ÙÙ",
+  "phoneClipLook.oneLap": "ÛÚ© Ø¯ÙØ±",
+  "phoneClipLook.slideDown": "ÙØºØ²Ø´ Ø¨Ù Ù¾Ø§ÛÛÙ",
+  "phoneClipLook.slideLeft": "ÙØºØ²Ø´ Ø¨Ù ÚÙ¾",
+  "phoneClipLook.slideRight": "ÙØºØ²Ø´ Ø¨Ù Ø±Ø§Ø³Øª",
+  "phoneClipLook.slideUp": "ÙØºØ²Ø´ Ø¨Ù Ø¨Ø§ÙØ§",
+  "phoneClipLook.zoomIn": "Ø¨Ø²Ø±Ú¯âÙÙØ§ÛÛ",
+  "phoneClipLook.zoomOut": "Ú©ÙÚÚ©âÙÙØ§ÛÛ",
+  "phoneCommon.back": "Ø¨Ø§Ø²Ú¯Ø´Øª",
+  "phoneCommon.done": "ØªÙØ§Ù",
+  "phoneCommon.loading": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û...",
+  "phoneCommon.none": "ÙÛÚ",
+  "phoneCommon.ok": "ØªØ£ÛÛØ¯",
+  "phoneCommon.rename": "ØªØºÛÛØ± ÙØ§Ù",
+  "phoneCommon.reset": "Ø¨Ø§Ø²ÙØ´Ø§ÙÛ",
+  "phoneCommon.search": "Ø¬Ø³ØªØ¬Ù",
+  "phoneCommon.volume": "Ø¨ÙÙØ¯Û ØµØ¯Ø§",
+  "phoneCover.fromPhotos": "Ø§Ø² Ø¹Ú©Ø³âÙØ§",
+  "phoneCover.image": "Ú©Ø§ÙØ±",
+  "phoneCover.named": "Ø±ÙÛ Ú©Ø§Ø±Øª Ù¾Ø±ÙÚÙ ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯.",
+  "phoneCover.thisFrame": "Ø§ÛÙ ÙØ±ÛÙ",
+  "phoneCover.title": "Ú©Ø§ÙØ±",
+  "phoneCover.unnamed": "ÛÚ© ÙØ±ÛÙ Ø§Ø² Ø§Ø¨ØªØ¯Ø§Û ÙÛØ±Ø§ÛØ´Ø ØªØ§ ÙÙØªÛ Ø®ÙØ¯Øª ÛÚ©Û Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛ.",
+  "phoneCover.useEdits": "Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø² ÙØ±ÛÙ ÙÛØ±Ø§ÛØ´",
+  "phoneEditor.aspect": "ÙØ³Ø¨Øª",
+  "phoneEditor.change": "ØªØºÛÛØ±",
+  "phoneEditor.didNotWork": "{0} Ø§ÙØ¬Ø§Ù ÙØ´Ø¯.",
+  "phoneEditor.exportNotStarted": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø´Ø±ÙØ¹ ÙØ´Ø¯.",
+  "phoneEditor.exportSettings": "ØªÙØ¸ÛÙØ§Øª Ø®Ø±ÙØ¬Û",
+  "phoneEditor.fullScreen": "ØªÙØ§ÙâØµÙØ­Ù",
+  "phoneEditor.keyframe": "Ú©ÛâÙØ±ÛÙ",
+  "phoneEditor.leaveFullScreen": "Ø®Ø±ÙØ¬ Ø§Ø² ØªÙØ§ÙâØµÙØ­Ù",
+  "phoneEditor.move": "Ø¬Ø§Ø¨ÙâØ¬Ø§ÛÛ",
+  "phoneEditor.moveInsideToFreeze": "Ø¨Ø±Ø§Û Ø«Ø§Ø¨Øª Ú©Ø±Ø¯ÙØ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø±Ø§ Ø¯Ø§Ø®Ù Ú©ÙÛÙ¾ Ø¨Ø¨Ø±.",
+  "phoneEditor.overlay": "Ø±ÙÛÙ",
+  "phoneEditor.reverseNotStarted": "ÙØ¹Ú©ÙØ³âØ³Ø§Ø²Û Ø´Ø±ÙØ¹ ÙØ´Ø¯.",
+  "phoneEditor.reverseRunning": "ÛÚ© ÙØ¹Ú©ÙØ³âØ³Ø§Ø²Û Ø§Ø² ÙØ¨Ù Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§Ø³Øª.",
+  "phoneEditor.reversing": "Ø¯Ø± Ø­Ø§Ù ÙØ¹Ú©ÙØ³âØ³Ø§Ø²Û {0}Ùª",
+  "phoneEditor.saveAndClose": "Ø°Ø®ÛØ±Ù Ù Ø¨Ø³ØªÙ",
+  "phoneEditor.selectClipFirst": "Ø§ÙÙ ÛÚ© Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨ Ú©Ù.",
+  "phoneEditor.slowerPreview": "Ù¾ÛØ´âÙÙØ§ÛØ´ Ø¯Ø± Ø§ÛÙ Ú¯ÙØ´Û Ø¯Ø± Ø­Ø§ÙØª Ú©ÙØ¯ØªØ±Û Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯. Ø®Ø±ÙØ¬Û ØªØ­Øª ØªØ£Ø«ÛØ± ÙÛØ³Øª.",
+  "phoneEditor.split": "Ø¨Ø±Ø´",
+  "phoneEditor.sticker": "Ø§Ø³ØªÛÚ©Ø±",
+  "phoneEditor.trim": "Ú©ÙØªØ§Ù Ú©Ø±Ø¯Ù",
+  "phoneEditor.unmute": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù Ø¨ÛâØµØ¯Ø§ÛÛ",
+  "phoneEditor.wouldNotOpen": "Ù¾Ø±ÙÚÙ Ø¨Ø§Ø² ÙØ´Ø¯.",
+  "phoneEngine.noEngine": "Ø§ÛÙ ÙØ³Ø®Ù Ø§Ø² Concat Ø¨Ø¯ÙÙ ÙÙØªÙØ±Ø´ Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§Ø³Øª.",
+  "phoneEngine.wouldNotStart": "ÙÙØªÙØ± Concat Ø´Ø±ÙØ¹ ÙØ´Ø¯: {0}",
+  "phoneEngineFailed.body": "Ù¾Ø±ÙÚÙâÙØ§ÛØª Ø¯Ø³ØªâÙØ®ÙØ±Ø¯ÙâØ§ÙØ¯. ÙØµØ¨ Ø¯ÙØ¨Ø§Ø±Ù Concat ÙØ¹ÙÙÙØ§Ù Ø§ÛÙ ÙØ´Ú©Ù Ø±Ø§ Ø­Ù ÙÛâÚ©ÙØ¯Ø Ø§Ú¯Ø± ÙØ´Ø¯Ø Ø¢Ù Ø±Ø§ ÙÙØ±Ø§Ù Ø¨Ø§ ÙØ¯Ù Ú¯ÙØ´ÛâØ§Øª Ø¯Ø± github.com/jub0t/Concat/issues Ú¯Ø²Ø§Ø±Ø´ Ú©Ù.",
+  "phoneEngineFailed.title": "Concat Ø´Ø±ÙØ¹ ÙÙÛâØ´ÙØ¯",
+  "phoneExport.alreadyRunning": "ÛÚ© Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø§Ø² ÙØ¨Ù Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§Ø³Øª.",
+  "phoneExport.cancelled": "ÙØºÙ Ø´Ø¯",
+  "phoneExport.channel": "Ø®Ø±ÙØ¬ÛâÙØ§",
+  "phoneExport.estimate": "Ø­Ø¯ÙØ¯ {0}",
+  "phoneExport.higher": "Ú©ÛÙÛØª Ø¨Ø§ÙØ§ØªØ±",
+  "phoneExport.quality": "Ú©ÛÙÛØª",
+  "phoneExport.recommended": "Ù¾ÛØ´ÙÙØ§Ø¯Û",
+  "phoneExport.savedInAppOnly": "ÙÙØ· Ø¯Ø± Ø¨Ø±ÙØ§ÙÙ Ø°Ø®ÛØ±Ù Ø´Ø¯: {0}",
+  "phoneExport.savedToMovies": "Ø¯Ø± Movies/Concat Ø°Ø®ÛØ±Ù Ø´Ø¯",
+  "phoneExport.shareVideo": "Ø§Ø´ØªØ±Ø§Ú©âÚ¯Ø°Ø§Ø±Û ÙÛØ¯ÛÙ",
+  "phoneExport.smaller": "ÙØ§ÛÙ Ú©ÙÚÚ©âØªØ±",
+  "phoneJobs.didNotWork": "Ø§ÙØ¬Ø§Ù ÙØ´Ø¯.",
+  "phoneModels.builtIn": "Ø¯Ø§Ø®ÙÛ",
+  "phonePanels.addText": "Ø§ÙØ²ÙØ¯Ù ÙØªÙ",
+  "phonePanels.aspectRatio": "ÙØ³Ø¨Øª ØªØµÙÛØ±",
+  "phonePanels.backgroundNote": "Ù¾Ø´Øª ØªØ±Ú© Ø§ØµÙÛØ Ø¬Ø§ÛÛ Ú©Ù ØªØµÙÛØ± Ú©Ø§Ø¯Ø± Ø±Ø§ Ù¾Ø± ÙÙÛâÚ©ÙØ¯.",
+  "phonePanels.black": "Ø³ÛØ§Ù",
+  "phonePanels.caption": "Ø²ÛØ±ÙÙÛØ³",
+  "phonePanels.captionNote": "Ú©ÙÙØ§Øª ÙØ§Ù Ø§ÛÙ Ø²ÛØ±ÙÙÛØ³ ÙØ³ØªÙØ¯Ø Ø¸Ø§ÙØ±Ø ÙÙÙ Ø²ÛØ±ÙÙÛØ³âÙØ§ Ø±Ø§ ØªØºÛÛØ± ÙÛâØ¯ÙØ¯.",
+  "phonePanels.duration": "ÙØ¯Øª {0} Ø«Ø§ÙÛÙ Ø¨Ø§ Ø³Ø±Ø¹Øª {1}x",
+  "phonePanels.enterText": "ÙØªÙ Ø±Ø§ ÙØ§Ø±Ø¯ Ú©Ù",
+  "phonePanels.muteClip": "Ø¨ÛâØµØ¯Ø§ Ú©Ø±Ø¯Ù Ø§ÛÙ Ú©ÙÛÙ¾",
+  "phonePanels.mutedTap": "Ø¨ÛâØµØ¯Ø§: Ø¨Ø±Ø§Û ØµØ¯Ø§ Ø¨Ø²Ù",
+  "phoneProjects.copyFailed": "Ú©Ù¾Û Ø§ÙØ¬Ø§Ù ÙØ´Ø¯.",
+  "phoneProjects.copyName": "Ú©Ù¾Û {0}",
+  "phoneProjects.defaultName": "Ù¾Ø±ÙÚÙ {0}",
+  "phoneProjects.deleteBody": "Ù¾Ø±ÙÚÙ Ù Ù¾ÙØ´ÙâØ§Ø´ Ø¨Ø±Ø§Û ÙÙÛØ´Ù Ø­Ø°Ù ÙÛâØ´ÙÙØ¯. Ø±Ø³Ø§ÙÙâØ§Û Ú©Ù Ø§Ø² Ú¯ÙØ´Û Ø§ÙØªØ®Ø§Ø¨ Ø´Ø¯Ù Ø±ÙÛ Ú¯ÙØ´Û ÙÛâÙØ§ÙØ¯.",
+  "phoneProjects.deleteTitle": "Â«{0}Â» Ø­Ø°Ù Ø´ÙØ¯Ø",
+  "phoneProjects.inMemory": "ÙÙØªÙØ± Ø¯Ø±ÙÙ Ø­Ø§ÙØ¸Ù: Ø¨Ø¯ÙÙ Ú©ØªØ§Ø¨Ø®Ø§ÙÙ Ø¨ÙÙÛ Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù",
+  "phoneProjects.newTagline": "ÙÛØ¯ÛÙØ Ø¹Ú©Ø³ Ù ØµØ¯Ø§Ø Ø±ÙÛ Ú¯ÙØ´Û ØªØ¯ÙÛÙ ÙÛâØ´ÙØ¯",
+  "phoneProjects.noMatch": "ÙÙØ±Ø¯Û Ø¨Ø±Ø§Û Â«{0}Â» Ù¾ÛØ¯Ø§ ÙØ´Ø¯.",
+  "phoneProjects.none": "ÙÙÙØ² Ù¾Ø±ÙÚÙâØ§Û ÙÛØ³Øª. Ø§Ø² Ø¨Ø§ÙØ§ ÛÚ©Û Ø´Ø±ÙØ¹ Ú©Ù.",
+  "phoneProjects.projects": "Ù¾Ø±ÙÚÙâÙØ§",
+  "phoneProjects.renameProject": "ØªØºÛÛØ± ÙØ§Ù Ù¾Ø±ÙÚÙ",
+  "phoneProjects.stopSearching": "ØªÙÙÙ Ø¬Ø³ØªØ¬Ù",
+  "phoneProjects.untitled": "Ø¨Ø¯ÙÙ Ø¹ÙÙØ§Ù",
+  "phoneSettings.app": "Ø¨Ø±ÙØ§ÙÙ",
+  "phoneSettings.captionsModels": "ÙØ¯ÙâÙØ§Û Ø²ÛØ±ÙÙÛØ³",
+  "phoneSettings.copied": "Ú©Ù¾Û Ø´Ø¯",
+  "phoneSettings.copyDetails": "Ú©Ù¾Û Ø¬Ø²Ø¦ÛØ§Øª Ø¨Ø±Ø§Û Ú¯Ø²Ø§Ø±Ø´ Ø®Ø·Ø§",
+  "phoneSettings.deleteModel": "{0} Ø­Ø°Ù Ø´ÙØ¯Ø {1} Ø¢Ø²Ø§Ø¯ ÙÛâÚ©ÙØ¯Ø Ø¯ÙØ¨Ø§Ø±Ù ÙØ§Ø¨Ù Ø¯Ø§ÙÙÙØ¯ Ø§Ø³Øª.",
+  "phoneSettings.keep": "ÙÚ¯Ù Ø¯Ø§Ø´ØªÙ",
+  "phoneSettings.logSubject": "Ú¯Ø²Ø§Ø±Ø´ Concat {0}",
+  "phoneSettings.noLog": "ÙÙÙØ² Ú¯Ø²Ø§Ø±Ø´Û ÙÛØ³Øª.",
+  "phoneSettings.readAloudModels": "ÙØ¯ÙâÙØ§Û Ø¨ÙÙØ¯Ø®ÙØ§ÙÛ",
+  "phoneSettings.ready": "Ø¢ÙØ§Ø¯Ù",
+  "phoneSettings.shareLog": "Ø§Ø´ØªØ±Ø§Ú©âÚ¯Ø°Ø§Ø±Û Ú¯Ø²Ø§Ø±Ø´",
+  "phoneSheetParts.englishOnly": "ÙÙØ· Ø§ÙÚ¯ÙÛØ³Û",
+  "phoneSheetParts.noModels": "ÙØ¯ÙÛ Ø¨Ø±Ø§Û Ø§Ø±Ø§Ø¦Ù ÙÛØ³Øª.",
+  "phoneSheetParts.unpacking": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø²Ú©Ø±Ø¯Ù",
+  "phoneSheets.cancelled": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙØºÙ Ø´Ø¯",
+  "phoneSheets.carriesOn": "Ø§Ú¯Ø± Ø§Ø² Ø¨Ø±ÙØ§ÙÙ Ø¨ÛØ±ÙÙ Ø¨Ø±ÙÛ Ø§Ø¯Ø§ÙÙ Ù¾ÛØ¯Ø§ ÙÛâÚ©ÙØ¯.",
+  "phoneSheets.exported": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø´Ø¯",
+  "phoneSheets.exporting": "Ø¯Ø± Ø­Ø§Ù Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø§Ø² {0}",
+  "phoneSheets.failed": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ ÙØ§ÙÙÙÙ Ø¨ÙØ¯",
+  "phoneSheets.progress": "{0}Ùª - {1}",
+  "phoneSheets.share": "Ø§Ø´ØªØ±Ø§Ú©âÚ¯Ø°Ø§Ø±Û",
+  "phoneSpeech.didNotStart": "Ø®ÙØ§ÙØ¯Ù Ø´Ø±ÙØ¹ ÙØ´Ø¯.",
+  "phoneSpeech.hint": "ÚÙ ÚÛØ²Û Ú¯ÙØªÙ Ø´ÙØ¯",
+  "phoneSpeech.phoneDefault": "Ù¾ÛØ´âÙØ±Ø¶ Ú¯ÙØ´Û",
+  "phoneSpeech.readAloud": "Ø¨ÙÙØ¯Ø®ÙØ§ÙÛ",
+  "phoneSpeech.speak": "Ø¨Ú¯Ù Ù Ø±ÙÛ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙØ±Ø§Ø± Ø¨Ø¯Ù",
+  "phoneStickers.add": "Ø§ÙØ²ÙØ¯Ù {0}",
+  "phoneStickers.none": "Ø§Ø³ØªÛÚ©Ø±ÙØ§ Ø¯Ø± Ø±Ø§ÙâØ§ÙØ¯.",
+  "phoneTemplates.needsFiles": "Ø§ÛÙ ÙØ§ÙØ¨ Ø¨Ù {0} ÙØ§ÛÙ ÙÛØ§Ø² Ø¯Ø§Ø±Ø¯. Ø´ÙØ§ {1} Ø§ÙØªØ®Ø§Ø¨ Ú©Ø±Ø¯ÛØ¯.",
+  "phoneTemplates.none": "ÙÙÙØ² ÙØ§ÙØ¨Û ÙÛØ³Øª. Ø¯Ø± Ù¾Ø±ÙÚÙØ ÙØ± Ú©ÙÛÙ¾Û Ø±Ø§ Ú©Ù Ø¨Ø§ÛØ¯ Ú©Ø³Û ÙØ§ÛÙ Ø®ÙØ¯Ø´ Ø±Ø§ Ø¬Ø§ÛØ´ Ø¨Ú¯Ø°Ø§Ø±Ø¯ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯ Ù Ø¬Ø§Û ÙØ§ÙØ¨ Ø±Ø§ Ø¨Ø²ÙÛØ¯Ø Ø³Ù¾Ø³ Ø§Ø² ÙÙÙÛ Ù¾Ø±ÙÚÙ Ø¯Ø± Ø§ÛÙØ¬Ø§ Ø°Ø®ÛØ±Ù Ø¨ÙâØ¹ÙÙØ§Ù ÙØ§ÙØ¨ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "phoneTemplates.oneSlot": "Û± Ø¬Ø§",
+  "phoneTemplates.saveAs": "Ø°Ø®ÛØ±Ù Ø¨ÙâØ¹ÙÙØ§Ù ÙØ§ÙØ¨",
+  "phoneTemplates.savedNoSlots": "ÙØ§ÙØ¨ Â«{0}Â» Ø°Ø®ÛØ±Ù Ø´Ø¯. ÙÙÙØ² Ø¬Ø§ÛÛ ÙØ¯Ø§Ø±Ø¯: Ø¯Ø± Ù¾Ø±ÙÚÙØ ÙØ± Ú©ÙÛÙ¾Û Ø±Ø§ Ú©Ù Ø¨Ø§ÛØ¯ Ú©Ø³Û ÙØ§ÛÙ Ø®ÙØ¯Ø´ Ø±Ø§ Ø¬Ø§ÛØ´ Ø¨Ú¯Ø°Ø§Ø±Ø¯ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯ Ù Ø¬Ø§Û ÙØ§ÙØ¨ Ø±Ø§ Ø¨Ø²ÙÛØ¯.",
+  "phoneTemplates.slot": "Ø¬Ø§Û ÙØ§ÙØ¨",
+  "phoneTemplates.slots": "{0} Ø¬Ø§",
+  "phoneTimeline.addMedia": "Ø§ÙØ²ÙØ¯Ù Ø±Ø³Ø§ÙÙ",
+  "phoneTimeline.muted": "Ø¨ÛâØµØ¯Ø§",
+  "phoneVoiceover.discard": "Ø¯ÙØ± Ø§ÙØ¯Ø§Ø®ØªÙ",
+  "phoneVoiceover.hint": "Ø§Ø² ÙÛÚ©Ø±ÙÙÙÙ Ø¶Ø¨Ø· ÙÛâÚ©ÙØ¯ Ù Ø±ÙÛ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙØ±Ø§Ø± ÙÛâÚ¯ÛØ±Ø¯.",
+  "phoneVoiceover.micFailed": "ÙÛÚ©Ø±ÙÙÙÙ Ø´Ø±ÙØ¹ ÙØ´Ø¯.",
+  "phoneVoiceover.rec": "Ø¶Ø¨Ø·",
+  "phoneVoiceover.recording": "Ø¶Ø¨Ø· {0}",
+  "phoneVoiceover.stopAndPlace": "ØªÙÙÙ Ù ÙØ±Ø§Ø± Ø¯Ø§Ø¯Ù",
+  "previewPane.backToTimeline": "Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù Ø®Ø· Ø²ÙØ§ÙÛ",
+  "previewPane.cropFree": "Ø¢Ø²Ø§Ø¯",
+  "previewPane.cropOriginal": "Ø§ØµÙÛ",
+  "previewPane.exitFullScreen": "Ø®Ø±ÙØ¬ Ø§Ø² ØªÙØ§ÙâØµÙØ­Ù",
+  "previewPane.fitFramePane": "Ø¬Ø§ÛâØ¯Ø§Ø¯Ù ÙØ±ÛÙ Ø¯Ø± Ù¾ÙÙ",
+  "previewPane.fullScreen": "Ù¾ÛØ´âÙÙØ§ÛØ´ ØªÙØ§ÙâØµÙØ­Ù",
+  "previewPane.half": "ÙØµÙ",
+  "previewPane.lookPreview": "Ù¾ÛØ´âÙÙØ§ÛØ´ Â· Ø¨Ø±Ø§Û Ø§ÙØ²ÙØ¯ÙØ Ø±ÙÛ Ú©Ø§Ø±Øª Ø¯ÙØ¨Ø§Ø± Ú©ÙÛÚ© Ú©ÙÛØ¯",
+  "previewPane.nextFrame": "ÙØ±ÛÙ Ø¨Ø¹Ø¯Û",
+  "previewPane.nothingUnderThePlayhead": "ÚÛØ²Û Ø²ÛØ± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÛØ³Øª",
+  "previewPane.pause": "ÙÚ©Ø«",
+  "previewPane.play": "Ù¾Ø®Ø´",
+  "previewPane.previousFrame": "ÙØ±ÛÙ ÙØ¨ÙÛ",
+  "previewPane.quarter": "ÛÚ©âÚÙØ§Ø±Ù",
+  "previewPane.saveFrameAs": "Ø°Ø®ÛØ±ÙÙ ÙØ±ÛÙ ÙÛØ¯ÛÙ Ø¨ÙâØ¹ÙÙØ§Ùâ¦",
+  "previewPane.source": "ÙÙØ¨Ø¹",
+  "project.hdrMonitorNote": "ÙØ§ÙÛØªÙØ± ØªØ§ Ø±Ø³ÛØ¯Ù Ù¾ÛØ´âÙÙØ§ÛØ´ HDRØ ØªØ§ÛÙâÙØ§ÛÙ HDR Ø±Ø§ Ø¨Ø§ Tone Mapping Ø¨Ù SDR ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯.",
+  "project.output": "Ø®Ø±ÙØ¬Û Â· {0}",
+  "project.project": "Ù¾Ø±ÙÚÙ",
+  "relink.cantFind": "Concat Ø§ÛÙ ÙØ§ÛÙâÙØ§ Ø±Ø§ Ù¾ÛØ¯Ø§ ÙÙÛâÚ©ÙØ¯. Ú©ÙÛÙ¾âÙØ§ÛØ´Ø§Ù ØªØ§ ÙÙØªÛ Ø¢ÙâÙØ§ Ø±Ø§ Ù¾ÛØ¯Ø§ Ú©ÙÛØ¯Ø Ø¢ÙÙØ§ÛÙ Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ ÙÛâÙØ§ÙÙØ¯.",
+  "relink.clips": "{0} Ú©ÙÛÙ¾",
+  "relink.found": "{0} Ø§Ø² {1} ÙØ§ÛÙ Ú¯ÙâØ´Ø¯Ù Ù¾ÛØ¯Ø§ Ø´Ø¯",
+  "relink.locate": "Ù¾ÛØ¯Ø§ Ú©Ø±Ø¯Ùâ¦",
+  "relink.locateFile": "Ù¾ÛØ¯Ø§ Ú©Ø±Ø¯Ù {0}",
+  "relink.missingMedia": "Ø±Ø³Ø§ÙÙ Ú¯ÙØ´Ø¯Ù",
+  "relink.notInFolder": "ÙÛÚâÛÚ© Ø§Ø² ÙØ§ÛÙâÙØ§Û Ú¯ÙâØ´Ø¯Ù Ø¯Ø± {0} ÙÛØ³Øª",
+  "relink.notNow": "Ø§ÙØ§Ù ÙÙ",
+  "relink.oneClip": "Û± Ú©ÙÛÙ¾",
+  "relink.removeFromProject": "Ø­Ø°Ù Ø§Ø² Ù¾Ø±ÙÚÙ",
+  "relink.removed": "{0} Ø§Ø² Ù¾Ø±ÙÚÙ Ø­Ø°Ù Ø´Ø¯",
+  "relink.searchFolder": "Ø¬Ø³ØªØ¬Ù Ø¯Ø± ÛÚ© Ù¾ÙØ´Ùâ¦",
+  "relink.selectFolderContainingMedia": "Ù¾ÙØ´Ù Ø­Ø§ÙÛ ÙØ§ÛÙ Ø±Ø³Ø§ÙÙâØ§ÛÙØ§ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "settings.about": "Ø¯Ø±Ø¨Ø§Ø±Ù",
+  "settings.accent": "Ø±ÙÚ¯ ØªØ£Ú©ÛØ¯",
+  "settings.address": "Ø¢Ø¯Ø±Ø³",
+  "settings.addressHint": "Ø¬Ø§ÛÛ Ú©Ù Ø§Ø³Ú©Ø±ÛÙ¾ØªâÙØ§ Ù Ø¨Ø±ÙØ§ÙÙâÙØ§ ÙØµÙ ÙÛâØ´ÙÙØ¯: ÛÚ© Ø¢Ø¯Ø±Ø³ Ù ÛÚ© Ù¾ÙØ±Øª. 127.0.0.1 ÙÙØ· ÙÙÛÙ Ø¯Ø³ØªÚ¯Ø§Ù Ø§Ø³Øª.",
+  "settings.addressNote": "ÙÙÙØ² ÙØ´Ø§ÙÛ ÙÛØ³Øª. ÙØ´Ø§ÙÛ Ø§ÛÙâØ·ÙØ± Ø§Ø³Øª: 127.0.0.1.",
+  "settings.agentsConnectWithMcp": "Ø¹Ø§ÙÙâÙØ§Û ÙÙØ´ ÙØµÙÙØ¹Û ÙØ§ÙÙØ¯ Claude Ø§Ø² Ø±Ø§Ù MCP ÙØµÙ ÙÛâØ´ÙÙØ¯: Ø¹Ø§ÙÙ Ø±Ø§ Ø¨Ø§ â--mcp Ø¨Ù Ø§ÛÙ Ø¨Ø±ÙØ§ÙÙ ÙØ´Ø§ÙÛ Ø¯ÙÛØ¯. ØªØ§ ÙÙØªÛ Ø§ÛÙ Ø±ÙØ´Ù Ø§Ø³ØªØ Ø§Ø² Ø±Ø§Ù Ø§ÛÙ Ø³Ø±ÙØ± Ú©Ø§Ø± ÙÛâÚ©ÙÙØ¯ Ù Ø¨Ù Ù¾Ø±ÙÚÙâÛ Ø±ÙÛ ØµÙØ­Ù Ø¯Ø³Øª ÙÙÛâØ²ÙÙØ¯.",
+  "settings.aheadOfReleases": "Ø§ÛÙ Ø³Ø§Ø®ØªØ {0}Ø Ø§Ø² ÙØ± ÙØ³Ø®ÙÙ ÙÙØªØ´Ø±Ø´Ø¯Ù Ø¬Ø¯ÛØ¯ØªØ± Ø§Ø³Øª.",
+  "settings.amber": "Ú©ÙØ±Ø¨Ø§ÛÛ",
+  "settings.appearance": "Ø¸Ø§ÙØ±",
+  "settings.applyAndStop": "Ø§Ø¹ÙØ§Ù Ù ØªÙÙÙ",
+  "settings.automatic": "Ø®ÙØ¯Ú©Ø§Ø±",
+  "settings.automation": "Ø®ÙØ¯Ú©Ø§Ø±Ø³Ø§Ø²Û",
+  "settings.checkForUpdates": "Ø¨Ø±Ø±Ø³Û Ø¨ÙâØ±ÙØ²Ø±Ø³Ø§ÙÛâÙØ§",
+  "settings.checkingForUpdates": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø±Ø±Ø³Ûâ¦",
+  "settings.chooseFile": "Ø§ÙØªØ®Ø§Ø¨ ÙØ§ÛÙ",
+  "settings.chooseModelFile": "ÙØ§ÛÙ ÙØ¯Ù Ø¨Ø§Ø±Ú¯ÛØ±ÛâØ´Ø¯Ù Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "settings.clickMovesPlayhead": "Ú©ÙÛÚ© ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø±Ø§ Ø¬Ø§Ø¨ÙâØ¬Ø§ ÙÛâÚ©ÙØ¯",
+  "settings.clickMovesPlayheadHint": "Ø¯Ø± Ø­Ø§ÙØª Ø±ÙØ´ÙØ Ú©ÙÛÚ© Ø¯Ø± ÙØ± Ø¬Ø§Û ØªØ§ÛÙâÙØ§ÛÙ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø±Ø§ Ø¨Ù ÙÙØ§ÙâØ¬Ø§ ÙÛâØ¨Ø±Ø¯Ø ÚÙ Ø±ÙÛ ÛÚ© Ú©ÙÛÙ¾ Ù ÚÙ Ø±ÙÛ ÛÚ© ØªØ±Ú© Ø®Ø§ÙÛ. Ø¯Ø± Ø­Ø§ÙØª Ø®Ø§ÙÙØ´Ø ÙÙØ· Ú©ÙÛÚ© Ø±ÙÛ Ø®Ø·âÚ©Ø´ Ø¢Ù Ø±Ø§ Ø¬Ø§Ø¨ÙâØ¬Ø§ ÙÛâÚ©ÙØ¯ Ù Ú©ÙÛÚ© Ø±ÙÛ Ú©ÙÛÙ¾ ÙÙØ· Ø¢Ù Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ ÙÛâÚ©ÙØ¯.",
   "settings.concat": "Concat {0}",
-  "settings.concatsMirror": "Mirror مربوط به Concat",
-  "settings.copySystemInformation": "کپی اطلاعات سیستم",
-  "settings.copyTheToken": "کپی Token",
-  "settings.couldNotCheck": "بررسی به‌روزرسانی‌ها ممکن نشد: {0}",
-  "settings.couldNotInstall": "نصب Concat {0} ممکن نشد: {1}",
-  "settings.couldNotShowLog": "نمایش Log ممکن نشد: {0}",
-  "settings.customUrl": "URL سفارشی",
-  "settings.dark": "تیره",
-  "settings.deletingClipPullsWhat": "در حالت On، حذف یک کلیپ هر چیزی را که بعد از آن روی همان ترک است به داخل فاصله می‌کشد و برش یک لبه بقیه ترک را همراه خود جابه‌جا می‌کند. در حالت خاموش، حذف یک فاصله باقی می‌گذارد و برش فقط لبه را جابه‌جا می‌کند. Shift-Delete در هر دو حالت فاصله را می‌بندد.",
-  "settings.download": "دانلود",
-  "settings.downloadBlocked": "چیزی روی این رایانه دسترسی Concat به اینترنت را مسدود کرد: دیوار آتش، آنتی‌ویروس یا VPN. در آن به Concat اجازه دهید، یا فایل را در مرورگر بارگیری کنید.",
-  "settings.downloadCertificate": "به اتصال امن اعتماد نشد: چیزی در این شبکه آن را دوباره امضا می‌کند.",
-  "settings.downloadDns": "سرورهای بارگیری پیدا نشدند. شاید اتصال قطع است یا شبکه آن‌ها را مسدود می‌کند.",
-  "settings.downloadFailed": "بارگیری ناموفق بود.",
-  "settings.downloadInBrowser": "بارگیری در مرورگر",
-  "settings.downloadNoAnswer": "سرورهای بارگیری پاسخ ندادند.",
-  "settings.downloadOffline": "این رایانه به اینترنت وصل نیست.",
-  "settings.downloadProxy": "Concat نتوانست از طریق پراکسی {0} وصل شود. بررسی کنید که در حال اجرا باشد.",
-  "settings.downloadReset": "اتصال قطع شد. شاید شبکه سرورهای بارگیری را مسدود می‌کند.",
-  "settings.downloadStatus": "سرورهای بارگیری با خطا پاسخ دادند (HTTP {0}).",
-  "settings.downloadingVersion": "در حال بارگیری Concat {0}…",
-  "settings.downloads": "دانلودها",
-  "settings.exposedAddressWarning": "این آدرس از طریق شبکه قابل دسترسی است. هر چیزی که با Token به آن برسد می‌تواند مثل شما فایل‌ها را بخواند و بنویسد، و اتصال رمزگذاری‌شده نیست.",
-  "settings.fastCaptionsModel": "سریع، ۲۵ زبان",
-  "settings.fastCaptionsModelNote": "زیرنویس سریع با نشانه‌گذاری و زمان‌بندی هر واژه، به انگلیسی و ۲۴ زبان اروپایی. زبان‌های دیگر از یکی از مدل‌های بالا استفاده می‌کنند.",
-  "settings.forMainlandChina": "برای چینِ سرزمین اصلی",
-  "settings.fromFlatpak": "به‌صورت Flatpak نصب شده است: به‌روزرسانی‌ها از طریق Flatpak می‌آیند.",
-  "settings.fromStore": "به‌روزرسانی‌ها از طریق فروشگاه می‌آیند.",
-  "settings.general": "عمومی",
-  "settings.gpu": "رسم با GPU",
-  "settings.gpuHint": "خاموش: پنجره و پیش‌نمایش به‌صورت نرم‌افزاری رسم می‌شوند؛ کندتر، اما دور از درایور گرافیکی‌ای که Concat را می‌بندد. اگر Concat هنگام شروع بسته شود، خودش خاموش می‌شود. از دفعهٔ بعدی که Concat شروع شود اعمال می‌شود.",
-  "settings.hideTheToken": "مخفی کردن Token",
-  "settings.inUse": "در حال استفاده",
-  "settings.install": "نصب",
-  "settings.installedMbOnDisk": "{0} نصب شده · {1} MB روی دیسک",
-  "settings.installerOpened": "نصب‌کنندهٔ Concat {0} باز است. Concat اکنون بسته می‌شود تا نصب تمام شود.",
-  "settings.language": "زبان",
-  "settings.light": "روشن",
-  "settings.lime": "لیمویی",
-  "settings.lineAcrossLanesMarks": "خطی که از روی ترک‌ها می‌گذرد و زمان فعلی را نشان می‌دهد. هر رنگی را برای آن انتخاب کنید، یا نقطهٔ اول را برای بازگشت به رنگ خود تم.",
-  "settings.listeningOnConnected": "در حال Listening روی {0} · {1} متصل",
-  "settings.logDebug": "اشکال‌زدایی",
-  "settings.logErrors": "فقط خطاها",
-  "settings.logEverything": "همه‌چیز",
-  "settings.logLevel": "سطح گزارش",
-  "settings.logLevelHint": "آنچه گزارش ثبت می‌کند. «عادی» برای بیشتر گزارش‌ها کافی است؛ «اشکال‌زدایی» یا «همه‌چیز» وقتی گزارشی آن را بخواهد، و فایل سریع‌تر بزرگ می‌شود. CONCAT_LOG در محیط برای یک اجرا این را لغو می‌کند.",
-  "settings.logNormal": "عادی",
-  "settings.logWarnings": "هشدارها",
-  "settings.mbOfMb": "{0} MB از {1} MB",
-  "settings.mint": "نعنایی",
-  "settings.mirrorOwn": "آینه‌ای از تصویر خودتان",
-  "settings.modelReady": "مدل آماده است",
-  "settings.models": "مدل‌ها",
-  "settings.modelsFetchedFirstTime": "مدل‌ها اولین باری که یک قابلیت به آن‌ها نیاز داشته باشد دریافت می‌شوند. دانلود ابتدا این محل را بررسی می‌کند و سپس سایر منبعها نیز امتحان می‌شوند.",
-  "settings.newToken": "Token جدید",
-  "settings.noReleasesYet": "هنوز نسخه‌ای از 0.2.5 به بعد منتشر نشده است.",
-  "settings.notAnAddress": "{0} یک آدرس معتبر مثل 127.0.0.1:7420 نیست",
-  "settings.notFromPackage": "این ساخت از یک بسته نصب نشده است، پس چیزی برای جایگزینی آن وجود ندارد.",
-  "settings.notTheModelFile": "این فایل این مدل نیست. آن را دوباره از پیوند بارگیری کنید.",
-  "settings.off": "خاموش",
-  "settings.offClickRulerPast": "در حالت خاموش، با کلیک روی خط‌کش بعد از آخرین کلیپ، نشانگر پخش همان‌جا قرار می‌گیرد و کلیپ قرارگرفته در نشانگر پخش نیز به همان نقطه می‌رود. در حالت On، نشانگر پخش هیچ‌وقت از محدوده محتوا خارج نمی‌شود.",
-  "settings.originalSource": "منبع اصلی",
-  "settings.packageOpened": "Concat {0} بارگیری شده و در نصب‌کنندهٔ بسته باز است. آن را همان‌جا نصب کنید و سپس Concat را دوباره اجرا کنید.",
-  "settings.phoneLanguage": "زبان گوشی",
-  "settings.playhead": "نشانگر پخش",
-  "settings.playheadStaysOnContent": "نگه داشتن نشانگر پخش روی محتوا",
-  "settings.playheadStepFiveFrames": "هر ۵ فریم",
-  "settings.playheadStepFrame": "هر فریم",
-  "settings.playheadStepHalfSecond": "هر نیم ثانیه",
-  "settings.playheadStepSecond": "هر ثانیه",
-  "settings.playheadStepSmooth": "پیوسته",
-  "settings.playheadStepTenFrames": "هر ۱۰ فریم",
-  "settings.playheadSteps": "گام‌های نشانگر پخش",
-  "settings.playheadStepsHint": "وقتی «چسبیدن نشانگر پخش» در نوار ابزار روشن است، نشانگر پخش هنگام کشیدن با این گام‌ها حرکت می‌کند که از ابتدای خط زمان شمرده می‌شوند. نزدیک لبهٔ یک کلیپ، یک ضرب یا یک کلید، به‌جای آن روی همان می‌نشیند.",
-  "settings.playheadStepsSnapOff": "دکمهٔ «چسبیدن نشانگر پخش» در نوار ابزار خاموش است، پس نشانگر پخش پیوسته حرکت می‌کند.",
-  "settings.portNote": "درگاه عددی از 1 تا 65535 است.",
-  "settings.proxies": "نسخه‌های پیمایش",
-  "settings.proxiesHint": "روشن: هر ویدیو یک نسخهٔ کوچک می‌گیرد که یک بار در پس‌زمینه ساخته می‌شود و نشانگر پخش هنگام کشیدن آن را می‌خواند تا تصویر همراه دستتان بماند. حدود ۵۰ مگابایت فضای دیسک برای هر دقیقه فیلم. خاموش: پیمایش فایل‌های شما را همان‌طور که هستند می‌خواند و عقب می‌ماند.",
-  "settings.library": "افکت‌های تازه از Concat",
-  "settings.libraryHint": "روشن: افکت‌ها، فیلترها و گذارهای تازه هنگام شروع Concat خودشان می‌رسند و روی این رایانه می‌مانند. خاموش: چیزی دریافت نمی‌شود و قفسه‌ها همان را که دارند نگه می‌دارند.",
-  "settings.rememberLayout": "به‌خاطر سپردن چیدمان",
-  "settings.rememberLayoutHint": "روشن باشد، Concat با پنل‌ها در همان جایی که گذاشتید و پنجره در آخرین اندازه‌اش باز می‌شود. خاموش باشد، هر اجرا با چیدمان پیش‌فرض شروع می‌شود.",
-  "settings.restartLater": "بعداً",
-  "settings.restartMessage": "رسم با GPU یا نرم‌افزاری هنگام شروع Concat اعمال می‌شود. پروژهٔ شما ذخیره می‌شود و پس از راه‌اندازی دوباره باز می‌شود.",
-  "settings.restartNow": "اکنون راه‌اندازی دوباره",
-  "settings.restartTitle": "Concat دوباره راه‌اندازی شود؟",
-  "settings.revert": "بازگرداندن",
-  "settings.rose": "گلی",
-  "settings.runsLocally": "به‌صورت محلی اجرا می‌شود",
-  "settings.scale": "مقیاس",
-  "settings.scaleHint": "رابط را بزرگ‌تر از مقیاس خود نمایشگر رسم می‌کند. بیشتر Concat روی یک لپ‌تاپ کوچک ساخته شده و روی صفحه‌ی بزرگ کوچک به نظر می‌رسد.",
-  "settings.scaleSystem": "سیستم",
-  "settings.scriptsAndApps": "اسکریپت‌ها و برنامه‌ها",
-  "settings.serverChangesPending": "این تغییرها وقتی اعمالشان کنید اثر می‌کنند.",
-  "settings.servesConcatApiWhile": "تا وقتی پنجره باز است، Concat API را ارائه می‌کند تا Script یا برنامه دیگری بتواند پروژه‌ها خودش را ایجاد، ویرایش و خروجی گرفتن کند. هر چیزی که متصل شود می‌تواند مانند شما فایل‌ها را خواندن و نوشتن کند.",
-  "settings.shortcuts": "میان‌برها",
-  "settings.showTheLog": "نمایش گزارش",
-  "settings.showTheToken": "نمایش Token",
-  "settings.sky": "آسمان",
-  "settings.stopJobsMany": "نشانی تازه سرور را دوباره راه می‌اندازد، و این {0} کاری را که اسکریپت‌ها و برنامه‌ها در حال اجرا دارند متوقف می‌کند. آن‌ها لغوشده پایان می‌یابند.",
-  "settings.stopJobsOne": "نشانی تازه سرور را دوباره راه می‌اندازد، و این کاری را که یک اسکریپت یا برنامه در حال اجرا دارد متوقف می‌کند. آن کار لغوشده پایان می‌یابد.",
-  "settings.stopJobsTitle": "کارهای در حال اجرا متوقف شوند؟",
-  "settings.switchVersion": "تغییر نسخه",
-  "settings.switchVersionNote": "هر نسخه از 0.2.5 به بعد، جدیدتر یا قدیمی‌تر، می‌تواند جای این نسخه را بگیرد. نسخه‌های قدیمی‌تر راهی برای بازگشت به بالا ندارند، پس پیشنهاد نمی‌شوند.",
-  "settings.systemInformation": "اطلاعات سیستم",
-  "settings.theme": "تم",
-  "settings.thisComputerOnly": "فقط همین دستگاه",
-  "settings.thisVersion": "این نسخه",
-  "settings.token": "توکن (Token)",
-  "settings.tokenApplied": "توکن تازه در حال استفاده است. اسکریپت‌ها و برنامه‌هایی که وصل‌اند وصل می‌مانند.",
-  "settings.tokenNote": "دست‌کم {0} نویسه، و نه یک الگوی تکراری. یا خالی بگذارید، یا «Token جدید» را بزنید.",
-  "settings.tokenTooWeak": "در انتظار توکنی قوی‌تر: دست‌کم {0} نویسه، و نه یک الگوی تکراری. یا خالی بگذارید، یا «Token جدید» را بزنید.",
-  "settings.unpacking": "در حال بازکردن بسته…",
-  "settings.upToDate": "Concat {0} آخرین نسخه است.",
-  "settings.updateAvailable": "Concat {0} منتشر شده است. این نسخه {1} است.",
-  "settings.version": "نسخه",
-  "settings.versionInstalled": "Concat {0} نصب شد. Concat اکنون دوباره آغاز می‌شود.",
-  "settings.violet": "بنفش",
-  "settings.voiceMany": "صداهای بسیار",
-  "settings.voiceManyNote": "ده‌ها صدا به انگلیسی، اسپانیایی، هندی، ایتالیایی و پرتغالی. سریع و سبک برای رایانه.",
-  "settings.voiceQuick": "صدای سریع",
-  "settings.voiceQuickNote": "هر صدایی از چند ثانیهٔ آن، به چند زبان. در بیشتر رایانه‌ها سریع‌تر از زمان پخش.",
-  "settings.voiceStudio": "صدای استودیو",
-  "settings.voiceStudioNote": "نزدیک‌ترین به صدای استودیو، با یک صدای آماده یا هر ضبط خودتان. فقط انگلیسی، کند، حدود یک گیگابایت.",
-  "settings.voices": "صداها",
-  "settings.whatConnectionMustPresent": "چیزی که اتصال باید پیش از اولین درخواست ارائه کند. اگر خالی بماند، سرور هر بار هنگام راه‌اندازی یک Token جدید می‌سازد و آن را اینجا نشان می‌دهد.",
-  "settings.whereEachModelCame": "منبع هر مدل",
-  "shapePanel.angle": "زاویه",
-  "shapePanel.bar": "خط",
-  "shapePanel.blur": "تاری",
-  "shapePanel.centre": "وسط",
-  "shapePanel.corners": "گوشه‌ها",
-  "shapePanel.cornersHelp": "میزان گردی گوشه‌ها. در بیشترین حالت مربع دایره و مستطیل کپسول می‌شود.",
-  "shapePanel.dashed": "خط‌چین",
-  "shapePanel.distance": "فاصله",
-  "shapePanel.dotted": "نقطه‌چین",
-  "shapePanel.end": "پایان",
-  "shapePanel.figure": "شکل",
-  "shapePanel.fill": "پرکردن",
-  "shapePanel.from": "از",
-  "shapePanel.glowHelp": "در فاصلهٔ صفر سایه یکنواخت دور شکل را می‌گیرد: با رنگ روشن یک درخشش.",
-  "shapePanel.gradient": "گرادیان",
-  "shapePanel.height": "ارتفاع",
-  "shapePanel.innerRadius": "شعاع داخلی",
-  "shapePanel.innerRadiusHelp": "گوشه‌های داخلی ستاره چقدر بیرون باشند. کم تیز است و زیاد تقریباً گرد.",
-  "shapePanel.inside": "داخل",
-  "shapePanel.length": "طول",
-  "shapePanel.linear": "خطی",
-  "shapePanel.outline": "دورخط",
-  "shapePanel.outside": "بیرون",
-  "shapePanel.points": "پره‌ها",
-  "shapePanel.polygon": "چندضلعی",
-  "shapePanel.position": "جایگاه",
-  "shapePanel.radial": "شعاعی",
-  "shapePanel.shadow": "سایه",
-  "shapePanel.shape": "شکل",
-  "shapePanel.sides": "ضلع‌ها",
-  "shapePanel.solid": "پیوسته",
-  "shapePanel.start": "شروع",
-  "shapePanel.style": "سبک",
-  "shapePanel.thickness": "ضخامت",
-  "shapePanel.to": "تا",
-  "shapePanel.trimEnd": "برش پایان",
-  "shapePanel.trimHelp": "فقط بخشی از دورخط را می‌کشد، از آغاز تا پایان دور: حلقهٔ نیمه‌کاره یا کمان پیشرفت.",
-  "shapePanel.trimStart": "برش شروع",
-  "shortcuts.deleteLeft": "بریدن در سمت چپ نشانگر پخش",
-  "shortcuts.deleteRight": "بریدن در سمت راست نشانگر پخش",
-  "shortcuts.hint": "روی یک ردیف کلیک کنید، سپس کلیدهایی را که باید به آن‌ها پاسخ دهد فشار دهید. Escape لغو می‌کند، و ترکیبی که اقدام دیگری دارد به اینجا منتقل می‌شود و آن اقدام تا وقتی دکمه‌ی بازنشانی خودش کلیدی برنگرداند بی‌کلید می‌ماند. چند ترکیب به پنجره تعلق دارند و قابل تخصیص نیستند.",
-  "shortcuts.nextEdit": "رفتن به برش بعدی",
-  "shortcuts.pan": "ابزار جابه‌جایی",
-  "shortcuts.press": "یک کلید بزنید…",
-  "shortcuts.prevEdit": "رفتن به برش قبلی",
-  "shortcuts.previewAxis": "محور پیش‌نمایش",
-  "shortcuts.reserved": "این ترکیب به پنجره تعلق دارد",
-  "shortcuts.resetAll": "بازنشانی همه",
-  "shortcuts.rippleDelete": "حذف و بستن فاصله",
-  "shortcuts.selectAll": "انتخاب همه",
-  "shortcuts.splitTool": "ابزار برش",
-  "shortcuts.stepBack": "یک فریم به عقب",
-  "shortcuts.stepForward": "یک فریم به جلو",
-  "shortcuts.unboundNow": "{0} اکنون بی‌کلید است",
-  "sounds.addedMany": "{0} صدا به کتابخانه‌تان اضافه شد",
-  "sounds.addedOne": "یک صدا به کتابخانه‌تان اضافه شد",
-  "sounds.catAmbience": "فضا",
-  "sounds.catImpact": "ضربه",
-  "sounds.catMusic": "موسیقی",
-  "sounds.catRiser": "اوج‌گیر",
-  "sounds.catWhoosh": "ووش",
-  "sounds.couldNotCopy": "کپی {0} در پروژه ممکن نشد: {1}",
-  "sounds.downloadFailed": "دانلود {0} ممکن نشد: {1}",
-  "sounds.importSounds": "وارد کردن صدا",
-  "sounds.mine": "صداهای من",
-  "sounds.mineHint": "روی یک صدا کلیک کنید تا آن را بشنوید، + را بزنید تا در محل نشانگر پخش اضافه شود، یا آن را به خط زمان بکشید. صداهای شما در هر پروژه اینجا هستند.",
-  "sounds.noSoundsYet": "هنوز صدایی از خودتان ندارید. فایل‌های صوتی را وارد کنید تا در کتابخانه‌تان بمانند و برای هر پروژه آماده باشند.",
-  "sounds.notASound": "{0} یک فایل صوتی نیست",
-  "sounds.offline": "دسترسی به صداهای Concat ممکن نشد. اتصال را بررسی کنید و دوباره امتحان کنید.",
-  "sounds.openProjectFirst": "ابتدا یک پروژه باز کنید",
-  "sounds.removed": "{0} از کتابخانه‌تان حذف شد",
-  "sounds.sounds": "صداها",
-  "speech.aboutInCharacters": "حدود {0}:{1} در {2} · {3} کاراکتر",
-  "speech.accentAndGender": "{0}، {1}",
-  "speech.american": "آمریکایی",
-  "speech.british": "بریتانیایی",
-  "speech.builtInSpeakersFast": "گوینده‌های داخلی · سریع",
-  "speech.chatterboxHasNoVoice": "Studio voice برای خواندن به یک صدا نیاز دارد. گزینه «استفاده از صدای نمونه» را در پایین روشن کنید و یک ضبط از سطل انتخاب کنید.",
-  "speech.chinese": "چینی",
-  "speech.cloneFromSample": "شبیه‌سازی از یک نمونه…",
-  "speech.closestStudioVoiceReads": "نزدیک‌ترین به یک صدای استودیویی. با سرعت خودش می‌خواند، با یکی از دو ضبط Pocket یا هر نمونه‌ای از Bin، و [laugh]، [chuckle] و [sigh] را همان‌طور که هستند اجرا می‌کند.",
-  "speech.downloadModelForVoice": "مدل این صدا هنوز دانلود نشده است. آن را از تنظیمات › گفتار دانلود کنید.",
-  "speech.downloadVoiceModelFirst": "ابتدا یک صدا مدل را از تنظیمات › گفتار دانلود کنید.",
-  "speech.downloadingLanguage": "در حال دریافت این زبان، فقط بار اول",
-  "speech.expression": "بیان",
-  "speech.female": "زن",
-  "speech.french": "فرانسوی",
-  "speech.fromRecordingInBin": "از یک ضبط در Bin",
-  "speech.generateSpeech": "ساخت گفتار",
-  "speech.generatingVoice": "در حال ساخت صدا",
-  "speech.hindi": "هندی",
-  "speech.importClipVoiceFirst": "ابتدا کلیپی را که صدایی در آن هست وارد کنید.",
-  "speech.italian": "ایتالیایی",
-  "speech.japanese": "ژاپنی",
-  "speech.loadingTheModel": "در حال بارگذاری مدل صدا",
-  "speech.male": "مرد",
-  "speech.manyVoicesFast": "صداهای فراوان به چند زبان",
-  "speech.modelReadsOnlyOwn": "این مدل فقط با گوینده‌های خودش می‌خواند",
-  "speech.needsCloningModel": "صداهای ذخیره‌شده را Studio voice می‌خواند. آن را از تنظیمات › گفتار دانلود کنید.",
-  "speech.noVoiceRead": "هیچ صداای برای خواندن وجود ندارد",
-  "speech.none": "هیچ‌کدام",
-  "speech.nothingToReadYet": "هنوز چیزی برای خواندن وجود ندارد",
-  "speech.pickARecording": "انتخاب یک ضبط",
-  "speech.pickSampleVoice": "نمونه‌ای را که صدایی در آن هست انتخاب کنید",
-  "speech.picture": "تصویر…",
-  "speech.portuguese": "پرتغالی",
-  "speech.quickVoiceFast": "هر صدایی به چند زبان، سریع",
-  "speech.quickVoiceReads": "با صدایی که در چند ثانیه از یک ضبط شنیده می‌شود می‌خواند، سریع‌تر از مدت پخشش. با سرعت خودش می‌خواند.",
-  "speech.readingTheSample": "در حال خواندن ضبط صدا",
-  "speech.readsVoiceHeardClip": "با صدایی که در کلیپ انتخاب‌شده روی تایم‌لاین شنیده می‌شود می‌خواند",
-  "speech.readsVoiceHeardRecording": "با صدایی که در یک ضبط از Bin شنیده می‌شود می‌خواند. مدل به ده ثانیه اول از نقطه انتخاب‌شده در پایین گوش می‌دهد.",
-  "speech.sIn": "{0} ثانیه از شروع",
-  "speech.sample": "نمونه",
-  "speech.save": "ذخیره",
-  "speech.saveThisVoice": "ذخیرهٔ این صدا",
-  "speech.savedVoice": "صدای شما",
-  "speech.spanish": "اسپانیایی",
-  "speech.studioVoiceSlow": "صدای استودیویی · آهسته",
-  "speech.style": "سبک",
-  "speech.textToSpeech": "تبدیل متن به گفتار",
-  "speech.theSelectedClipsVoice": "صدای کلیپ انتخاب‌شده",
-  "speech.typeNarrationReadAloud": "متن گویندگی را برای خواندن با صدا وارد کنید…",
-  "speech.useSampleVoice": "استفاده از صدای نمونه",
-  "speech.voice": "صدا",
-  "speech.voiceAddedTimeline": "صدا به تایم‌لاین اضافه شد",
-  "speech.voiceFrom": "صدا از",
-  "speech.voiceName": "نامی برای این صدا",
-  "speedRamp.acrossClip": "در طول کلیپ",
-  "speedRamp.bends": "خمیدگی‌ها",
-  "speedRamp.bullet": "گلوله",
-  "speedRamp.constant": "ثابت",
-  "speedRamp.curve": "منحنی",
-  "speedRamp.custom": "سفارشی",
-  "speedRamp.fastest": "سریع‌ترین",
-  "speedRamp.flashIn": "فلش ورودی",
-  "speedRamp.flashOut": "فلش خروجی",
-  "speedRamp.hero": "قهرمان",
-  "speedRamp.jumpCut": "جامپ کات",
-  "speedRamp.montage": "مونتاژ",
-  "speedRamp.shape": "شکل",
-  "speedRamp.slowest": "کندترین",
-  "speedRamp.smooth": "نرم",
-  "speedRamp.straight": "مستقیم",
-  "start.background": "پس‌زمینه",
-  "start.capcutImportFailed": "پیش‌نویس CapCut وارد نشد: {0}",
-  "start.capcutImported": "از CapCut وارد شد.",
-  "start.capcutImportedSome": "از CapCut وارد شد. {0} نوع محتوای ویژهٔ CapCut، مانند جلوه‌ها و استیکرهایش، کنار گذاشته شد؛ فهرستشان در گزارش است.",
-  "start.choose": "انتخاب…",
-  "start.chooseAFolder": "انتخاب پوشه",
-  "start.chooseWhereProjectFolder": "محل ذخیره پوشه پروژه را انتخاب کنید",
-  "start.couldNotOpenLink": "باز کردن {0} ممکن نشد: {1}",
-  "start.create": "ایجاد",
-  "start.creating": "در حال ایجاد…",
-  "start.documentation": "مستندات",
-  "start.dropNothingToOpen": "چیزی برای باز کردن نیست: یک پوشه پروژه، یا فایل‌های ویدئو، عکس یا صدا رها کنید.",
-  "start.droppedFiles": "{0} فایل رهاشده پس از ساخته شدن این پروژه به آن اضافه می‌شوند.",
-  "start.droppedOneFile": "فایل رهاشده پس از ساخته شدن این پروژه به آن اضافه می‌شود.",
-  "start.folderMissing": "{0} دیگر آنجا نیست: شاید درایو آن جدا شده باشد، یا پوشه جابه‌جا یا حذف شده است.",
-  "start.folderNotFound": "پوشه پیدا نشد",
-  "start.importCapcut": "وارد کردن از CapCut",
-  "start.keyboardShortcuts": "میان‌برهای صفحه‌کلید",
-  "start.location": "موقعیت",
-  "start.newProject": "پروژه جدید",
-  "start.newProjectNote": "شکل و نرخ فریم را انتخاب کنید",
-  "start.noGraphicsDriver": "Concat روی این رایانه درایور گرافیکی قابل‌استفاده‌ای پیدا نکرد، پس به‌جای آن با پردازنده رسم می‌کند که بسیار کندتر است. نصب جدیدترین درایور گرافیک از سازندهٔ رایانه یا کارت گرافیک معمولاً این مشکل را برطرف می‌کند.",
-  "start.noMatches": "هیچ پروژه‌ای با «{0}» مطابقت ندارد.",
-  "start.noProjectsNote": "هر چه بسازید یا باز کنید اینجا نمایش داده می‌شود.",
-  "start.noProjectsYet": "هنوز پروژه‌ای نیست",
-  "start.notConcatProjectFolder": "{0} یک پوشه پروژه Concat نیست",
+  "settings.concatsMirror": "Mirror ÙØ±Ø¨ÙØ· Ø¨Ù Concat",
+  "settings.copySystemInformation": "Ú©Ù¾Û Ø§Ø·ÙØ§Ø¹Ø§Øª Ø³ÛØ³ØªÙ",
+  "settings.copyTheToken": "Ú©Ù¾Û Token",
+  "settings.couldNotCheck": "Ø¨Ø±Ø±Ø³Û Ø¨ÙâØ±ÙØ²Ø±Ø³Ø§ÙÛâÙØ§ ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "settings.couldNotInstall": "ÙØµØ¨ Concat {0} ÙÙÚ©Ù ÙØ´Ø¯: {1}",
+  "settings.couldNotShowLog": "ÙÙØ§ÛØ´ Log ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "settings.customUrl": "URL Ø³ÙØ§Ø±Ø´Û",
+  "settings.dark": "ØªÛØ±Ù",
+  "settings.deletingClipPullsWhat": "Ø¯Ø± Ø­Ø§ÙØª OnØ Ø­Ø°Ù ÛÚ© Ú©ÙÛÙ¾ ÙØ± ÚÛØ²Û Ø±Ø§ Ú©Ù Ø¨Ø¹Ø¯ Ø§Ø² Ø¢Ù Ø±ÙÛ ÙÙØ§Ù ØªØ±Ú© Ø§Ø³Øª Ø¨Ù Ø¯Ø§Ø®Ù ÙØ§ØµÙÙ ÙÛâÚ©Ø´Ø¯ Ù Ø¨Ø±Ø´ ÛÚ© ÙØ¨Ù Ø¨ÙÛÙ ØªØ±Ú© Ø±Ø§ ÙÙØ±Ø§Ù Ø®ÙØ¯ Ø¬Ø§Ø¨ÙâØ¬Ø§ ÙÛâÚ©ÙØ¯. Ø¯Ø± Ø­Ø§ÙØª Ø®Ø§ÙÙØ´Ø Ø­Ø°Ù ÛÚ© ÙØ§ØµÙÙ Ø¨Ø§ÙÛ ÙÛâÚ¯Ø°Ø§Ø±Ø¯ Ù Ø¨Ø±Ø´ ÙÙØ· ÙØ¨Ù Ø±Ø§ Ø¬Ø§Ø¨ÙâØ¬Ø§ ÙÛâÚ©ÙØ¯. Shift-Delete Ø¯Ø± ÙØ± Ø¯Ù Ø­Ø§ÙØª ÙØ§ØµÙÙ Ø±Ø§ ÙÛâØ¨ÙØ¯Ø¯.",
+  "settings.download": "Ø¯Ø§ÙÙÙØ¯",
+  "settings.downloadBlocked": "ÚÛØ²Û Ø±ÙÛ Ø§ÛÙ Ø±Ø§ÛØ§ÙÙ Ø¯Ø³ØªØ±Ø³Û Concat Ø¨Ù Ø§ÛÙØªØ±ÙØª Ø±Ø§ ÙØ³Ø¯ÙØ¯ Ú©Ø±Ø¯: Ø¯ÛÙØ§Ø± Ø¢ØªØ´Ø Ø¢ÙØªÛâÙÛØ±ÙØ³ ÛØ§ VPN. Ø¯Ø± Ø¢Ù Ø¨Ù Concat Ø§Ø¬Ø§Ø²Ù Ø¯ÙÛØ¯Ø ÛØ§ ÙØ§ÛÙ Ø±Ø§ Ø¯Ø± ÙØ±ÙØ±Ú¯Ø± Ø¨Ø§Ø±Ú¯ÛØ±Û Ú©ÙÛØ¯.",
+  "settings.downloadCertificate": "Ø¨Ù Ø§ØªØµØ§Ù Ø§ÙÙ Ø§Ø¹ØªÙØ§Ø¯ ÙØ´Ø¯: ÚÛØ²Û Ø¯Ø± Ø§ÛÙ Ø´Ø¨Ú©Ù Ø¢Ù Ø±Ø§ Ø¯ÙØ¨Ø§Ø±Ù Ø§ÙØ¶Ø§ ÙÛâÚ©ÙØ¯.",
+  "settings.downloadDns": "Ø³Ø±ÙØ±ÙØ§Û Ø¨Ø§Ø±Ú¯ÛØ±Û Ù¾ÛØ¯Ø§ ÙØ´Ø¯ÙØ¯. Ø´Ø§ÛØ¯ Ø§ØªØµØ§Ù ÙØ·Ø¹ Ø§Ø³Øª ÛØ§ Ø´Ø¨Ú©Ù Ø¢ÙâÙØ§ Ø±Ø§ ÙØ³Ø¯ÙØ¯ ÙÛâÚ©ÙØ¯.",
+  "settings.downloadFailed": "Ø¨Ø§Ø±Ú¯ÛØ±Û ÙØ§ÙÙÙÙ Ø¨ÙØ¯.",
+  "settings.downloadInBrowser": "Ø¨Ø§Ø±Ú¯ÛØ±Û Ø¯Ø± ÙØ±ÙØ±Ú¯Ø±",
+  "settings.downloadNoAnswer": "Ø³Ø±ÙØ±ÙØ§Û Ø¨Ø§Ø±Ú¯ÛØ±Û Ù¾Ø§Ø³Ø® ÙØ¯Ø§Ø¯ÙØ¯.",
+  "settings.downloadOffline": "Ø§ÛÙ Ø±Ø§ÛØ§ÙÙ Ø¨Ù Ø§ÛÙØªØ±ÙØª ÙØµÙ ÙÛØ³Øª.",
+  "settings.downloadProxy": "Concat ÙØªÙØ§ÙØ³Øª Ø§Ø² Ø·Ø±ÛÙ Ù¾Ø±Ø§Ú©Ø³Û {0} ÙØµÙ Ø´ÙØ¯. Ø¨Ø±Ø±Ø³Û Ú©ÙÛØ¯ Ú©Ù Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§ Ø¨Ø§Ø´Ø¯.",
+  "settings.downloadReset": "Ø§ØªØµØ§Ù ÙØ·Ø¹ Ø´Ø¯. Ø´Ø§ÛØ¯ Ø´Ø¨Ú©Ù Ø³Ø±ÙØ±ÙØ§Û Ø¨Ø§Ø±Ú¯ÛØ±Û Ø±Ø§ ÙØ³Ø¯ÙØ¯ ÙÛâÚ©ÙØ¯.",
+  "settings.downloadStatus": "Ø³Ø±ÙØ±ÙØ§Û Ø¨Ø§Ø±Ú¯ÛØ±Û Ø¨Ø§ Ø®Ø·Ø§ Ù¾Ø§Ø³Ø® Ø¯Ø§Ø¯ÙØ¯ (HTTP {0}).",
+  "settings.downloadingVersion": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø±Ú¯ÛØ±Û Concat {0}â¦",
+  "settings.downloads": "Ø¯Ø§ÙÙÙØ¯ÙØ§",
+  "settings.exposedAddressWarning": "Ø§ÛÙ Ø¢Ø¯Ø±Ø³ Ø§Ø² Ø·Ø±ÛÙ Ø´Ø¨Ú©Ù ÙØ§Ø¨Ù Ø¯Ø³ØªØ±Ø³Û Ø§Ø³Øª. ÙØ± ÚÛØ²Û Ú©Ù Ø¨Ø§ Token Ø¨Ù Ø¢Ù Ø¨Ø±Ø³Ø¯ ÙÛâØªÙØ§ÙØ¯ ÙØ«Ù Ø´ÙØ§ ÙØ§ÛÙâÙØ§ Ø±Ø§ Ø¨Ø®ÙØ§ÙØ¯ Ù Ø¨ÙÙÛØ³Ø¯Ø Ù Ø§ØªØµØ§Ù Ø±ÙØ²Ú¯Ø°Ø§Ø±ÛâØ´Ø¯Ù ÙÛØ³Øª.",
+  "settings.fastCaptionsModel": "Ø³Ø±ÛØ¹Ø Û²Ûµ Ø²Ø¨Ø§Ù",
+  "settings.fastCaptionsModelNote": "Ø²ÛØ±ÙÙÛØ³ Ø³Ø±ÛØ¹ Ø¨Ø§ ÙØ´Ø§ÙÙâÚ¯Ø°Ø§Ø±Û Ù Ø²ÙØ§ÙâØ¨ÙØ¯Û ÙØ± ÙØ§ÚÙØ Ø¨Ù Ø§ÙÚ¯ÙÛØ³Û Ù Û²Û´ Ø²Ø¨Ø§Ù Ø§Ø±ÙÙ¾Ø§ÛÛ. Ø²Ø¨Ø§ÙâÙØ§Û Ø¯ÛÚ¯Ø± Ø§Ø² ÛÚ©Û Ø§Ø² ÙØ¯ÙâÙØ§Û Ø¨Ø§ÙØ§ Ø§Ø³ØªÙØ§Ø¯Ù ÙÛâÚ©ÙÙØ¯.",
+  "settings.forMainlandChina": "Ø¨Ø±Ø§Û ÚÛÙÙ Ø³Ø±Ø²ÙÛÙ Ø§ØµÙÛ",
+  "settings.fromFlatpak": "Ø¨ÙâØµÙØ±Øª Flatpak ÙØµØ¨ Ø´Ø¯Ù Ø§Ø³Øª: Ø¨ÙâØ±ÙØ²Ø±Ø³Ø§ÙÛâÙØ§ Ø§Ø² Ø·Ø±ÛÙ Flatpak ÙÛâØ¢ÛÙØ¯.",
+  "settings.fromStore": "Ø¨ÙâØ±ÙØ²Ø±Ø³Ø§ÙÛâÙØ§ Ø§Ø² Ø·Ø±ÛÙ ÙØ±ÙØ´Ú¯Ø§Ù ÙÛâØ¢ÛÙØ¯.",
+  "settings.general": "Ø¹ÙÙÙÛ",
+  "settings.gpu": "Ø±Ø³Ù Ø¨Ø§ GPU",
+  "settings.gpuHint": "Ø®Ø§ÙÙØ´: Ù¾ÙØ¬Ø±Ù Ù Ù¾ÛØ´âÙÙØ§ÛØ´ Ø¨ÙâØµÙØ±Øª ÙØ±ÙâØ§ÙØ²Ø§Ø±Û Ø±Ø³Ù ÙÛâØ´ÙÙØ¯Ø Ú©ÙØ¯ØªØ±Ø Ø§ÙØ§ Ø¯ÙØ± Ø§Ø² Ø¯Ø±Ø§ÛÙØ± Ú¯Ø±Ø§ÙÛÚ©ÛâØ§Û Ú©Ù Concat Ø±Ø§ ÙÛâØ¨ÙØ¯Ø¯. Ø§Ú¯Ø± Concat ÙÙÚ¯Ø§Ù Ø´Ø±ÙØ¹ Ø¨Ø³ØªÙ Ø´ÙØ¯Ø Ø®ÙØ¯Ø´ Ø®Ø§ÙÙØ´ ÙÛâØ´ÙØ¯. Ø§Ø² Ø¯ÙØ¹ÙÙ Ø¨Ø¹Ø¯Û Ú©Ù Concat Ø´Ø±ÙØ¹ Ø´ÙØ¯ Ø§Ø¹ÙØ§Ù ÙÛâØ´ÙØ¯.",
+  "settings.hideTheToken": "ÙØ®ÙÛ Ú©Ø±Ø¯Ù Token",
+  "settings.inUse": "Ø¯Ø± Ø­Ø§Ù Ø§Ø³ØªÙØ§Ø¯Ù",
+  "settings.install": "ÙØµØ¨",
+  "settings.installedMbOnDisk": "{0} ÙØµØ¨ Ø´Ø¯Ù Â· {1} MB Ø±ÙÛ Ø¯ÛØ³Ú©",
+  "settings.installerOpened": "ÙØµØ¨âÚ©ÙÙØ¯ÙÙ Concat {0} Ø¨Ø§Ø² Ø§Ø³Øª. Concat Ø§Ú©ÙÙÙ Ø¨Ø³ØªÙ ÙÛâØ´ÙØ¯ ØªØ§ ÙØµØ¨ ØªÙØ§Ù Ø´ÙØ¯.",
+  "settings.language": "Ø²Ø¨Ø§Ù",
+  "settings.library": "Ø§ÙÚ©ØªâÙØ§Û ØªØ§Ø²Ù Ø§Ø² Concat",
+  "settings.libraryHint": "Ø±ÙØ´Ù: Ø§ÙÚ©ØªâÙØ§Ø ÙÛÙØªØ±ÙØ§ Ù Ú¯Ø°Ø§Ø±ÙØ§Û ØªØ§Ø²Ù ÙÙÚ¯Ø§Ù Ø´Ø±ÙØ¹ Concat Ø®ÙØ¯Ø´Ø§Ù ÙÛâØ±Ø³ÙØ¯ Ù Ø±ÙÛ Ø§ÛÙ Ø±Ø§ÛØ§ÙÙ ÙÛâÙØ§ÙÙØ¯. Ø®Ø§ÙÙØ´: ÚÛØ²Û Ø¯Ø±ÛØ§ÙØª ÙÙÛâØ´ÙØ¯ Ù ÙÙØ³ÙâÙØ§ ÙÙØ§Ù Ø±Ø§ Ú©Ù Ø¯Ø§Ø±ÙØ¯ ÙÚ¯Ù ÙÛâØ¯Ø§Ø±ÙØ¯.",
+  "settings.light": "Ø±ÙØ´Ù",
+  "settings.lime": "ÙÛÙÙÛÛ",
+  "settings.lineAcrossLanesMarks": "Ø®Ø·Û Ú©Ù Ø§Ø² Ø±ÙÛ ØªØ±Ú©âÙØ§ ÙÛâÚ¯Ø°Ø±Ø¯ Ù Ø²ÙØ§Ù ÙØ¹ÙÛ Ø±Ø§ ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯. ÙØ± Ø±ÙÚ¯Û Ø±Ø§ Ø¨Ø±Ø§Û Ø¢Ù Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯Ø ÛØ§ ÙÙØ·ÙÙ Ø§ÙÙ Ø±Ø§ Ø¨Ø±Ø§Û Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù Ø±ÙÚ¯ Ø®ÙØ¯ ØªÙ.",
+  "settings.listeningOnConnected": "Ø¯Ø± Ø­Ø§Ù Listening Ø±ÙÛ {0} Â· {1} ÙØªØµÙ",
+  "settings.logDebug": "Ø§Ø´Ú©Ø§ÙâØ²Ø¯Ø§ÛÛ",
+  "settings.logErrors": "ÙÙØ· Ø®Ø·Ø§ÙØ§",
+  "settings.logEverything": "ÙÙÙâÚÛØ²",
+  "settings.logLevel": "Ø³Ø·Ø­ Ú¯Ø²Ø§Ø±Ø´",
+  "settings.logLevelHint": "Ø¢ÙÚÙ Ú¯Ø²Ø§Ø±Ø´ Ø«Ø¨Øª ÙÛâÚ©ÙØ¯. Â«Ø¹Ø§Ø¯ÛÂ» Ø¨Ø±Ø§Û Ø¨ÛØ´ØªØ± Ú¯Ø²Ø§Ø±Ø´âÙØ§ Ú©Ø§ÙÛ Ø§Ø³ØªØ Â«Ø§Ø´Ú©Ø§ÙâØ²Ø¯Ø§ÛÛÂ» ÛØ§ Â«ÙÙÙâÚÛØ²Â» ÙÙØªÛ Ú¯Ø²Ø§Ø±Ø´Û Ø¢Ù Ø±Ø§ Ø¨Ø®ÙØ§ÙØ¯Ø Ù ÙØ§ÛÙ Ø³Ø±ÛØ¹âØªØ± Ø¨Ø²Ø±Ú¯ ÙÛâØ´ÙØ¯. CONCAT_LOG Ø¯Ø± ÙØ­ÛØ· Ø¨Ø±Ø§Û ÛÚ© Ø§Ø¬Ø±Ø§ Ø§ÛÙ Ø±Ø§ ÙØºÙ ÙÛâÚ©ÙØ¯.",
+  "settings.logNormal": "Ø¹Ø§Ø¯Û",
+  "settings.logWarnings": "ÙØ´Ø¯Ø§Ø±ÙØ§",
+  "settings.mbOfMb": "{0} MB Ø§Ø² {1} MB",
+  "settings.mint": "ÙØ¹ÙØ§ÛÛ",
+  "settings.mirrorOwn": "Ø¢ÛÙÙâØ§Û Ø§Ø² ØªØµÙÛØ± Ø®ÙØ¯ØªØ§Ù",
+  "settings.modelReady": "ÙØ¯Ù Ø¢ÙØ§Ø¯Ù Ø§Ø³Øª",
+  "settings.models": "ÙØ¯ÙâÙØ§",
+  "settings.modelsFetchedFirstTime": "ÙØ¯ÙâÙØ§ Ø§ÙÙÛÙ Ø¨Ø§Ø±Û Ú©Ù ÛÚ© ÙØ§Ø¨ÙÛØª Ø¨Ù Ø¢ÙâÙØ§ ÙÛØ§Ø² Ø¯Ø§Ø´ØªÙ Ø¨Ø§Ø´Ø¯ Ø¯Ø±ÛØ§ÙØª ÙÛâØ´ÙÙØ¯. Ø¯Ø§ÙÙÙØ¯ Ø§Ø¨ØªØ¯Ø§ Ø§ÛÙ ÙØ­Ù Ø±Ø§ Ø¨Ø±Ø±Ø³Û ÙÛâÚ©ÙØ¯ Ù Ø³Ù¾Ø³ Ø³Ø§ÛØ± ÙÙØ¨Ø¹ÙØ§ ÙÛØ² Ø§ÙØªØ­Ø§Ù ÙÛâØ´ÙÙØ¯.",
+  "settings.newToken": "Token Ø¬Ø¯ÛØ¯",
+  "settings.noReleasesYet": "ÙÙÙØ² ÙØ³Ø®ÙâØ§Û Ø§Ø² 0.2.5 Ø¨Ù Ø¨Ø¹Ø¯ ÙÙØªØ´Ø± ÙØ´Ø¯Ù Ø§Ø³Øª.",
+  "settings.notAnAddress": "{0} ÛÚ© Ø¢Ø¯Ø±Ø³ ÙØ¹ØªØ¨Ø± ÙØ«Ù 127.0.0.1:7420 ÙÛØ³Øª",
+  "settings.notFromPackage": "Ø§ÛÙ Ø³Ø§Ø®Øª Ø§Ø² ÛÚ© Ø¨Ø³ØªÙ ÙØµØ¨ ÙØ´Ø¯Ù Ø§Ø³ØªØ Ù¾Ø³ ÚÛØ²Û Ø¨Ø±Ø§Û Ø¬Ø§ÛÚ¯Ø²ÛÙÛ Ø¢Ù ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯.",
+  "settings.notTheModelFile": "Ø§ÛÙ ÙØ§ÛÙ Ø§ÛÙ ÙØ¯Ù ÙÛØ³Øª. Ø¢Ù Ø±Ø§ Ø¯ÙØ¨Ø§Ø±Ù Ø§Ø² Ù¾ÛÙÙØ¯ Ø¨Ø§Ø±Ú¯ÛØ±Û Ú©ÙÛØ¯.",
+  "settings.off": "Ø®Ø§ÙÙØ´",
+  "settings.offClickRulerPast": "Ø¯Ø± Ø­Ø§ÙØª Ø®Ø§ÙÙØ´Ø Ø¨Ø§ Ú©ÙÛÚ© Ø±ÙÛ Ø®Ø·âÚ©Ø´ Ø¨Ø¹Ø¯ Ø§Ø² Ø¢Ø®Ø±ÛÙ Ú©ÙÛÙ¾Ø ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÙØ§ÙâØ¬Ø§ ÙØ±Ø§Ø± ÙÛâÚ¯ÛØ±Ø¯ Ù Ú©ÙÛÙ¾ ÙØ±Ø§Ø±Ú¯Ø±ÙØªÙ Ø¯Ø± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÛØ² Ø¨Ù ÙÙØ§Ù ÙÙØ·Ù ÙÛâØ±ÙØ¯. Ø¯Ø± Ø­Ø§ÙØª OnØ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÛÚâÙÙØª Ø§Ø² ÙØ­Ø¯ÙØ¯Ù ÙØ­ØªÙØ§ Ø®Ø§Ø±Ø¬ ÙÙÛâØ´ÙØ¯.",
+  "settings.originalSource": "ÙÙØ¨Ø¹ Ø§ØµÙÛ",
+  "settings.packageOpened": "Concat {0} Ø¨Ø§Ø±Ú¯ÛØ±Û Ø´Ø¯Ù Ù Ø¯Ø± ÙØµØ¨âÚ©ÙÙØ¯ÙÙ Ø¨Ø³ØªÙ Ø¨Ø§Ø² Ø§Ø³Øª. Ø¢Ù Ø±Ø§ ÙÙØ§ÙâØ¬Ø§ ÙØµØ¨ Ú©ÙÛØ¯ Ù Ø³Ù¾Ø³ Concat Ø±Ø§ Ø¯ÙØ¨Ø§Ø±Ù Ø§Ø¬Ø±Ø§ Ú©ÙÛØ¯.",
+  "settings.phoneLanguage": "Ø²Ø¨Ø§Ù Ú¯ÙØ´Û",
+  "settings.playhead": "ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "settings.playheadStaysOnContent": "ÙÚ¯Ù Ø¯Ø§Ø´ØªÙ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø±ÙÛ ÙØ­ØªÙØ§",
+  "settings.playheadStepFiveFrames": "ÙØ± Ûµ ÙØ±ÛÙ",
+  "settings.playheadStepFrame": "ÙØ± ÙØ±ÛÙ",
+  "settings.playheadStepHalfSecond": "ÙØ± ÙÛÙ Ø«Ø§ÙÛÙ",
+  "settings.playheadStepSecond": "ÙØ± Ø«Ø§ÙÛÙ",
+  "settings.playheadStepSmooth": "Ù¾ÛÙØ³ØªÙ",
+  "settings.playheadStepTenFrames": "ÙØ± Û±Û° ÙØ±ÛÙ",
+  "settings.playheadSteps": "Ú¯Ø§ÙâÙØ§Û ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "settings.playheadStepsHint": "ÙÙØªÛ Â«ÚØ³Ø¨ÛØ¯Ù ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´Â» Ø¯Ø± ÙÙØ§Ø± Ø§Ø¨Ø²Ø§Ø± Ø±ÙØ´Ù Ø§Ø³ØªØ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÙÚ¯Ø§Ù Ú©Ø´ÛØ¯Ù Ø¨Ø§ Ø§ÛÙ Ú¯Ø§ÙâÙØ§ Ø­Ø±Ú©Øª ÙÛâÚ©ÙØ¯ Ú©Ù Ø§Ø² Ø§Ø¨ØªØ¯Ø§Û Ø®Ø· Ø²ÙØ§Ù Ø´ÙØ±Ø¯Ù ÙÛâØ´ÙÙØ¯. ÙØ²Ø¯ÛÚ© ÙØ¨ÙÙ ÛÚ© Ú©ÙÛÙ¾Ø ÛÚ© Ø¶Ø±Ø¨ ÛØ§ ÛÚ© Ú©ÙÛØ¯Ø Ø¨ÙâØ¬Ø§Û Ø¢Ù Ø±ÙÛ ÙÙØ§Ù ÙÛâÙØ´ÛÙØ¯.",
+  "settings.playheadStepsSnapOff": "Ø¯Ú©ÙÙÙ Â«ÚØ³Ø¨ÛØ¯Ù ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´Â» Ø¯Ø± ÙÙØ§Ø± Ø§Ø¨Ø²Ø§Ø± Ø®Ø§ÙÙØ´ Ø§Ø³ØªØ Ù¾Ø³ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ù¾ÛÙØ³ØªÙ Ø­Ø±Ú©Øª ÙÛâÚ©ÙØ¯.",
+  "settings.portNote": "Ø¯Ø±Ú¯Ø§Ù Ø¹Ø¯Ø¯Û Ø§Ø² 1 ØªØ§ 65535 Ø§Ø³Øª.",
+  "settings.proxies": "ÙØ³Ø®ÙâÙØ§Û Ù¾ÛÙØ§ÛØ´",
+  "settings.proxiesHint": "Ø±ÙØ´Ù: ÙØ± ÙÛØ¯ÛÙ ÛÚ© ÙØ³Ø®ÙÙ Ú©ÙÚÚ© ÙÛâÚ¯ÛØ±Ø¯ Ú©Ù ÛÚ© Ø¨Ø§Ø± Ø¯Ø± Ù¾Ø³âØ²ÙÛÙÙ Ø³Ø§Ø®ØªÙ ÙÛâØ´ÙØ¯ Ù ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÙÚ¯Ø§Ù Ú©Ø´ÛØ¯Ù Ø¢Ù Ø±Ø§ ÙÛâØ®ÙØ§ÙØ¯ ØªØ§ ØªØµÙÛØ± ÙÙØ±Ø§Ù Ø¯Ø³ØªØªØ§Ù Ø¨ÙØ§ÙØ¯. Ø­Ø¯ÙØ¯ ÛµÛ° ÙÚ¯Ø§Ø¨Ø§ÛØª ÙØ¶Ø§Û Ø¯ÛØ³Ú© Ø¨Ø±Ø§Û ÙØ± Ø¯ÙÛÙÙ ÙÛÙÙ. Ø®Ø§ÙÙØ´: Ù¾ÛÙØ§ÛØ´ ÙØ§ÛÙâÙØ§Û Ø´ÙØ§ Ø±Ø§ ÙÙØ§ÙâØ·ÙØ± Ú©Ù ÙØ³ØªÙØ¯ ÙÛâØ®ÙØ§ÙØ¯ Ù Ø¹ÙØ¨ ÙÛâÙØ§ÙØ¯.",
+  "settings.rememberLayout": "Ø¨ÙâØ®Ø§Ø·Ø± Ø³Ù¾Ø±Ø¯Ù ÚÛØ¯ÙØ§Ù",
+  "settings.rememberLayoutHint": "Ø±ÙØ´Ù Ø¨Ø§Ø´Ø¯Ø Concat Ø¨Ø§ Ù¾ÙÙâÙØ§ Ø¯Ø± ÙÙØ§Ù Ø¬Ø§ÛÛ Ú©Ù Ú¯Ø°Ø§Ø´ØªÛØ¯ Ù Ù¾ÙØ¬Ø±Ù Ø¯Ø± Ø¢Ø®Ø±ÛÙ Ø§ÙØ¯Ø§Ø²ÙâØ§Ø´ Ø¨Ø§Ø² ÙÛâØ´ÙØ¯. Ø®Ø§ÙÙØ´ Ø¨Ø§Ø´Ø¯Ø ÙØ± Ø§Ø¬Ø±Ø§ Ø¨Ø§ ÚÛØ¯ÙØ§Ù Ù¾ÛØ´âÙØ±Ø¶ Ø´Ø±ÙØ¹ ÙÛâØ´ÙØ¯.",
+  "settings.restartLater": "Ø¨Ø¹Ø¯Ø§Ù",
+  "settings.restartMessage": "Ø±Ø³Ù Ø¨Ø§ GPU ÛØ§ ÙØ±ÙâØ§ÙØ²Ø§Ø±Û ÙÙÚ¯Ø§Ù Ø´Ø±ÙØ¹ Concat Ø§Ø¹ÙØ§Ù ÙÛâØ´ÙØ¯. Ù¾Ø±ÙÚÙÙ Ø´ÙØ§ Ø°Ø®ÛØ±Ù ÙÛâØ´ÙØ¯ Ù Ù¾Ø³ Ø§Ø² Ø±Ø§ÙâØ§ÙØ¯Ø§Ø²Û Ø¯ÙØ¨Ø§Ø±Ù Ø¨Ø§Ø² ÙÛâØ´ÙØ¯.",
+  "settings.restartNow": "Ø§Ú©ÙÙÙ Ø±Ø§ÙâØ§ÙØ¯Ø§Ø²Û Ø¯ÙØ¨Ø§Ø±Ù",
+  "settings.restartTitle": "Concat Ø¯ÙØ¨Ø§Ø±Ù Ø±Ø§ÙâØ§ÙØ¯Ø§Ø²Û Ø´ÙØ¯Ø",
+  "settings.revert": "Ø¨Ø§Ø²Ú¯Ø±Ø¯Ø§ÙØ¯Ù",
+  "settings.rose": "Ú¯ÙÛ",
+  "settings.runsLocally": "Ø¨ÙâØµÙØ±Øª ÙØ­ÙÛ Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯",
+  "settings.scale": "ÙÙÛØ§Ø³",
+  "settings.scaleHint": "Ø±Ø§Ø¨Ø· Ø±Ø§ Ø¨Ø²Ø±Ú¯âØªØ± Ø§Ø² ÙÙÛØ§Ø³ Ø®ÙØ¯ ÙÙØ§ÛØ´Ú¯Ø± Ø±Ø³Ù ÙÛâÚ©ÙØ¯. Ø¨ÛØ´ØªØ± Concat Ø±ÙÛ ÛÚ© ÙÙ¾âØªØ§Ù¾ Ú©ÙÚÚ© Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ù Ø±ÙÛ ØµÙØ­ÙâÛ Ø¨Ø²Ø±Ú¯ Ú©ÙÚÚ© Ø¨Ù ÙØ¸Ø± ÙÛâØ±Ø³Ø¯.",
+  "settings.scaleSystem": "Ø³ÛØ³ØªÙ",
+  "settings.scriptsAndApps": "Ø§Ø³Ú©Ø±ÛÙ¾ØªâÙØ§ Ù Ø¨Ø±ÙØ§ÙÙâÙØ§",
+  "settings.serverChangesPending": "Ø§ÛÙ ØªØºÛÛØ±ÙØ§ ÙÙØªÛ Ø§Ø¹ÙØ§ÙØ´Ø§Ù Ú©ÙÛØ¯ Ø§Ø«Ø± ÙÛâÚ©ÙÙØ¯.",
+  "settings.servesConcatApiWhile": "ØªØ§ ÙÙØªÛ Ù¾ÙØ¬Ø±Ù Ø¨Ø§Ø² Ø§Ø³ØªØ Concat API Ø±Ø§ Ø§Ø±Ø§Ø¦Ù ÙÛâÚ©ÙØ¯ ØªØ§ Script ÛØ§ Ø¨Ø±ÙØ§ÙÙ Ø¯ÛÚ¯Ø±Û Ø¨ØªÙØ§ÙØ¯ Ù¾Ø±ÙÚÙâÙØ§ Ø®ÙØ¯Ø´ Ø±Ø§ Ø§ÛØ¬Ø§Ø¯Ø ÙÛØ±Ø§ÛØ´ Ù Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ú©ÙØ¯. ÙØ± ÚÛØ²Û Ú©Ù ÙØªØµÙ Ø´ÙØ¯ ÙÛâØªÙØ§ÙØ¯ ÙØ§ÙÙØ¯ Ø´ÙØ§ ÙØ§ÛÙâÙØ§ Ø±Ø§ Ø®ÙØ§ÙØ¯Ù Ù ÙÙØ´ØªÙ Ú©ÙØ¯.",
+  "settings.shortcuts": "ÙÛØ§ÙâØ¨Ø±ÙØ§",
+  "settings.showTheLog": "ÙÙØ§ÛØ´ Ú¯Ø²Ø§Ø±Ø´",
+  "settings.showTheToken": "ÙÙØ§ÛØ´ Token",
+  "settings.sky": "Ø¢Ø³ÙØ§Ù",
+  "settings.stopJobsMany": "ÙØ´Ø§ÙÛ ØªØ§Ø²Ù Ø³Ø±ÙØ± Ø±Ø§ Ø¯ÙØ¨Ø§Ø±Ù Ø±Ø§Ù ÙÛâØ§ÙØ¯Ø§Ø²Ø¯Ø Ù Ø§ÛÙ {0} Ú©Ø§Ø±Û Ø±Ø§ Ú©Ù Ø§Ø³Ú©Ø±ÛÙ¾ØªâÙØ§ Ù Ø¨Ø±ÙØ§ÙÙâÙØ§ Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§ Ø¯Ø§Ø±ÙØ¯ ÙØªÙÙÙ ÙÛâÚ©ÙØ¯. Ø¢ÙâÙØ§ ÙØºÙØ´Ø¯Ù Ù¾Ø§ÛØ§Ù ÙÛâÛØ§Ø¨ÙØ¯.",
+  "settings.stopJobsOne": "ÙØ´Ø§ÙÛ ØªØ§Ø²Ù Ø³Ø±ÙØ± Ø±Ø§ Ø¯ÙØ¨Ø§Ø±Ù Ø±Ø§Ù ÙÛâØ§ÙØ¯Ø§Ø²Ø¯Ø Ù Ø§ÛÙ Ú©Ø§Ø±Û Ø±Ø§ Ú©Ù ÛÚ© Ø§Ø³Ú©Ø±ÛÙ¾Øª ÛØ§ Ø¨Ø±ÙØ§ÙÙ Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§ Ø¯Ø§Ø±Ø¯ ÙØªÙÙÙ ÙÛâÚ©ÙØ¯. Ø¢Ù Ú©Ø§Ø± ÙØºÙØ´Ø¯Ù Ù¾Ø§ÛØ§Ù ÙÛâÛØ§Ø¨Ø¯.",
+  "settings.stopJobsTitle": "Ú©Ø§Ø±ÙØ§Û Ø¯Ø± Ø­Ø§Ù Ø§Ø¬Ø±Ø§ ÙØªÙÙÙ Ø´ÙÙØ¯Ø",
+  "settings.switchVersion": "ØªØºÛÛØ± ÙØ³Ø®Ù",
+  "settings.switchVersionNote": "ÙØ± ÙØ³Ø®Ù Ø§Ø² 0.2.5 Ø¨Ù Ø¨Ø¹Ø¯Ø Ø¬Ø¯ÛØ¯ØªØ± ÛØ§ ÙØ¯ÛÙÛâØªØ±Ø ÙÛâØªÙØ§ÙØ¯ Ø¬Ø§Û Ø§ÛÙ ÙØ³Ø®Ù Ø±Ø§ Ø¨Ú¯ÛØ±Ø¯. ÙØ³Ø®ÙâÙØ§Û ÙØ¯ÛÙÛâØªØ± Ø±Ø§ÙÛ Ø¨Ø±Ø§Û Ø¨Ø§Ø²Ú¯Ø´Øª Ø¨Ù Ø¨Ø§ÙØ§ ÙØ¯Ø§Ø±ÙØ¯Ø Ù¾Ø³ Ù¾ÛØ´ÙÙØ§Ø¯ ÙÙÛâØ´ÙÙØ¯.",
+  "settings.systemInformation": "Ø§Ø·ÙØ§Ø¹Ø§Øª Ø³ÛØ³ØªÙ",
+  "settings.theme": "ØªÙ",
+  "settings.thisComputerOnly": "ÙÙØ· ÙÙÛÙ Ø¯Ø³ØªÚ¯Ø§Ù",
+  "settings.thisVersion": "Ø§ÛÙ ÙØ³Ø®Ù",
+  "settings.token": "ØªÙÚ©Ù (Token)",
+  "settings.tokenApplied": "ØªÙÚ©Ù ØªØ§Ø²Ù Ø¯Ø± Ø­Ø§Ù Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø³Øª. Ø§Ø³Ú©Ø±ÛÙ¾ØªâÙØ§ Ù Ø¨Ø±ÙØ§ÙÙâÙØ§ÛÛ Ú©Ù ÙØµÙâØ§ÙØ¯ ÙØµÙ ÙÛâÙØ§ÙÙØ¯.",
+  "settings.tokenNote": "Ø¯Ø³ØªâÚ©Ù {0} ÙÙÛØ³ÙØ Ù ÙÙ ÛÚ© Ø§ÙÚ¯ÙÛ ØªÚ©Ø±Ø§Ø±Û. ÛØ§ Ø®Ø§ÙÛ Ø¨Ú¯Ø°Ø§Ø±ÛØ¯Ø ÛØ§ Â«Token Ø¬Ø¯ÛØ¯Â» Ø±Ø§ Ø¨Ø²ÙÛØ¯.",
+  "settings.tokenTooWeak": "Ø¯Ø± Ø§ÙØªØ¸Ø§Ø± ØªÙÚ©ÙÛ ÙÙÛâØªØ±: Ø¯Ø³ØªâÚ©Ù {0} ÙÙÛØ³ÙØ Ù ÙÙ ÛÚ© Ø§ÙÚ¯ÙÛ ØªÚ©Ø±Ø§Ø±Û. ÛØ§ Ø®Ø§ÙÛ Ø¨Ú¯Ø°Ø§Ø±ÛØ¯Ø ÛØ§ Â«Token Ø¬Ø¯ÛØ¯Â» Ø±Ø§ Ø¨Ø²ÙÛØ¯.",
+  "settings.unpacking": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø²Ú©Ø±Ø¯Ù Ø¨Ø³ØªÙâ¦",
+  "settings.upToDate": "Concat {0} Ø¢Ø®Ø±ÛÙ ÙØ³Ø®Ù Ø§Ø³Øª.",
+  "settings.updateAvailable": "Concat {0} ÙÙØªØ´Ø± Ø´Ø¯Ù Ø§Ø³Øª. Ø§ÛÙ ÙØ³Ø®Ù {1} Ø§Ø³Øª.",
+  "settings.version": "ÙØ³Ø®Ù",
+  "settings.versionInstalled": "Concat {0} ÙØµØ¨ Ø´Ø¯. Concat Ø§Ú©ÙÙÙ Ø¯ÙØ¨Ø§Ø±Ù Ø¢ØºØ§Ø² ÙÛâØ´ÙØ¯.",
+  "settings.violet": "Ø¨ÙÙØ´",
+  "settings.voiceMany": "ØµØ¯Ø§ÙØ§Û Ø¨Ø³ÛØ§Ø±",
+  "settings.voiceManyNote": "Ø¯ÙâÙØ§ ØµØ¯Ø§ Ø¨Ù Ø§ÙÚ¯ÙÛØ³ÛØ Ø§Ø³Ù¾Ø§ÙÛØ§ÛÛØ ÙÙØ¯ÛØ Ø§ÛØªØ§ÙÛØ§ÛÛ Ù Ù¾Ø±ØªØºØ§ÙÛ. Ø³Ø±ÛØ¹ Ù Ø³Ø¨Ú© Ø¨Ø±Ø§Û Ø±Ø§ÛØ§ÙÙ.",
+  "settings.voiceQuick": "ØµØ¯Ø§Û Ø³Ø±ÛØ¹",
+  "settings.voiceQuickNote": "ÙØ± ØµØ¯Ø§ÛÛ Ø§Ø² ÚÙØ¯ Ø«Ø§ÙÛÙÙ Ø¢ÙØ Ø¨Ù ÚÙØ¯ Ø²Ø¨Ø§Ù. Ø¯Ø± Ø¨ÛØ´ØªØ± Ø±Ø§ÛØ§ÙÙâÙØ§ Ø³Ø±ÛØ¹âØªØ± Ø§Ø² Ø²ÙØ§Ù Ù¾Ø®Ø´.",
+  "settings.voiceStudio": "ØµØ¯Ø§Û Ø§Ø³ØªÙØ¯ÛÙ",
+  "settings.voiceStudioNote": "ÙØ²Ø¯ÛÚ©âØªØ±ÛÙ Ø¨Ù ØµØ¯Ø§Û Ø§Ø³ØªÙØ¯ÛÙØ Ø¨Ø§ ÛÚ© ØµØ¯Ø§Û Ø¢ÙØ§Ø¯Ù ÛØ§ ÙØ± Ø¶Ø¨Ø· Ø®ÙØ¯ØªØ§Ù. ÙÙØ· Ø§ÙÚ¯ÙÛØ³ÛØ Ú©ÙØ¯Ø Ø­Ø¯ÙØ¯ ÛÚ© Ú¯ÛÚ¯Ø§Ø¨Ø§ÛØª.",
+  "settings.voices": "ØµØ¯Ø§ÙØ§",
+  "settings.whatConnectionMustPresent": "ÚÛØ²Û Ú©Ù Ø§ØªØµØ§Ù Ø¨Ø§ÛØ¯ Ù¾ÛØ´ Ø§Ø² Ø§ÙÙÛÙ Ø¯Ø±Ø®ÙØ§Ø³Øª Ø§Ø±Ø§Ø¦Ù Ú©ÙØ¯. Ø§Ú¯Ø± Ø®Ø§ÙÛ Ø¨ÙØ§ÙØ¯Ø Ø³Ø±ÙØ± ÙØ± Ø¨Ø§Ø± ÙÙÚ¯Ø§Ù Ø±Ø§ÙâØ§ÙØ¯Ø§Ø²Û ÛÚ© Token Ø¬Ø¯ÛØ¯ ÙÛâØ³Ø§Ø²Ø¯ Ù Ø¢Ù Ø±Ø§ Ø§ÛÙØ¬Ø§ ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯.",
+  "settings.whereEachModelCame": "ÙÙØ¨Ø¹ ÙØ± ÙØ¯Ù",
+  "shapePanel.angle": "Ø²Ø§ÙÛÙ",
+  "shapePanel.bar": "Ø®Ø·",
+  "shapePanel.blur": "ØªØ§Ø±Û",
+  "shapePanel.centre": "ÙØ³Ø·",
+  "shapePanel.corners": "Ú¯ÙØ´ÙâÙØ§",
+  "shapePanel.cornersHelp": "ÙÛØ²Ø§Ù Ú¯Ø±Ø¯Û Ú¯ÙØ´ÙâÙØ§. Ø¯Ø± Ø¨ÛØ´ØªØ±ÛÙ Ø­Ø§ÙØª ÙØ±Ø¨Ø¹ Ø¯Ø§ÛØ±Ù Ù ÙØ³ØªØ·ÛÙ Ú©Ù¾Ø³ÙÙ ÙÛâØ´ÙØ¯.",
+  "shapePanel.dashed": "Ø®Ø·âÚÛÙ",
+  "shapePanel.distance": "ÙØ§ØµÙÙ",
+  "shapePanel.dotted": "ÙÙØ·ÙâÚÛÙ",
+  "shapePanel.end": "Ù¾Ø§ÛØ§Ù",
+  "shapePanel.figure": "Ø´Ú©Ù",
+  "shapePanel.fill": "Ù¾Ø±Ú©Ø±Ø¯Ù",
+  "shapePanel.from": "Ø§Ø²",
+  "shapePanel.glowHelp": "Ø¯Ø± ÙØ§ØµÙÙÙ ØµÙØ± Ø³Ø§ÛÙ ÛÚ©ÙÙØ§Ø®Øª Ø¯ÙØ± Ø´Ú©Ù Ø±Ø§ ÙÛâÚ¯ÛØ±Ø¯: Ø¨Ø§ Ø±ÙÚ¯ Ø±ÙØ´Ù ÛÚ© Ø¯Ø±Ø®Ø´Ø´.",
+  "shapePanel.gradient": "Ú¯Ø±Ø§Ø¯ÛØ§Ù",
+  "shapePanel.height": "Ø§Ø±ØªÙØ§Ø¹",
+  "shapePanel.innerRadius": "Ø´Ø¹Ø§Ø¹ Ø¯Ø§Ø®ÙÛ",
+  "shapePanel.innerRadiusHelp": "Ú¯ÙØ´ÙâÙØ§Û Ø¯Ø§Ø®ÙÛ Ø³ØªØ§Ø±Ù ÚÙØ¯Ø± Ø¨ÛØ±ÙÙ Ø¨Ø§Ø´ÙØ¯. Ú©Ù ØªÛØ² Ø§Ø³Øª Ù Ø²ÛØ§Ø¯ ØªÙØ±ÛØ¨Ø§Ù Ú¯Ø±Ø¯.",
+  "shapePanel.inside": "Ø¯Ø§Ø®Ù",
+  "shapePanel.length": "Ø·ÙÙ",
+  "shapePanel.linear": "Ø®Ø·Û",
+  "shapePanel.outline": "Ø¯ÙØ±Ø®Ø·",
+  "shapePanel.outside": "Ø¨ÛØ±ÙÙ",
+  "shapePanel.points": "Ù¾Ø±ÙâÙØ§",
+  "shapePanel.polygon": "ÚÙØ¯Ø¶ÙØ¹Û",
+  "shapePanel.position": "Ø¬Ø§ÛÚ¯Ø§Ù",
+  "shapePanel.radial": "Ø´Ø¹Ø§Ø¹Û",
+  "shapePanel.shadow": "Ø³Ø§ÛÙ",
+  "shapePanel.shape": "Ø´Ú©Ù",
+  "shapePanel.sides": "Ø¶ÙØ¹âÙØ§",
+  "shapePanel.solid": "Ù¾ÛÙØ³ØªÙ",
+  "shapePanel.start": "Ø´Ø±ÙØ¹",
+  "shapePanel.style": "Ø³Ø¨Ú©",
+  "shapePanel.thickness": "Ø¶Ø®Ø§ÙØª",
+  "shapePanel.to": "ØªØ§",
+  "shapePanel.trimEnd": "Ø¨Ø±Ø´ Ù¾Ø§ÛØ§Ù",
+  "shapePanel.trimHelp": "ÙÙØ· Ø¨Ø®Ø´Û Ø§Ø² Ø¯ÙØ±Ø®Ø· Ø±Ø§ ÙÛâÚ©Ø´Ø¯Ø Ø§Ø² Ø¢ØºØ§Ø² ØªØ§ Ù¾Ø§ÛØ§Ù Ø¯ÙØ±: Ø­ÙÙÙÙ ÙÛÙÙâÚ©Ø§Ø±Ù ÛØ§ Ú©ÙØ§Ù Ù¾ÛØ´Ø±ÙØª.",
+  "shapePanel.trimStart": "Ø¨Ø±Ø´ Ø´Ø±ÙØ¹",
+  "shortcuts.deleteLeft": "Ø¨Ø±ÛØ¯Ù Ø¯Ø± Ø³ÙØª ÚÙ¾ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "shortcuts.deleteRight": "Ø¨Ø±ÛØ¯Ù Ø¯Ø± Ø³ÙØª Ø±Ø§Ø³Øª ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "shortcuts.hint": "Ø±ÙÛ ÛÚ© Ø±Ø¯ÛÙ Ú©ÙÛÚ© Ú©ÙÛØ¯Ø Ø³Ù¾Ø³ Ú©ÙÛØ¯ÙØ§ÛÛ Ø±Ø§ Ú©Ù Ø¨Ø§ÛØ¯ Ø¨Ù Ø¢ÙâÙØ§ Ù¾Ø§Ø³Ø® Ø¯ÙØ¯ ÙØ´Ø§Ø± Ø¯ÙÛØ¯. Escape ÙØºÙ ÙÛâÚ©ÙØ¯Ø Ù ØªØ±Ú©ÛØ¨Û Ú©Ù Ø§ÙØ¯Ø§Ù Ø¯ÛÚ¯Ø±Û Ø¯Ø§Ø±Ø¯ Ø¨Ù Ø§ÛÙØ¬Ø§ ÙÙØªÙÙ ÙÛâØ´ÙØ¯ Ù Ø¢Ù Ø§ÙØ¯Ø§Ù ØªØ§ ÙÙØªÛ Ø¯Ú©ÙÙâÛ Ø¨Ø§Ø²ÙØ´Ø§ÙÛ Ø®ÙØ¯Ø´ Ú©ÙÛØ¯Û Ø¨Ø±ÙÚ¯Ø±Ø¯Ø§ÙØ¯ Ø¨ÛâÚ©ÙÛØ¯ ÙÛâÙØ§ÙØ¯. ÚÙØ¯ ØªØ±Ú©ÛØ¨ Ø¨Ù Ù¾ÙØ¬Ø±Ù ØªØ¹ÙÙ Ø¯Ø§Ø±ÙØ¯ Ù ÙØ§Ø¨Ù ØªØ®ØµÛØµ ÙÛØ³ØªÙØ¯.",
+  "shortcuts.nextEdit": "Ø±ÙØªÙ Ø¨Ù Ø¨Ø±Ø´ Ø¨Ø¹Ø¯Û",
+  "shortcuts.pan": "Ø§Ø¨Ø²Ø§Ø± Ø¬Ø§Ø¨ÙâØ¬Ø§ÛÛ",
+  "shortcuts.press": "ÛÚ© Ú©ÙÛØ¯ Ø¨Ø²ÙÛØ¯â¦",
+  "shortcuts.prevEdit": "Ø±ÙØªÙ Ø¨Ù Ø¨Ø±Ø´ ÙØ¨ÙÛ",
+  "shortcuts.previewAxis": "ÙØ­ÙØ± Ù¾ÛØ´âÙÙØ§ÛØ´",
+  "shortcuts.reserved": "Ø§ÛÙ ØªØ±Ú©ÛØ¨ Ø¨Ù Ù¾ÙØ¬Ø±Ù ØªØ¹ÙÙ Ø¯Ø§Ø±Ø¯",
+  "shortcuts.resetAll": "Ø¨Ø§Ø²ÙØ´Ø§ÙÛ ÙÙÙ",
+  "shortcuts.rippleDelete": "Ø­Ø°Ù Ù Ø¨Ø³ØªÙ ÙØ§ØµÙÙ",
+  "shortcuts.selectAll": "Ø§ÙØªØ®Ø§Ø¨ ÙÙÙ",
+  "shortcuts.splitTool": "Ø§Ø¨Ø²Ø§Ø± Ø¨Ø±Ø´",
+  "shortcuts.stepBack": "ÛÚ© ÙØ±ÛÙ Ø¨Ù Ø¹ÙØ¨",
+  "shortcuts.stepForward": "ÛÚ© ÙØ±ÛÙ Ø¨Ù Ø¬ÙÙ",
+  "shortcuts.unboundNow": "{0} Ø§Ú©ÙÙÙ Ø¨ÛâÚ©ÙÛØ¯ Ø§Ø³Øª",
+  "sounds.addedMany": "{0} ØµØ¯Ø§ Ø¨Ù Ú©ØªØ§Ø¨Ø®Ø§ÙÙâØªØ§Ù Ø§Ø¶Ø§ÙÙ Ø´Ø¯",
+  "sounds.addedOne": "ÛÚ© ØµØ¯Ø§ Ø¨Ù Ú©ØªØ§Ø¨Ø®Ø§ÙÙâØªØ§Ù Ø§Ø¶Ø§ÙÙ Ø´Ø¯",
+  "sounds.catAmbience": "ÙØ¶Ø§",
+  "sounds.catImpact": "Ø¶Ø±Ø¨Ù",
+  "sounds.catMusic": "ÙÙØ³ÛÙÛ",
+  "sounds.catRiser": "Ø§ÙØ¬âÚ¯ÛØ±",
+  "sounds.catWhoosh": "ÙÙØ´",
+  "sounds.couldNotCopy": "Ú©Ù¾Û {0} Ø¯Ø± Ù¾Ø±ÙÚÙ ÙÙÚ©Ù ÙØ´Ø¯: {1}",
+  "sounds.downloadFailed": "Ø¯Ø§ÙÙÙØ¯ {0} ÙÙÚ©Ù ÙØ´Ø¯: {1}",
+  "sounds.importSounds": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù ØµØ¯Ø§",
+  "sounds.mine": "ØµØ¯Ø§ÙØ§Û ÙÙ",
+  "sounds.mineHint": "Ø±ÙÛ ÛÚ© ØµØ¯Ø§ Ú©ÙÛÚ© Ú©ÙÛØ¯ ØªØ§ Ø¢Ù Ø±Ø§ Ø¨Ø´ÙÙÛØ¯Ø + Ø±Ø§ Ø¨Ø²ÙÛØ¯ ØªØ§ Ø¯Ø± ÙØ­Ù ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø§Ø¶Ø§ÙÙ Ø´ÙØ¯Ø ÛØ§ Ø¢Ù Ø±Ø§ Ø¨Ù Ø®Ø· Ø²ÙØ§Ù Ø¨Ú©Ø´ÛØ¯. ØµØ¯Ø§ÙØ§Û Ø´ÙØ§ Ø¯Ø± ÙØ± Ù¾Ø±ÙÚÙ Ø§ÛÙØ¬Ø§ ÙØ³ØªÙØ¯.",
+  "sounds.noSoundsYet": "ÙÙÙØ² ØµØ¯Ø§ÛÛ Ø§Ø² Ø®ÙØ¯ØªØ§Ù ÙØ¯Ø§Ø±ÛØ¯. ÙØ§ÛÙâÙØ§Û ØµÙØªÛ Ø±Ø§ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯ ØªØ§ Ø¯Ø± Ú©ØªØ§Ø¨Ø®Ø§ÙÙâØªØ§Ù Ø¨ÙØ§ÙÙØ¯ Ù Ø¨Ø±Ø§Û ÙØ± Ù¾Ø±ÙÚÙ Ø¢ÙØ§Ø¯Ù Ø¨Ø§Ø´ÙØ¯.",
+  "sounds.notASound": "{0} ÛÚ© ÙØ§ÛÙ ØµÙØªÛ ÙÛØ³Øª",
+  "sounds.offline": "Ø¯Ø³ØªØ±Ø³Û Ø¨Ù ØµØ¯Ø§ÙØ§Û Concat ÙÙÚ©Ù ÙØ´Ø¯. Ø§ØªØµØ§Ù Ø±Ø§ Ø¨Ø±Ø±Ø³Û Ú©ÙÛØ¯ Ù Ø¯ÙØ¨Ø§Ø±Ù Ø§ÙØªØ­Ø§Ù Ú©ÙÛØ¯.",
+  "sounds.openProjectFirst": "Ø§Ø¨ØªØ¯Ø§ ÛÚ© Ù¾Ø±ÙÚÙ Ø¨Ø§Ø² Ú©ÙÛØ¯",
+  "sounds.removed": "{0} Ø§Ø² Ú©ØªØ§Ø¨Ø®Ø§ÙÙâØªØ§Ù Ø­Ø°Ù Ø´Ø¯",
+  "sounds.sounds": "ØµØ¯Ø§ÙØ§",
+  "speech.aboutInCharacters": "Ø­Ø¯ÙØ¯ {0}:{1} Ø¯Ø± {2} Â· {3} Ú©Ø§Ø±Ø§Ú©ØªØ±",
+  "speech.accentAndGender": "{0}Ø {1}",
+  "speech.american": "Ø¢ÙØ±ÛÚ©Ø§ÛÛ",
+  "speech.british": "Ø¨Ø±ÛØªØ§ÙÛØ§ÛÛ",
+  "speech.builtInSpeakersFast": "Ú¯ÙÛÙØ¯ÙâÙØ§Û Ø¯Ø§Ø®ÙÛ Â· Ø³Ø±ÛØ¹",
+  "speech.chatterboxHasNoVoice": "Studio voice Ø¨Ø±Ø§Û Ø®ÙØ§ÙØ¯Ù Ø¨Ù ÛÚ© ØµØ¯Ø§ ÙÛØ§Ø² Ø¯Ø§Ø±Ø¯. Ú¯Ø²ÛÙÙ Â«Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø² ØµØ¯Ø§Û ÙÙÙÙÙÂ» Ø±Ø§ Ø¯Ø± Ù¾Ø§ÛÛÙ Ø±ÙØ´Ù Ú©ÙÛØ¯ Ù ÛÚ© Ø¶Ø¨Ø· Ø§Ø² Ø³Ø·Ù Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "speech.chinese": "ÚÛÙÛ",
+  "speech.cloneFromSample": "Ø´Ø¨ÛÙâØ³Ø§Ø²Û Ø§Ø² ÛÚ© ÙÙÙÙÙâ¦",
+  "speech.closestStudioVoiceReads": "ÙØ²Ø¯ÛÚ©âØªØ±ÛÙ Ø¨Ù ÛÚ© ØµØ¯Ø§Û Ø§Ø³ØªÙØ¯ÛÙÛÛ. Ø¨Ø§ Ø³Ø±Ø¹Øª Ø®ÙØ¯Ø´ ÙÛâØ®ÙØ§ÙØ¯Ø Ø¨Ø§ ÛÚ©Û Ø§Ø² Ø¯Ù Ø¶Ø¨Ø· Pocket ÛØ§ ÙØ± ÙÙÙÙÙâØ§Û Ø§Ø² BinØ Ù [laugh]Ø [chuckle] Ù [sigh] Ø±Ø§ ÙÙØ§ÙâØ·ÙØ± Ú©Ù ÙØ³ØªÙØ¯ Ø§Ø¬Ø±Ø§ ÙÛâÚ©ÙØ¯.",
+  "speech.downloadModelForVoice": "ÙØ¯Ù Ø§ÛÙ ØµØ¯Ø§ ÙÙÙØ² Ø¯Ø§ÙÙÙØ¯ ÙØ´Ø¯Ù Ø§Ø³Øª. Ø¢Ù Ø±Ø§ Ø§Ø² ØªÙØ¸ÛÙØ§Øª âº Ú¯ÙØªØ§Ø± Ø¯Ø§ÙÙÙØ¯ Ú©ÙÛØ¯.",
+  "speech.downloadVoiceModelFirst": "Ø§Ø¨ØªØ¯Ø§ ÛÚ© ØµØ¯Ø§ ÙØ¯Ù Ø±Ø§ Ø§Ø² ØªÙØ¸ÛÙØ§Øª âº Ú¯ÙØªØ§Ø± Ø¯Ø§ÙÙÙØ¯ Ú©ÙÛØ¯.",
+  "speech.downloadingLanguage": "Ø¯Ø± Ø­Ø§Ù Ø¯Ø±ÛØ§ÙØª Ø§ÛÙ Ø²Ø¨Ø§ÙØ ÙÙØ· Ø¨Ø§Ø± Ø§ÙÙ",
+  "speech.expression": "Ø¨ÛØ§Ù",
+  "speech.female": "Ø²Ù",
+  "speech.french": "ÙØ±Ø§ÙØ³ÙÛ",
+  "speech.fromRecordingInBin": "Ø§Ø² ÛÚ© Ø¶Ø¨Ø· Ø¯Ø± Bin",
+  "speech.generateSpeech": "Ø³Ø§Ø®Øª Ú¯ÙØªØ§Ø±",
+  "speech.generatingVoice": "Ø¯Ø± Ø­Ø§Ù Ø³Ø§Ø®Øª ØµØ¯Ø§",
+  "speech.hindi": "ÙÙØ¯Û",
+  "speech.importClipVoiceFirst": "Ø§Ø¨ØªØ¯Ø§ Ú©ÙÛÙ¾Û Ø±Ø§ Ú©Ù ØµØ¯Ø§ÛÛ Ø¯Ø± Ø¢Ù ÙØ³Øª ÙØ§Ø±Ø¯ Ú©ÙÛØ¯.",
+  "speech.italian": "Ø§ÛØªØ§ÙÛØ§ÛÛ",
+  "speech.japanese": "ÚØ§Ù¾ÙÛ",
+  "speech.loadingTheModel": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û ÙØ¯Ù ØµØ¯Ø§",
+  "speech.male": "ÙØ±Ø¯",
+  "speech.manyVoicesFast": "ØµØ¯Ø§ÙØ§Û ÙØ±Ø§ÙØ§Ù Ø¨Ù ÚÙØ¯ Ø²Ø¨Ø§Ù",
+  "speech.modelReadsOnlyOwn": "Ø§ÛÙ ÙØ¯Ù ÙÙØ· Ø¨Ø§ Ú¯ÙÛÙØ¯ÙâÙØ§Û Ø®ÙØ¯Ø´ ÙÛâØ®ÙØ§ÙØ¯",
+  "speech.needsCloningModel": "ØµØ¯Ø§ÙØ§Û Ø°Ø®ÛØ±ÙâØ´Ø¯Ù Ø±Ø§ Studio voice ÙÛâØ®ÙØ§ÙØ¯. Ø¢Ù Ø±Ø§ Ø§Ø² ØªÙØ¸ÛÙØ§Øª âº Ú¯ÙØªØ§Ø± Ø¯Ø§ÙÙÙØ¯ Ú©ÙÛØ¯.",
+  "speech.noVoiceRead": "ÙÛÚ ØµØ¯Ø§Ø§Û Ø¨Ø±Ø§Û Ø®ÙØ§ÙØ¯Ù ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯",
+  "speech.none": "ÙÛÚâÚ©Ø¯Ø§Ù",
+  "speech.nothingToReadYet": "ÙÙÙØ² ÚÛØ²Û Ø¨Ø±Ø§Û Ø®ÙØ§ÙØ¯Ù ÙØ¬ÙØ¯ ÙØ¯Ø§Ø±Ø¯",
+  "speech.pickARecording": "Ø§ÙØªØ®Ø§Ø¨ ÛÚ© Ø¶Ø¨Ø·",
+  "speech.pickSampleVoice": "ÙÙÙÙÙâØ§Û Ø±Ø§ Ú©Ù ØµØ¯Ø§ÛÛ Ø¯Ø± Ø¢Ù ÙØ³Øª Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "speech.picture": "ØªØµÙÛØ±â¦",
+  "speech.portuguese": "Ù¾Ø±ØªØºØ§ÙÛ",
+  "speech.quickVoiceFast": "ÙØ± ØµØ¯Ø§ÛÛ Ø¨Ù ÚÙØ¯ Ø²Ø¨Ø§ÙØ Ø³Ø±ÛØ¹",
+  "speech.quickVoiceReads": "Ø¨Ø§ ØµØ¯Ø§ÛÛ Ú©Ù Ø¯Ø± ÚÙØ¯ Ø«Ø§ÙÛÙ Ø§Ø² ÛÚ© Ø¶Ø¨Ø· Ø´ÙÛØ¯Ù ÙÛâØ´ÙØ¯ ÙÛâØ®ÙØ§ÙØ¯Ø Ø³Ø±ÛØ¹âØªØ± Ø§Ø² ÙØ¯Øª Ù¾Ø®Ø´Ø´. Ø¨Ø§ Ø³Ø±Ø¹Øª Ø®ÙØ¯Ø´ ÙÛâØ®ÙØ§ÙØ¯.",
+  "speech.readingTheSample": "Ø¯Ø± Ø­Ø§Ù Ø®ÙØ§ÙØ¯Ù Ø¶Ø¨Ø· ØµØ¯Ø§",
+  "speech.readsVoiceHeardClip": "Ø¨Ø§ ØµØ¯Ø§ÛÛ Ú©Ù Ø¯Ø± Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ Ø´ÙÛØ¯Ù ÙÛâØ´ÙØ¯ ÙÛâØ®ÙØ§ÙØ¯",
+  "speech.readsVoiceHeardRecording": "Ø¨Ø§ ØµØ¯Ø§ÛÛ Ú©Ù Ø¯Ø± ÛÚ© Ø¶Ø¨Ø· Ø§Ø² Bin Ø´ÙÛØ¯Ù ÙÛâØ´ÙØ¯ ÙÛâØ®ÙØ§ÙØ¯. ÙØ¯Ù Ø¨Ù Ø¯Ù Ø«Ø§ÙÛÙ Ø§ÙÙ Ø§Ø² ÙÙØ·Ù Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø¯Ø± Ù¾Ø§ÛÛÙ Ú¯ÙØ´ ÙÛâØ¯ÙØ¯.",
+  "speech.sIn": "{0} Ø«Ø§ÙÛÙ Ø§Ø² Ø´Ø±ÙØ¹",
+  "speech.sample": "ÙÙÙÙÙ",
+  "speech.save": "Ø°Ø®ÛØ±Ù",
+  "speech.saveThisVoice": "Ø°Ø®ÛØ±ÙÙ Ø§ÛÙ ØµØ¯Ø§",
+  "speech.savedVoice": "ØµØ¯Ø§Û Ø´ÙØ§",
+  "speech.spanish": "Ø§Ø³Ù¾Ø§ÙÛØ§ÛÛ",
+  "speech.studioVoiceSlow": "ØµØ¯Ø§Û Ø§Ø³ØªÙØ¯ÛÙÛÛ Â· Ø¢ÙØ³ØªÙ",
+  "speech.style": "Ø³Ø¨Ú©",
+  "speech.textToSpeech": "ØªØ¨Ø¯ÛÙ ÙØªÙ Ø¨Ù Ú¯ÙØªØ§Ø±",
+  "speech.theSelectedClipsVoice": "ØµØ¯Ø§Û Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù",
+  "speech.typeNarrationReadAloud": "ÙØªÙ Ú¯ÙÛÙØ¯Ú¯Û Ø±Ø§ Ø¨Ø±Ø§Û Ø®ÙØ§ÙØ¯Ù Ø¨Ø§ ØµØ¯Ø§ ÙØ§Ø±Ø¯ Ú©ÙÛØ¯â¦",
+  "speech.useSampleVoice": "Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø² ØµØ¯Ø§Û ÙÙÙÙÙ",
+  "speech.voice": "ØµØ¯Ø§",
+  "speech.voiceAddedTimeline": "ØµØ¯Ø§ Ø¨Ù ØªØ§ÛÙâÙØ§ÛÙ Ø§Ø¶Ø§ÙÙ Ø´Ø¯",
+  "speech.voiceFrom": "ØµØ¯Ø§ Ø§Ø²",
+  "speech.voiceName": "ÙØ§ÙÛ Ø¨Ø±Ø§Û Ø§ÛÙ ØµØ¯Ø§",
+  "speedRamp.acrossClip": "Ø¯Ø± Ø·ÙÙ Ú©ÙÛÙ¾",
+  "speedRamp.bends": "Ø®ÙÛØ¯Ú¯ÛâÙØ§",
+  "speedRamp.bullet": "Ú¯ÙÙÙÙ",
+  "speedRamp.constant": "Ø«Ø§Ø¨Øª",
+  "speedRamp.curve": "ÙÙØ­ÙÛ",
+  "speedRamp.custom": "Ø³ÙØ§Ø±Ø´Û",
+  "speedRamp.fastest": "Ø³Ø±ÛØ¹âØªØ±ÛÙ",
+  "speedRamp.flashIn": "ÙÙØ´ ÙØ±ÙØ¯Û",
+  "speedRamp.flashOut": "ÙÙØ´ Ø®Ø±ÙØ¬Û",
+  "speedRamp.hero": "ÙÙØ±ÙØ§Ù",
+  "speedRamp.jumpCut": "Ø¬Ø§ÙÙ¾ Ú©Ø§Øª",
+  "speedRamp.montage": "ÙÙÙØªØ§Ú",
+  "speedRamp.shape": "Ø´Ú©Ù",
+  "speedRamp.slowest": "Ú©ÙØ¯ØªØ±ÛÙ",
+  "speedRamp.smooth": "ÙØ±Ù",
+  "speedRamp.straight": "ÙØ³ØªÙÛÙ",
+  "start.background": "Ù¾Ø³âØ²ÙÛÙÙ",
+  "start.capcutImportFailed": "Ù¾ÛØ´âÙÙÛØ³ CapCut ÙØ§Ø±Ø¯ ÙØ´Ø¯: {0}",
+  "start.capcutImported": "Ø§Ø² CapCut ÙØ§Ø±Ø¯ Ø´Ø¯.",
+  "start.capcutImportedSome": "Ø§Ø² CapCut ÙØ§Ø±Ø¯ Ø´Ø¯. {0} ÙÙØ¹ ÙØ­ØªÙØ§Û ÙÛÚÙÙ CapCutØ ÙØ§ÙÙØ¯ Ø¬ÙÙÙâÙØ§ Ù Ø§Ø³ØªÛÚ©Ø±ÙØ§ÛØ´Ø Ú©ÙØ§Ø± Ú¯Ø°Ø§Ø´ØªÙ Ø´Ø¯Ø ÙÙØ±Ø³ØªØ´Ø§Ù Ø¯Ø± Ú¯Ø²Ø§Ø±Ø´ Ø§Ø³Øª.",
+  "start.choose": "Ø§ÙØªØ®Ø§Ø¨â¦",
+  "start.chooseAFolder": "Ø§ÙØªØ®Ø§Ø¨ Ù¾ÙØ´Ù",
+  "start.chooseWhereProjectFolder": "ÙØ­Ù Ø°Ø®ÛØ±Ù Ù¾ÙØ´Ù Ù¾Ø±ÙÚÙ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "start.couldNotOpenLink": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù {0} ÙÙÚ©Ù ÙØ´Ø¯: {1}",
+  "start.create": "Ø§ÛØ¬Ø§Ø¯",
+  "start.creating": "Ø¯Ø± Ø­Ø§Ù Ø§ÛØ¬Ø§Ø¯â¦",
+  "start.documentation": "ÙØ³ØªÙØ¯Ø§Øª",
+  "start.dropNothingToOpen": "ÚÛØ²Û Ø¨Ø±Ø§Û Ø¨Ø§Ø² Ú©Ø±Ø¯Ù ÙÛØ³Øª: ÛÚ© Ù¾ÙØ´Ù Ù¾Ø±ÙÚÙØ ÛØ§ ÙØ§ÛÙâÙØ§Û ÙÛØ¯Ø¦ÙØ Ø¹Ú©Ø³ ÛØ§ ØµØ¯Ø§ Ø±ÙØ§ Ú©ÙÛØ¯.",
+  "start.droppedFiles": "{0} ÙØ§ÛÙ Ø±ÙØ§Ø´Ø¯Ù Ù¾Ø³ Ø§Ø² Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨Ù Ø¢Ù Ø§Ø¶Ø§ÙÙ ÙÛâØ´ÙÙØ¯.",
+  "start.droppedOneFile": "ÙØ§ÛÙ Ø±ÙØ§Ø´Ø¯Ù Ù¾Ø³ Ø§Ø² Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨Ù Ø¢Ù Ø§Ø¶Ø§ÙÙ ÙÛâØ´ÙØ¯.",
+  "start.folderMissing": "{0} Ø¯ÛÚ¯Ø± Ø¢ÙØ¬Ø§ ÙÛØ³Øª: Ø´Ø§ÛØ¯ Ø¯Ø±Ø§ÛÙ Ø¢Ù Ø¬Ø¯Ø§ Ø´Ø¯Ù Ø¨Ø§Ø´Ø¯Ø ÛØ§ Ù¾ÙØ´Ù Ø¬Ø§Ø¨ÙâØ¬Ø§ ÛØ§ Ø­Ø°Ù Ø´Ø¯Ù Ø§Ø³Øª.",
+  "start.folderNotFound": "Ù¾ÙØ´Ù Ù¾ÛØ¯Ø§ ÙØ´Ø¯",
+  "start.importCapcut": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù Ø§Ø² CapCut",
+  "start.keyboardShortcuts": "ÙÛØ§ÙâØ¨Ø±ÙØ§Û ØµÙØ­ÙâÚ©ÙÛØ¯",
+  "start.location": "ÙÙÙØ¹ÛØª",
+  "start.newProject": "Ù¾Ø±ÙÚÙ Ø¬Ø¯ÛØ¯",
+  "start.newProjectNote": "Ø´Ú©Ù Ù ÙØ±Ø® ÙØ±ÛÙ Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "start.noGraphicsDriver": "Concat Ø±ÙÛ Ø§ÛÙ Ø±Ø§ÛØ§ÙÙ Ø¯Ø±Ø§ÛÙØ± Ú¯Ø±Ø§ÙÛÚ©Û ÙØ§Ø¨ÙâØ§Ø³ØªÙØ§Ø¯ÙâØ§Û Ù¾ÛØ¯Ø§ ÙÚ©Ø±Ø¯Ø Ù¾Ø³ Ø¨ÙâØ¬Ø§Û Ø¢Ù Ø¨Ø§ Ù¾Ø±Ø¯Ø§Ø²ÙØ¯Ù Ø±Ø³Ù ÙÛâÚ©ÙØ¯ Ú©Ù Ø¨Ø³ÛØ§Ø± Ú©ÙØ¯ØªØ± Ø§Ø³Øª. ÙØµØ¨ Ø¬Ø¯ÛØ¯ØªØ±ÛÙ Ø¯Ø±Ø§ÛÙØ± Ú¯Ø±Ø§ÙÛÚ© Ø§Ø² Ø³Ø§Ø²ÙØ¯ÙÙ Ø±Ø§ÛØ§ÙÙ ÛØ§ Ú©Ø§Ø±Øª Ú¯Ø±Ø§ÙÛÚ© ÙØ¹ÙÙÙØ§Ù Ø§ÛÙ ÙØ´Ú©Ù Ø±Ø§ Ø¨Ø±Ø·Ø±Ù ÙÛâÚ©ÙØ¯.",
+  "start.noMatches": "ÙÛÚ Ù¾Ø±ÙÚÙâØ§Û Ø¨Ø§ Â«{0}Â» ÙØ·Ø§Ø¨ÙØª ÙØ¯Ø§Ø±Ø¯.",
+  "start.noProjectsNote": "ÙØ± ÚÙ Ø¨Ø³Ø§Ø²ÛØ¯ ÛØ§ Ø¨Ø§Ø² Ú©ÙÛØ¯ Ø§ÛÙØ¬Ø§ ÙÙØ§ÛØ´ Ø¯Ø§Ø¯Ù ÙÛâØ´ÙØ¯.",
+  "start.noProjectsYet": "ÙÙÙØ² Ù¾Ø±ÙÚÙâØ§Û ÙÛØ³Øª",
+  "start.notConcatProjectFolder": "{0} ÛÚ© Ù¾ÙØ´Ù Ù¾Ø±ÙÚÙ Concat ÙÛØ³Øª",
   "start.onTheWeb": "Concat Hub",
-  "start.onTheWebNote": "کتابخانه، انجمن و تازه‌ترین خبرها. concatapp.com را باز کنید",
-  "start.openAProject": "باز کردن یک پروژه",
-  "start.openProject": "باز کردن پروژه",
-  "start.projectFolderCreatedNow": "پوشه پروژه اکنون ساخته می‌شود و ویرایش به‌صورت Auto Save داخل آن ذخیره می‌شود.",
-  "start.recentProjects": "پروژه‌های اخیر",
-  "start.removeFromList": "حذف از فهرست",
-  "start.reportProblem": "گزارش مشکل",
-  "start.safeMode": "Concat دفعهٔ قبل هنگام شروع بسته شد، برای همین اکنون به‌صورت نرم‌افزاری رسم می‌کند: کندتر، اما باز می‌شود. برای امتحان دوبارهٔ کارت گرافیک، «رسم با GPU» را در تنظیمات > عمومی روشن کنید.",
-  "start.searchProjects": "جستجوی پروژه‌ها",
-  "start.settingsApplyWholeEdit": "قاب، نرخ فریم و پس‌زمینه را بعداً در تنظیمات پروژه می‌توان تغییر داد.",
-  "start.shape": "شکل",
-  "start.showInFolder": "نمایش در پوشه",
-  "start.sortName": "نام",
-  "start.sortRecent": "اخیر",
-  "start.transparent": "شفاف",
-  "start.transparentHint": "جایی که چیزی آن را نپوشانده شفاف است. برای حفظ آن با ProRes 4444 (‎.mov) یا WebM خروجی بگیرید؛ قالب‌های دیگر آنجا سیاه نشان می‌دهند.",
-  "start.welcome": "به Concat خوش آمدید",
-  "start.welcomeBack": "خوش برگشتید",
-  "start.welcomeBackNote": "از همان جایی که ماندید ادامه دهید، یا چیز تازه‌ای شروع کنید.",
-  "start.welcomeNote": "یک ویرایشگر ویدئوی رایگان که کاملاً روی همین دستگاه اجرا می‌شود.",
-  "start.whereShouldProjectFolder": "پوشه پروژه کجا ذخیره شود؟",
-  "studio.addAtPlayhead": "افزودن در نشانگر پخش",
-  "studio.addSelectedToTimeline": "افزودن موارد انتخاب‌شده به تایم‌لاین",
-  "studio.audioExported": "صدا در {0} ذخیره و به رسانه‌ها افزوده شد",
-  "studio.channels": "{0} کانال",
-  "studio.chooseOneTemplateFile": "برای جای‌های الگو هر بار یک فایل انتخاب کنید.",
-  "studio.chooseTemplateSlot": "رسانه‌ای برای جای «{0}» الگو انتخاب کنید",
-  "studio.clearProjectCache": "پاک کردن Cache پروژه",
-  "studio.clipChangedWhileBeing": "کلیپ در حین معکوس‌کردن تغییر کرد؛ دوباره معکوس کنید",
-  "studio.clipHasNoSound": "این کلیپ صدایی برای خروجی ندارد",
-  "studio.clipsDoNotMeet": "این دو کلیپ در یک ترک به هم نمی‌رسند",
-  "studio.closeProject": "بستن پروژه",
-  "studio.closeWindow": "بستن پنجره",
-  "studio.couldNotExportAudio": "خروجی گرفتن از صدا ممکن نشد: {0}",
-  "studio.couldNotImport": "وارد کردن کردن {0} ممکن نشد: {1}",
-  "studio.couldNotRead": "{0} خوانده نشد",
-  "studio.couldNotSave": "ذخیره ممکن نشد: {0}",
-  "studio.couldNotSaveFrame": "فریم ذخیره نشد: {0}",
-  "studio.customPackageDidNot": "یک بسته سفارشی بارگذاری نشد: {0}",
-  "studio.customPackagesDidNot": "{0} بسته سفارشی بارگذاری نشدند؛ اولین مورد: {1}",
-  "studio.deleteClip": "حذف کلیپ",
-  "studio.deleteClips": "حذف {0} کلیپ",
-  "studio.detachAlready": "صدای این کلیپ از قبل جدا شده است.",
-  "studio.detachAudio": "جدا کردن صدا",
-  "studio.detachNoSound": "این کلیپ صدایی برای جدا کردن ندارد.",
-  "studio.duplicate": "تکثیر",
-  "studio.earlierProject": "این پروژه با نسخهٔ قدیمی‌تری از Concat ساخته شده است. Concat آن را به‌عنوان پروژه‌ای از این نسخه باز کرد و نسخه‌ای از فایل اصلی را در پوشهٔ پروژه نگه داشت.",
-  "studio.earlierProjectMany": "این پروژه با نسخهٔ قدیمی‌تری از Concat ساخته شده است. Concat آن را به‌عنوان پروژه‌ای از این نسخه باز کرد و نسخه‌ای از فایل اصلی را در پوشهٔ پروژه نگه داشت. {0} بخش فقط به‌طور تقریبی منتقل شدند؛ گزارش هر کدام را فهرست می‌کند.",
-  "studio.earlierProjectOne": "این پروژه با نسخهٔ قدیمی‌تری از Concat ساخته شده است. Concat آن را به‌عنوان پروژه‌ای از این نسخه باز کرد و نسخه‌ای از فایل اصلی را در پوشهٔ پروژه نگه داشت. ۱ بخش فقط به‌طور تقریبی منتقل شد؛ گزارش آن را فهرست می‌کند.",
-  "studio.enhance": "بهبود کیفیت: {0}",
-  "studio.enhanceAlreadyWorkOne": "بهبود کیفیت در حال انجام است؛ هر بار فقط یک کلیپ",
-  "studio.enhanceAt2k": "از قبل 2K یا بزرگ‌تر است: بهبود آن را در اندازهٔ خودش بازسازی می‌کند.",
-  "studio.enhancedClipNowShows": "کیفیت بهبود یافت؛ کلیپ اکنون نسخه کپی را نمایش می‌دهد",
-  "studio.enhancingWayFrameFrame": "در حال بهبود کیفیت {0}: {1}× در راه است، فریم به فریم",
-  "studio.exit": "خروج",
-  "studio.export": "خروجی گرفتن…",
-  "studio.exportAudio": "ذخیره صدا به‌عنوان…",
-  "studio.exportingAudio": "در حال خروجی گرفتن از صدا…",
-  "studio.fileHasNoPicture": "این فایل تصویری برای بهبود کیفیت ندارد",
-  "studio.fillFrame": "پر کردن قاب",
-  "studio.fitToFrame": "جا دادن در قاب",
-  "studio.fontImported": "{0} وارد شد؛ از این پس در فهرست قلم‌ها است",
-  "studio.frameSaved": "فریم در {0} ذخیره شد",
-  "studio.freezeFrame": "فریز فریم",
-  "studio.importLut": "وارد کردن LUT",
-  "studio.importMedia": "وارد کردن رسانه…",
-  "studio.importedLutsFindThem": "{0} LUT وارد شد؛ آن‌ها را در تنظیمات رنگ › LUTها پیدا کنید",
-  "studio.intensity": "شدت",
-  "studio.loadedCustomPackagesFrom": "{0} بسته سفارشی از {1} بارگذاری شد",
-  "studio.lockTrack": "قفل کردن ترک",
+  "start.onTheWebNote": "Ú©ØªØ§Ø¨Ø®Ø§ÙÙØ Ø§ÙØ¬ÙÙ Ù ØªØ§Ø²ÙâØªØ±ÛÙ Ø®Ø¨Ø±ÙØ§. concatapp.com Ø±Ø§ Ø¨Ø§Ø² Ú©ÙÛØ¯",
+  "start.openAProject": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù ÛÚ© Ù¾Ø±ÙÚÙ",
+  "start.openProject": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù Ù¾Ø±ÙÚÙ",
+  "start.projectFolderCreatedNow": "Ù¾ÙØ´Ù Ù¾Ø±ÙÚÙ Ø§Ú©ÙÙÙ Ø³Ø§Ø®ØªÙ ÙÛâØ´ÙØ¯ Ù ÙÛØ±Ø§ÛØ´ Ø¨ÙâØµÙØ±Øª Auto Save Ø¯Ø§Ø®Ù Ø¢Ù Ø°Ø®ÛØ±Ù ÙÛâØ´ÙØ¯.",
+  "start.recentProjects": "Ù¾Ø±ÙÚÙâÙØ§Û Ø§Ø®ÛØ±",
+  "start.removeFromList": "Ø­Ø°Ù Ø§Ø² ÙÙØ±Ø³Øª",
+  "start.reportProblem": "Ú¯Ø²Ø§Ø±Ø´ ÙØ´Ú©Ù",
+  "start.safeMode": "Concat Ø¯ÙØ¹ÙÙ ÙØ¨Ù ÙÙÚ¯Ø§Ù Ø´Ø±ÙØ¹ Ø¨Ø³ØªÙ Ø´Ø¯Ø Ø¨Ø±Ø§Û ÙÙÛÙ Ø§Ú©ÙÙÙ Ø¨ÙâØµÙØ±Øª ÙØ±ÙâØ§ÙØ²Ø§Ø±Û Ø±Ø³Ù ÙÛâÚ©ÙØ¯: Ú©ÙØ¯ØªØ±Ø Ø§ÙØ§ Ø¨Ø§Ø² ÙÛâØ´ÙØ¯. Ø¨Ø±Ø§Û Ø§ÙØªØ­Ø§Ù Ø¯ÙØ¨Ø§Ø±ÙÙ Ú©Ø§Ø±Øª Ú¯Ø±Ø§ÙÛÚ©Ø Â«Ø±Ø³Ù Ø¨Ø§ GPUÂ» Ø±Ø§ Ø¯Ø± ØªÙØ¸ÛÙØ§Øª > Ø¹ÙÙÙÛ Ø±ÙØ´Ù Ú©ÙÛØ¯.",
+  "start.searchProjects": "Ø¬Ø³ØªØ¬ÙÛ Ù¾Ø±ÙÚÙâÙØ§",
+  "start.settingsApplyWholeEdit": "ÙØ§Ø¨Ø ÙØ±Ø® ÙØ±ÛÙ Ù Ù¾Ø³âØ²ÙÛÙÙ Ø±Ø§ Ø¨Ø¹Ø¯Ø§Ù Ø¯Ø± ØªÙØ¸ÛÙØ§Øª Ù¾Ø±ÙÚÙ ÙÛâØªÙØ§Ù ØªØºÛÛØ± Ø¯Ø§Ø¯.",
+  "start.shape": "Ø´Ú©Ù",
+  "start.showInFolder": "ÙÙØ§ÛØ´ Ø¯Ø± Ù¾ÙØ´Ù",
+  "start.sortName": "ÙØ§Ù",
+  "start.sortRecent": "Ø§Ø®ÛØ±",
+  "start.transparent": "Ø´ÙØ§Ù",
+  "start.transparentHint": "Ø¬Ø§ÛÛ Ú©Ù ÚÛØ²Û Ø¢Ù Ø±Ø§ ÙÙ¾ÙØ´Ø§ÙØ¯Ù Ø´ÙØ§Ù Ø§Ø³Øª. Ø¨Ø±Ø§Û Ø­ÙØ¸ Ø¢Ù Ø¨Ø§ ProRes 4444 (â.mov) ÛØ§ WebM Ø®Ø±ÙØ¬Û Ø¨Ú¯ÛØ±ÛØ¯Ø ÙØ§ÙØ¨âÙØ§Û Ø¯ÛÚ¯Ø± Ø¢ÙØ¬Ø§ Ø³ÛØ§Ù ÙØ´Ø§Ù ÙÛâØ¯ÙÙØ¯.",
+  "start.welcome": "Ø¨Ù Concat Ø®ÙØ´ Ø¢ÙØ¯ÛØ¯",
+  "start.welcomeBack": "Ø®ÙØ´ Ø¨Ø±Ú¯Ø´ØªÛØ¯",
+  "start.welcomeBackNote": "Ø§Ø² ÙÙØ§Ù Ø¬Ø§ÛÛ Ú©Ù ÙØ§ÙØ¯ÛØ¯ Ø§Ø¯Ø§ÙÙ Ø¯ÙÛØ¯Ø ÛØ§ ÚÛØ² ØªØ§Ø²ÙâØ§Û Ø´Ø±ÙØ¹ Ú©ÙÛØ¯.",
+  "start.welcomeNote": "ÛÚ© ÙÛØ±Ø§ÛØ´Ú¯Ø± ÙÛØ¯Ø¦ÙÛ Ø±Ø§ÛÚ¯Ø§Ù Ú©Ù Ú©Ø§ÙÙØ§Ù Ø±ÙÛ ÙÙÛÙ Ø¯Ø³ØªÚ¯Ø§Ù Ø§Ø¬Ø±Ø§ ÙÛâØ´ÙØ¯.",
+  "start.whereShouldProjectFolder": "Ù¾ÙØ´Ù Ù¾Ø±ÙÚÙ Ú©Ø¬Ø§ Ø°Ø®ÛØ±Ù Ø´ÙØ¯Ø",
+  "studio.addAtPlayhead": "Ø§ÙØ²ÙØ¯Ù Ø¯Ø± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "studio.addSelectedToTimeline": "Ø§ÙØ²ÙØ¯Ù ÙÙØ§Ø±Ø¯ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø¨Ù ØªØ§ÛÙâÙØ§ÛÙ",
+  "studio.audioExported": "ØµØ¯Ø§ Ø¯Ø± {0} Ø°Ø®ÛØ±Ù Ù Ø¨Ù Ø±Ø³Ø§ÙÙâÙØ§ Ø§ÙØ²ÙØ¯Ù Ø´Ø¯",
+  "studio.channels": "{0} Ú©Ø§ÙØ§Ù",
+  "studio.chooseOneTemplateFile": "Ø¨Ø±Ø§Û Ø¬Ø§ÛâÙØ§Û Ø§ÙÚ¯Ù ÙØ± Ø¨Ø§Ø± ÛÚ© ÙØ§ÛÙ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "studio.chooseTemplateSlot": "Ø±Ø³Ø§ÙÙâØ§Û Ø¨Ø±Ø§Û Ø¬Ø§Û Â«{0}Â» Ø§ÙÚ¯Ù Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "studio.clearProjectCache": "Ù¾Ø§Ú© Ú©Ø±Ø¯Ù Cache Ù¾Ø±ÙÚÙ",
+  "studio.clipChangedWhileBeing": "Ú©ÙÛÙ¾ Ø¯Ø± Ø­ÛÙ ÙØ¹Ú©ÙØ³âÚ©Ø±Ø¯Ù ØªØºÛÛØ± Ú©Ø±Ø¯Ø Ø¯ÙØ¨Ø§Ø±Ù ÙØ¹Ú©ÙØ³ Ú©ÙÛØ¯",
+  "studio.clipHasNoSound": "Ø§ÛÙ Ú©ÙÛÙ¾ ØµØ¯Ø§ÛÛ Ø¨Ø±Ø§Û Ø®Ø±ÙØ¬Û ÙØ¯Ø§Ø±Ø¯",
+  "studio.clipsDoNotMeet": "Ø§ÛÙ Ø¯Ù Ú©ÙÛÙ¾ Ø¯Ø± ÛÚ© ØªØ±Ú© Ø¨Ù ÙÙ ÙÙÛâØ±Ø³ÙØ¯",
+  "studio.closeProject": "Ø¨Ø³ØªÙ Ù¾Ø±ÙÚÙ",
+  "studio.closeWindow": "Ø¨Ø³ØªÙ Ù¾ÙØ¬Ø±Ù",
+  "studio.copySettings": "Ú©Ù¾Û ØªÙØ¸ÛÙØ§Øª",
+  "studio.couldNotExportAudio": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø§Ø² ØµØ¯Ø§ ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "studio.couldNotImport": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù Ú©Ø±Ø¯Ù {0} ÙÙÚ©Ù ÙØ´Ø¯: {1}",
+  "studio.couldNotRead": "{0} Ø®ÙØ§ÙØ¯Ù ÙØ´Ø¯",
+  "studio.couldNotSave": "Ø°Ø®ÛØ±Ù ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "studio.couldNotSaveFrame": "ÙØ±ÛÙ Ø°Ø®ÛØ±Ù ÙØ´Ø¯: {0}",
+  "studio.customPackageDidNot": "ÛÚ© Ø¨Ø³ØªÙ Ø³ÙØ§Ø±Ø´Û Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û ÙØ´Ø¯: {0}",
+  "studio.customPackagesDidNot": "{0} Ø¨Ø³ØªÙ Ø³ÙØ§Ø±Ø´Û Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û ÙØ´Ø¯ÙØ¯Ø Ø§ÙÙÛÙ ÙÙØ±Ø¯: {1}",
+  "studio.deleteClip": "Ø­Ø°Ù Ú©ÙÛÙ¾",
+  "studio.deleteClips": "Ø­Ø°Ù {0} Ú©ÙÛÙ¾",
+  "studio.detachAlready": "ØµØ¯Ø§Û Ø§ÛÙ Ú©ÙÛÙ¾ Ø§Ø² ÙØ¨Ù Ø¬Ø¯Ø§ Ø´Ø¯Ù Ø§Ø³Øª.",
+  "studio.detachAudio": "Ø¬Ø¯Ø§ Ú©Ø±Ø¯Ù ØµØ¯Ø§",
+  "studio.detachNoSound": "Ø§ÛÙ Ú©ÙÛÙ¾ ØµØ¯Ø§ÛÛ Ø¨Ø±Ø§Û Ø¬Ø¯Ø§ Ú©Ø±Ø¯Ù ÙØ¯Ø§Ø±Ø¯.",
+  "studio.duplicate": "ØªÚ©Ø«ÛØ±",
+  "studio.earlierProject": "Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨Ø§ ÙØ³Ø®ÙÙ ÙØ¯ÛÙÛâØªØ±Û Ø§Ø² Concat Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§Ø³Øª. Concat Ø¢Ù Ø±Ø§ Ø¨ÙâØ¹ÙÙØ§Ù Ù¾Ø±ÙÚÙâØ§Û Ø§Ø² Ø§ÛÙ ÙØ³Ø®Ù Ø¨Ø§Ø² Ú©Ø±Ø¯ Ù ÙØ³Ø®ÙâØ§Û Ø§Ø² ÙØ§ÛÙ Ø§ØµÙÛ Ø±Ø§ Ø¯Ø± Ù¾ÙØ´ÙÙ Ù¾Ø±ÙÚÙ ÙÚ¯Ù Ø¯Ø§Ø´Øª.",
+  "studio.earlierProjectMany": "Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨Ø§ ÙØ³Ø®ÙÙ ÙØ¯ÛÙÛâØªØ±Û Ø§Ø² Concat Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§Ø³Øª. Concat Ø¢Ù Ø±Ø§ Ø¨ÙâØ¹ÙÙØ§Ù Ù¾Ø±ÙÚÙâØ§Û Ø§Ø² Ø§ÛÙ ÙØ³Ø®Ù Ø¨Ø§Ø² Ú©Ø±Ø¯ Ù ÙØ³Ø®ÙâØ§Û Ø§Ø² ÙØ§ÛÙ Ø§ØµÙÛ Ø±Ø§ Ø¯Ø± Ù¾ÙØ´ÙÙ Ù¾Ø±ÙÚÙ ÙÚ¯Ù Ø¯Ø§Ø´Øª. {0} Ø¨Ø®Ø´ ÙÙØ· Ø¨ÙâØ·ÙØ± ØªÙØ±ÛØ¨Û ÙÙØªÙÙ Ø´Ø¯ÙØ¯Ø Ú¯Ø²Ø§Ø±Ø´ ÙØ± Ú©Ø¯Ø§Ù Ø±Ø§ ÙÙØ±Ø³Øª ÙÛâÚ©ÙØ¯.",
+  "studio.earlierProjectOne": "Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨Ø§ ÙØ³Ø®ÙÙ ÙØ¯ÛÙÛâØªØ±Û Ø§Ø² Concat Ø³Ø§Ø®ØªÙ Ø´Ø¯Ù Ø§Ø³Øª. Concat Ø¢Ù Ø±Ø§ Ø¨ÙâØ¹ÙÙØ§Ù Ù¾Ø±ÙÚÙâØ§Û Ø§Ø² Ø§ÛÙ ÙØ³Ø®Ù Ø¨Ø§Ø² Ú©Ø±Ø¯ Ù ÙØ³Ø®ÙâØ§Û Ø§Ø² ÙØ§ÛÙ Ø§ØµÙÛ Ø±Ø§ Ø¯Ø± Ù¾ÙØ´ÙÙ Ù¾Ø±ÙÚÙ ÙÚ¯Ù Ø¯Ø§Ø´Øª. Û± Ø¨Ø®Ø´ ÙÙØ· Ø¨ÙâØ·ÙØ± ØªÙØ±ÛØ¨Û ÙÙØªÙÙ Ø´Ø¯Ø Ú¯Ø²Ø§Ø±Ø´ Ø¢Ù Ø±Ø§ ÙÙØ±Ø³Øª ÙÛâÚ©ÙØ¯.",
+  "studio.enhance": "Ø¨ÙØ¨ÙØ¯ Ú©ÛÙÛØª: {0}",
+  "studio.enhanceAlreadyWorkOne": "Ø¨ÙØ¨ÙØ¯ Ú©ÛÙÛØª Ø¯Ø± Ø­Ø§Ù Ø§ÙØ¬Ø§Ù Ø§Ø³ØªØ ÙØ± Ø¨Ø§Ø± ÙÙØ· ÛÚ© Ú©ÙÛÙ¾",
+  "studio.enhanceAt2k": "Ø§Ø² ÙØ¨Ù 2K ÛØ§ Ø¨Ø²Ø±Ú¯âØªØ± Ø§Ø³Øª: Ø¨ÙØ¨ÙØ¯ Ø¢Ù Ø±Ø§ Ø¯Ø± Ø§ÙØ¯Ø§Ø²ÙÙ Ø®ÙØ¯Ø´ Ø¨Ø§Ø²Ø³Ø§Ø²Û ÙÛâÚ©ÙØ¯.",
+  "studio.enhancedClipNowShows": "Ú©ÛÙÛØª Ø¨ÙØ¨ÙØ¯ ÛØ§ÙØªØ Ú©ÙÛÙ¾ Ø§Ú©ÙÙÙ ÙØ³Ø®Ù Ú©Ù¾Û Ø±Ø§ ÙÙØ§ÛØ´ ÙÛâØ¯ÙØ¯",
+  "studio.enhancingWayFrameFrame": "Ø¯Ø± Ø­Ø§Ù Ø¨ÙØ¨ÙØ¯ Ú©ÛÙÛØª {0}: {1}Ã Ø¯Ø± Ø±Ø§Ù Ø§Ø³ØªØ ÙØ±ÛÙ Ø¨Ù ÙØ±ÛÙ",
+  "studio.exit": "Ø®Ø±ÙØ¬",
+  "studio.export": "Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙâ¦",
+  "studio.exportAudio": "Ø°Ø®ÛØ±Ù ØµØ¯Ø§ Ø¨ÙâØ¹ÙÙØ§Ùâ¦",
+  "studio.exportingAudio": "Ø¯Ø± Ø­Ø§Ù Ø®Ø±ÙØ¬Û Ú¯Ø±ÙØªÙ Ø§Ø² ØµØ¯Ø§â¦",
+  "studio.fileHasNoPicture": "Ø§ÛÙ ÙØ§ÛÙ ØªØµÙÛØ±Û Ø¨Ø±Ø§Û Ø¨ÙØ¨ÙØ¯ Ú©ÛÙÛØª ÙØ¯Ø§Ø±Ø¯",
+  "studio.fillFrame": "Ù¾Ø± Ú©Ø±Ø¯Ù ÙØ§Ø¨",
+  "studio.fitToFrame": "Ø¬Ø§ Ø¯Ø§Ø¯Ù Ø¯Ø± ÙØ§Ø¨",
+  "studio.fontImported": "{0} ÙØ§Ø±Ø¯ Ø´Ø¯Ø Ø§Ø² Ø§ÛÙ Ù¾Ø³ Ø¯Ø± ÙÙØ±Ø³Øª ÙÙÙâÙØ§ Ø§Ø³Øª",
+  "studio.frameSaved": "ÙØ±ÛÙ Ø¯Ø± {0} Ø°Ø®ÛØ±Ù Ø´Ø¯",
+  "studio.freezeFrame": "ÙØ±ÛØ² ÙØ±ÛÙ",
+  "studio.importLut": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù LUT",
+  "studio.importMedia": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù Ø±Ø³Ø§ÙÙâ¦",
+  "studio.importedLutsFindThem": "{0} LUT ÙØ§Ø±Ø¯ Ø´Ø¯Ø Ø¢ÙâÙØ§ Ø±Ø§ Ø¯Ø± ØªÙØ¸ÛÙØ§Øª Ø±ÙÚ¯ âº LUTÙØ§ Ù¾ÛØ¯Ø§ Ú©ÙÛØ¯",
+  "studio.intensity": "Ø´Ø¯Øª",
+  "studio.loadedCustomPackagesFrom": "{0} Ø¨Ø³ØªÙ Ø³ÙØ§Ø±Ø´Û Ø§Ø² {1} Ø¨Ø§Ø±Ú¯Ø°Ø§Ø±Û Ø´Ø¯",
+  "studio.lockTrack": "ÙÙÙ Ú©Ø±Ø¯Ù ØªØ±Ú©",
   "studio.lut": "LUT",
-  "studio.mergeCancelProgress": "لغو ادغام ({0}%)",
-  "studio.mergeCancelled": "ادغام لغو شد. کلیپ‌های اصلی تغییری نکرده‌اند.",
-  "studio.mergeCouldNotReplace": "کلیپ‌های انتخاب‌شده جایگزین نشدند.",
-  "studio.mergeExportBusy": "پیش از ادغام کلیپ‌ها منتظر پایان خروجی فعلی بمانید.",
-  "studio.mergeFailed": "ادغام کلیپ‌ها ممکن نشد: {0}",
-  "studio.mergeFinished": "کلیپ‌های انتخاب‌شده ادغام شدند. واگرد، کلیپ‌های اصلی را برمی‌گرداند.",
-  "studio.mergeSelected": "ادغام کلیپ‌های انتخاب‌شده",
-  "studio.mergeStarted": "کلیپ‌های انتخاب‌شده در حال ادغام‌اند. برای لغو، دوباره روی ادغام کلیک کنید.",
-  "studio.mergeTrackLocked": "پیش از ادغام کلیپ‌ها قفل تراک را باز کنید.",
-  "studio.mergedClips": "کلیپ‌های ادغام‌شده",
+  "studio.mergeCancelProgress": "ÙØºÙ Ø§Ø¯ØºØ§Ù ({0}%)",
+  "studio.mergeCancelled": "Ø§Ø¯ØºØ§Ù ÙØºÙ Ø´Ø¯. Ú©ÙÛÙ¾âÙØ§Û Ø§ØµÙÛ ØªØºÛÛØ±Û ÙÚ©Ø±Ø¯ÙâØ§ÙØ¯.",
+  "studio.mergeCouldNotReplace": "Ú©ÙÛÙ¾âÙØ§Û Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø¬Ø§ÛÚ¯Ø²ÛÙ ÙØ´Ø¯ÙØ¯.",
+  "studio.mergeExportBusy": "Ù¾ÛØ´ Ø§Ø² Ø§Ø¯ØºØ§Ù Ú©ÙÛÙ¾âÙØ§ ÙÙØªØ¸Ø± Ù¾Ø§ÛØ§Ù Ø®Ø±ÙØ¬Û ÙØ¹ÙÛ Ø¨ÙØ§ÙÛØ¯.",
+  "studio.mergeFailed": "Ø§Ø¯ØºØ§Ù Ú©ÙÛÙ¾âÙØ§ ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "studio.mergeFinished": "Ú©ÙÛÙ¾âÙØ§Û Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø§Ø¯ØºØ§Ù Ø´Ø¯ÙØ¯. ÙØ§Ú¯Ø±Ø¯Ø Ú©ÙÛÙ¾âÙØ§Û Ø§ØµÙÛ Ø±Ø§ Ø¨Ø±ÙÛâÚ¯Ø±Ø¯Ø§ÙØ¯.",
+  "studio.mergeSelected": "Ø§Ø¯ØºØ§Ù Ú©ÙÛÙ¾âÙØ§Û Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù",
+  "studio.mergeStarted": "Ú©ÙÛÙ¾âÙØ§Û Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø¯Ø± Ø­Ø§Ù Ø§Ø¯ØºØ§ÙâØ§ÙØ¯. Ø¨Ø±Ø§Û ÙØºÙØ Ø¯ÙØ¨Ø§Ø±Ù Ø±ÙÛ Ø§Ø¯ØºØ§Ù Ú©ÙÛÚ© Ú©ÙÛØ¯.",
+  "studio.mergeTrackLocked": "Ù¾ÛØ´ Ø§Ø² Ø§Ø¯ØºØ§Ù Ú©ÙÛÙ¾âÙØ§ ÙÙÙ ØªØ±Ø§Ú© Ø±Ø§ Ø¨Ø§Ø² Ú©ÙÛØ¯.",
+  "studio.mergedClips": "Ú©ÙÛÙ¾âÙØ§Û Ø§Ø¯ØºØ§ÙâØ´Ø¯Ù",
   "studio.mono": "Mono",
-  "studio.mute": "بی‌صدا",
-  "studio.newTitle": "عنوان جدید",
-  "studio.notAFont": "{0} قلمی نیست که Concat بتواند بخواند",
-  "studio.openProject": "باز کردن پروژه…",
-  "studio.parkPlayheadInsideClip": "نشانگر پخش را داخل کلیپ بگذارید تا همان‌جا بریده شود",
-  "studio.parkPlayheadToFreeze": "برای فریز کردن، نشانگر پخش را داخل یک کلیپ تصویری قرار دهید",
-  "studio.paste": "چسباندن",
-  "studio.copySettings": "کپی تنظیمات",
-  "studio.pasteSettings": "چسباندن تنظیمات",
-  "studio.settingsCopied": "تنظیمات کپی شد",
-  "studio.settingsPasted": "تنظیمات روی {0} کلیپ چسبانده شد",
-  "studio.settingsPastedOne": "تنظیمات روی ۱ کلیپ چسبانده شد",
-  "studio.settingsNothingToPaste": "هیچ‌کدام از این کلیپ‌ها این تنظیمات را نمی‌پذیرند",
-  "studio.pickColourGone": "کلیپ دیگر زیر نشانگر پخش نیست، پس چیزی برای برداشتن رنگ نیست.",
-  "studio.pickColourGrey": "این رنگ خاکستری است و فامی برای حذف ندارد. برای پس‌زمینهٔ سیاه از Remove Black استفاده کنید.",
-  "studio.pickColourHint": "برای برداشتن رنگ، روی کلیپ در مانیتور کلیک یا ضربه بزنید. Esc لغو می‌کند.",
-  "studio.pickColourNoPicture": "رنگ را می‌توان از ویدیو یا تصویر ثابت برداشت و این کلیپ هیچ‌کدام نیست.",
-  "studio.pickColourOffPicture": "این نقطه بیرون از تصویر کلیپ است: داخل آن را انتخاب کنید.",
-  "studio.projectOpenElsewhere": "این پروژه در Concat دیگری باز است (فرایند {0}). آن را آنجا ببندید، سپس اینجا باز کنید.",
-  "studio.projectOpenThroughRemote": "این پروژه از طریق API راه دور باز است",
-  "studio.projectSaved": "پروژه ذخیره شد",
-  "studio.quit": "خروج",
-  "studio.reattachAudio": "اتصال دوباره صدا",
-  "studio.redo": "انجام مجدد",
-  "studio.removeBackground": "حذف پس‌زمینه: {0}",
-  "studio.removeBackgroundSkipped": "Concat هنگام حذف یک پس‌زمینه بسته شد، برای همین برش آن کلیپ نادیده گرفته می‌شود و پروژه باز می‌شود. برای تلاش دوباره، برش را خاموش و دوباره روشن کنید.",
-  "studio.retiredEffects": "این پروژه از افکت‌هایی استفاده می‌کند که این نسخه دیگر ندارد: {0}. آن‌ها در کلیپ‌ها می‌مانند و «نصب‌نشده» علامت می‌خورند.",
-  "studio.reverse": "معکوس: {0}",
-  "studio.reverseAlreadyWorkOne": "معکوس‌کردن در حال انجام است؛ هر بار یک کلیپ",
-  "studio.reversedClipNowShows": "معکوس شد؛ کلیپ اکنون نسخهٔ کپی را نشان می‌دهد",
-  "studio.reversing": "در حال معکوس‌کردن {0}…",
-  "studio.save": "ذخیره",
-  "studio.saveAsTemplate": "ذخیره به‌عنوان قالب…",
-  "studio.savedTemplate": "قالب «{0}» ذخیره شد",
-  "studio.savingFrame": "در حال ذخیرهٔ فریم…",
-  "studio.selectClipTimelineFirst": "ابتدا یک کلیپ را روی تایم‌لاین انتخاب کنید",
-  "studio.selectClipToCut": "بیش از یک کلیپ زیر نشانگر پخش است: کلیپی را که باید بریده شود انتخاب کنید",
-  "studio.selectTwoAdjacentClips": "دو کلیپ را که در یک ترک به هم می‌رسند انتخاب کنید، سپس یک گذار برگزینید",
-  "studio.selectVideoImageText": "ابتدا یک کلیپ ویدئو، تصویر یا متن را روی تایم‌لاین انتخاب کنید",
-  "studio.settings": "تنظیمات…",
-  "studio.showingLookOverPicture": "ظاهر روی تصویر پیش‌نمایش می‌شود. روی کارت یا علامت + آن دوبار کلیک کنید تا روی تایم‌لاین قرار بگیرد",
-  "studio.smartBrush": "قلم‌موی هوشمند: {0}",
-  "studio.smartBrushSkipped": "Concat وقتی قلم‌موی هوشمند در حال خواندن یک حرکت بود بسته شد، برای همین آن حرکت نادیده گرفته می‌شود و پروژه باز می‌شود. برای تلاش دوباره، آن را واگرد کنید و دوباره بکشید.",
-  "studio.sortAdded": "مرتب‌سازی بر اساس: افزوده‌شده",
-  "studio.sortName": "مرتب‌سازی بر اساس: نام",
-  "studio.sortType": "مرتب‌سازی بر اساس: نوع",
-  "studio.splitAtPlayhead": "تقسیم در نشانگر پخش",
-  "studio.stabilize": "لرزش‌گیر: {0}",
-  "studio.stabilizeSkipped": "Concat هنگام اندازه‌گیری لرزش یک کلیپ بسته شد، پس لرزش‌گیر آن رد می‌شود و پروژه باز می‌شود. برای تلاش دوباره، لرزش‌گیر را خاموش و دوباره روشن کنید.",
+  "studio.mute": "Ø¨ÛâØµØ¯Ø§",
+  "studio.newTitle": "Ø¹ÙÙØ§Ù Ø¬Ø¯ÛØ¯",
+  "studio.notAFont": "{0} ÙÙÙÛ ÙÛØ³Øª Ú©Ù Concat Ø¨ØªÙØ§ÙØ¯ Ø¨Ø®ÙØ§ÙØ¯",
+  "studio.openProject": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù Ù¾Ø±ÙÚÙâ¦",
+  "studio.parkPlayheadInsideClip": "ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø±Ø§ Ø¯Ø§Ø®Ù Ú©ÙÛÙ¾ Ø¨Ú¯Ø°Ø§Ø±ÛØ¯ ØªØ§ ÙÙØ§ÙâØ¬Ø§ Ø¨Ø±ÛØ¯Ù Ø´ÙØ¯",
+  "studio.parkPlayheadToFreeze": "Ø¨Ø±Ø§Û ÙØ±ÛØ² Ú©Ø±Ø¯ÙØ ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø±Ø§ Ø¯Ø§Ø®Ù ÛÚ© Ú©ÙÛÙ¾ ØªØµÙÛØ±Û ÙØ±Ø§Ø± Ø¯ÙÛØ¯",
+  "studio.paste": "ÚØ³Ø¨Ø§ÙØ¯Ù",
+  "studio.pasteSettings": "ÚØ³Ø¨Ø§ÙØ¯Ù ØªÙØ¸ÛÙØ§Øª",
+  "studio.pickColourGone": "Ú©ÙÛÙ¾ Ø¯ÛÚ¯Ø± Ø²ÛØ± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ÙÛØ³ØªØ Ù¾Ø³ ÚÛØ²Û Ø¨Ø±Ø§Û Ø¨Ø±Ø¯Ø§Ø´ØªÙ Ø±ÙÚ¯ ÙÛØ³Øª.",
+  "studio.pickColourGrey": "Ø§ÛÙ Ø±ÙÚ¯ Ø®Ø§Ú©Ø³ØªØ±Û Ø§Ø³Øª Ù ÙØ§ÙÛ Ø¨Ø±Ø§Û Ø­Ø°Ù ÙØ¯Ø§Ø±Ø¯. Ø¨Ø±Ø§Û Ù¾Ø³âØ²ÙÛÙÙÙ Ø³ÛØ§Ù Ø§Ø² Remove Black Ø§Ø³ØªÙØ§Ø¯Ù Ú©ÙÛØ¯.",
+  "studio.pickColourHint": "Ø¨Ø±Ø§Û Ø¨Ø±Ø¯Ø§Ø´ØªÙ Ø±ÙÚ¯Ø Ø±ÙÛ Ú©ÙÛÙ¾ Ø¯Ø± ÙØ§ÙÛØªÙØ± Ú©ÙÛÚ© ÛØ§ Ø¶Ø±Ø¨Ù Ø¨Ø²ÙÛØ¯. Esc ÙØºÙ ÙÛâÚ©ÙØ¯.",
+  "studio.pickColourNoPicture": "Ø±ÙÚ¯ Ø±Ø§ ÙÛâØªÙØ§Ù Ø§Ø² ÙÛØ¯ÛÙ ÛØ§ ØªØµÙÛØ± Ø«Ø§Ø¨Øª Ø¨Ø±Ø¯Ø§Ø´Øª Ù Ø§ÛÙ Ú©ÙÛÙ¾ ÙÛÚâÚ©Ø¯Ø§Ù ÙÛØ³Øª.",
+  "studio.pickColourOffPicture": "Ø§ÛÙ ÙÙØ·Ù Ø¨ÛØ±ÙÙ Ø§Ø² ØªØµÙÛØ± Ú©ÙÛÙ¾ Ø§Ø³Øª: Ø¯Ø§Ø®Ù Ø¢Ù Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "studio.projectOpenElsewhere": "Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¯Ø± Concat Ø¯ÛÚ¯Ø±Û Ø¨Ø§Ø² Ø§Ø³Øª (ÙØ±Ø§ÛÙØ¯ {0}). Ø¢Ù Ø±Ø§ Ø¢ÙØ¬Ø§ Ø¨Ø¨ÙØ¯ÛØ¯Ø Ø³Ù¾Ø³ Ø§ÛÙØ¬Ø§ Ø¨Ø§Ø² Ú©ÙÛØ¯.",
+  "studio.projectOpenThroughRemote": "Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø§Ø² Ø·Ø±ÛÙ API Ø±Ø§Ù Ø¯ÙØ± Ø¨Ø§Ø² Ø§Ø³Øª",
+  "studio.projectSaved": "Ù¾Ø±ÙÚÙ Ø°Ø®ÛØ±Ù Ø´Ø¯",
+  "studio.quit": "Ø®Ø±ÙØ¬",
+  "studio.reattachAudio": "Ø§ØªØµØ§Ù Ø¯ÙØ¨Ø§Ø±Ù ØµØ¯Ø§",
+  "studio.redo": "Ø§ÙØ¬Ø§Ù ÙØ¬Ø¯Ø¯",
+  "studio.removeBackground": "Ø­Ø°Ù Ù¾Ø³âØ²ÙÛÙÙ: {0}",
+  "studio.removeBackgroundSkipped": "Concat ÙÙÚ¯Ø§Ù Ø­Ø°Ù ÛÚ© Ù¾Ø³âØ²ÙÛÙÙ Ø¨Ø³ØªÙ Ø´Ø¯Ø Ø¨Ø±Ø§Û ÙÙÛÙ Ø¨Ø±Ø´ Ø¢Ù Ú©ÙÛÙ¾ ÙØ§Ø¯ÛØ¯Ù Ú¯Ø±ÙØªÙ ÙÛâØ´ÙØ¯ Ù Ù¾Ø±ÙÚÙ Ø¨Ø§Ø² ÙÛâØ´ÙØ¯. Ø¨Ø±Ø§Û ØªÙØ§Ø´ Ø¯ÙØ¨Ø§Ø±ÙØ Ø¨Ø±Ø´ Ø±Ø§ Ø®Ø§ÙÙØ´ Ù Ø¯ÙØ¨Ø§Ø±Ù Ø±ÙØ´Ù Ú©ÙÛØ¯.",
+  "studio.retiredEffects": "Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø§Ø² Ø§ÙÚ©ØªâÙØ§ÛÛ Ø§Ø³ØªÙØ§Ø¯Ù ÙÛâÚ©ÙØ¯ Ú©Ù Ø§ÛÙ ÙØ³Ø®Ù Ø¯ÛÚ¯Ø± ÙØ¯Ø§Ø±Ø¯: {0}. Ø¢ÙâÙØ§ Ø¯Ø± Ú©ÙÛÙ¾âÙØ§ ÙÛâÙØ§ÙÙØ¯ Ù Â«ÙØµØ¨âÙØ´Ø¯ÙÂ» Ø¹ÙØ§ÙØª ÙÛâØ®ÙØ±ÙØ¯.",
+  "studio.reverse": "ÙØ¹Ú©ÙØ³: {0}",
+  "studio.reverseAlreadyWorkOne": "ÙØ¹Ú©ÙØ³âÚ©Ø±Ø¯Ù Ø¯Ø± Ø­Ø§Ù Ø§ÙØ¬Ø§Ù Ø§Ø³ØªØ ÙØ± Ø¨Ø§Ø± ÛÚ© Ú©ÙÛÙ¾",
+  "studio.reversedClipNowShows": "ÙØ¹Ú©ÙØ³ Ø´Ø¯Ø Ú©ÙÛÙ¾ Ø§Ú©ÙÙÙ ÙØ³Ø®ÙÙ Ú©Ù¾Û Ø±Ø§ ÙØ´Ø§Ù ÙÛâØ¯ÙØ¯",
+  "studio.reversing": "Ø¯Ø± Ø­Ø§Ù ÙØ¹Ú©ÙØ³âÚ©Ø±Ø¯Ù {0}â¦",
+  "studio.save": "Ø°Ø®ÛØ±Ù",
+  "studio.saveAsTemplate": "Ø°Ø®ÛØ±Ù Ø¨ÙâØ¹ÙÙØ§Ù ÙØ§ÙØ¨â¦",
+  "studio.savedTemplate": "ÙØ§ÙØ¨ Â«{0}Â» Ø°Ø®ÛØ±Ù Ø´Ø¯",
+  "studio.savingFrame": "Ø¯Ø± Ø­Ø§Ù Ø°Ø®ÛØ±ÙÙ ÙØ±ÛÙâ¦",
+  "studio.selectClipTimelineFirst": "Ø§Ø¨ØªØ¯Ø§ ÛÚ© Ú©ÙÛÙ¾ Ø±Ø§ Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "studio.selectClipToCut": "Ø¨ÛØ´ Ø§Ø² ÛÚ© Ú©ÙÛÙ¾ Ø²ÛØ± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø§Ø³Øª: Ú©ÙÛÙ¾Û Ø±Ø§ Ú©Ù Ø¨Ø§ÛØ¯ Ø¨Ø±ÛØ¯Ù Ø´ÙØ¯ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "studio.selectTwoAdjacentClips": "Ø¯Ù Ú©ÙÛÙ¾ Ø±Ø§ Ú©Ù Ø¯Ø± ÛÚ© ØªØ±Ú© Ø¨Ù ÙÙ ÙÛâØ±Ø³ÙØ¯ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯Ø Ø³Ù¾Ø³ ÛÚ© Ú¯Ø°Ø§Ø± Ø¨Ø±Ú¯Ø²ÛÙÛØ¯",
+  "studio.selectVideoImageText": "Ø§Ø¨ØªØ¯Ø§ ÛÚ© Ú©ÙÛÙ¾ ÙÛØ¯Ø¦ÙØ ØªØµÙÛØ± ÛØ§ ÙØªÙ Ø±Ø§ Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯",
+  "studio.settings": "ØªÙØ¸ÛÙØ§Øªâ¦",
+  "studio.settingsCopied": "ØªÙØ¸ÛÙØ§Øª Ú©Ù¾Û Ø´Ø¯",
+  "studio.settingsNothingToPaste": "ÙÛÚâÚ©Ø¯Ø§Ù Ø§Ø² Ø§ÛÙ Ú©ÙÛÙ¾âÙØ§ Ø§ÛÙ ØªÙØ¸ÛÙØ§Øª Ø±Ø§ ÙÙÛâÙ¾Ø°ÛØ±ÙØ¯",
+  "studio.settingsPasted": "ØªÙØ¸ÛÙØ§Øª Ø±ÙÛ {0} Ú©ÙÛÙ¾ ÚØ³Ø¨Ø§ÙØ¯Ù Ø´Ø¯",
+  "studio.settingsPastedOne": "ØªÙØ¸ÛÙØ§Øª Ø±ÙÛ Û± Ú©ÙÛÙ¾ ÚØ³Ø¨Ø§ÙØ¯Ù Ø´Ø¯",
+  "studio.showingLookOverPicture": "Ø¸Ø§ÙØ± Ø±ÙÛ ØªØµÙÛØ± Ù¾ÛØ´âÙÙØ§ÛØ´ ÙÛâØ´ÙØ¯. Ø±ÙÛ Ú©Ø§Ø±Øª ÛØ§ Ø¹ÙØ§ÙØª + Ø¢Ù Ø¯ÙØ¨Ø§Ø± Ú©ÙÛÚ© Ú©ÙÛØ¯ ØªØ§ Ø±ÙÛ ØªØ§ÛÙâÙØ§ÛÙ ÙØ±Ø§Ø± Ø¨Ú¯ÛØ±Ø¯",
+  "studio.smartBrush": "ÙÙÙâÙÙÛ ÙÙØ´ÙÙØ¯: {0}",
+  "studio.smartBrushSkipped": "Concat ÙÙØªÛ ÙÙÙâÙÙÛ ÙÙØ´ÙÙØ¯ Ø¯Ø± Ø­Ø§Ù Ø®ÙØ§ÙØ¯Ù ÛÚ© Ø­Ø±Ú©Øª Ø¨ÙØ¯ Ø¨Ø³ØªÙ Ø´Ø¯Ø Ø¨Ø±Ø§Û ÙÙÛÙ Ø¢Ù Ø­Ø±Ú©Øª ÙØ§Ø¯ÛØ¯Ù Ú¯Ø±ÙØªÙ ÙÛâØ´ÙØ¯ Ù Ù¾Ø±ÙÚÙ Ø¨Ø§Ø² ÙÛâØ´ÙØ¯. Ø¨Ø±Ø§Û ØªÙØ§Ø´ Ø¯ÙØ¨Ø§Ø±ÙØ Ø¢Ù Ø±Ø§ ÙØ§Ú¯Ø±Ø¯ Ú©ÙÛØ¯ Ù Ø¯ÙØ¨Ø§Ø±Ù Ø¨Ú©Ø´ÛØ¯.",
+  "studio.sortAdded": "ÙØ±ØªØ¨âØ³Ø§Ø²Û Ø¨Ø± Ø§Ø³Ø§Ø³: Ø§ÙØ²ÙØ¯ÙâØ´Ø¯Ù",
+  "studio.sortName": "ÙØ±ØªØ¨âØ³Ø§Ø²Û Ø¨Ø± Ø§Ø³Ø§Ø³: ÙØ§Ù",
+  "studio.sortType": "ÙØ±ØªØ¨âØ³Ø§Ø²Û Ø¨Ø± Ø§Ø³Ø§Ø³: ÙÙØ¹",
+  "studio.splitAtPlayhead": "ØªÙØ³ÛÙ Ø¯Ø± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "studio.stabilize": "ÙØ±Ø²Ø´âÚ¯ÛØ±: {0}",
+  "studio.stabilizeSkipped": "Concat ÙÙÚ¯Ø§Ù Ø§ÙØ¯Ø§Ø²ÙâÚ¯ÛØ±Û ÙØ±Ø²Ø´ ÛÚ© Ú©ÙÛÙ¾ Ø¨Ø³ØªÙ Ø´Ø¯Ø Ù¾Ø³ ÙØ±Ø²Ø´âÚ¯ÛØ± Ø¢Ù Ø±Ø¯ ÙÛâØ´ÙØ¯ Ù Ù¾Ø±ÙÚÙ Ø¨Ø§Ø² ÙÛâØ´ÙØ¯. Ø¨Ø±Ø§Û ØªÙØ§Ø´ Ø¯ÙØ¨Ø§Ø±ÙØ ÙØ±Ø²Ø´âÚ¯ÛØ± Ø±Ø§ Ø®Ø§ÙÙØ´ Ù Ø¯ÙØ¨Ø§Ø±Ù Ø±ÙØ´Ù Ú©ÙÛØ¯.",
   "studio.stereo": "Stereo",
-  "studio.stillHasNoSound": "تصویر ثابت صدایی برای فیلتر کردن ندارد",
-  "studio.templateNoLongerAvailable": "این الگو دیگر در دسترس نیست.",
-  "studio.templateSlotWrongKind": "فایل انتخاب‌شده از نوع مناسب برای جای «{0}» نیست.",
-  "studio.textToSpeech": "تبدیل متن به گفتار…",
-  "studio.timelineNowHdr": "{0} اکنون HDR (HLG) است، به خاطر نخستین کلیپ HDR آن. در «ویرایش» می‌توانید آن را برگردانید.",
-  "studio.track": "ترک {0}",
-  "studio.undo": "واگرد",
-  "studio.unreadKept": "بخشی از این پروژه را نمی‌توان اینجا نشان داد: {0}. Concat آن را بدون تغییر در فایل نگه می‌دارد. اگر پروژه از نسخهٔ جدیدتر Concat است، برای دیدنش به‌روزرسانی کنید.",
-  "studio.upgradedEffects": "برخی افکت‌های این پروژه به‌صورت افکت‌های جایگزینشان باز می‌شوند: {0}. برای نگه‌داشتن این تغییر ذخیره کنید.",
-  "studio.voiceFailed": "جداسازی صدا ممکن نشد: {0}",
-  "sysinfo.aiFeatures": "قابلیت‌های هوش مصنوعی",
-  "sysinfo.aiNeedsMacos": "در دسترس نیست: macOS {0} یا جدیدتر لازم است",
-  "sysinfo.application": "برنامه",
-  "sysinfo.build": "ساخت",
-  "sysinfo.engine": "موتور",
-  "sysinfo.graphics": "گرافیک",
-  "sysinfo.operatingSystem": "سیستم‌عامل",
-  "sysinfo.processor": "پردازنده",
-  "sysinfo.renderer": "رندرر",
-  "sysinfo.toolchain": "زنجیره ابزار (Toolchain)",
-  "textPanel.background": "پس‌زمینه",
-  "textPanel.backgroundColor": "رنگ پس‌زمینه",
-  "textPanel.backgroundOpacity": "شفافیت پس‌زمینه",
-  "textPanel.bold": "پررنگ",
-  "textPanel.center": "مرکز",
-  "textPanel.content": "محتوا",
-  "textPanel.cornerRadius": "شعاع گوشه",
-  "textPanel.dropShadow": "سایه افتاده",
-  "textPanel.editingTitles": "در حال ویرایش {0} عنوان",
-  "textPanel.font": "فونت",
-  "textPanel.fontNotFound": "فونت پیدا نشد",
-  "textPanel.fontNotFoundTip": "این فونت روی این دستگاه نصب نیست، پس عنوان با فونت جایگزین کشیده می‌شود. آن را نصب کنید یا فونت دیگری انتخاب کنید.",
-  "textPanel.fontWeight": "وزن فونت",
-  "textPanel.horizontal": "افقی",
-  "textPanel.importFont": "وارد کردن قلم…",
-  "textPanel.italic": "ایتالیک",
-  "textPanel.layout": "چیدمان",
-  "textPanel.letterCase": "حالت حروف",
-  "textPanel.lineHeight": "ارتفاع خط",
-  "textPanel.lockThePaddingsTogether": "قفل کردن دو حاشیه به هم",
-  "textPanel.lowercase": "حروف کوچک",
-  "textPanel.newTitlesUseThisStyle": "عنوان‌ها و زیرنویس‌های جدید از این سبک استفاده می‌کنند",
-  "textPanel.noFontsMatch": "هیچ فونتی پیدا نشد",
-  "textPanel.padding": "حاشیهٔ داخلی",
-  "textPanel.position": "موقعیت",
-  "textPanel.regular": "معمولی",
-  "textPanel.resetWords": "بازنشانی",
-  "textPanel.searchFonts": "جستجوی فونت‌ها",
-  "textPanel.semibold": "نیمه‌پررنگ",
-  "textPanel.sentenceCase": "حالت جمله",
-  "textPanel.softShadowUnderWords": "یک سایه نرم زیر نوشته‌ها؛ مناسب عنوانهایی که روی ویدئوی خام غیرقابل‌کنترل قرار می‌گیرند.",
-  "textPanel.solidBoxBehindWords": "یک کادر یکدست پشت نوشته‌ها. سایه تصویر را نرم می‌کند اما پس‌زمینه آن را می‌پوشاند؛ وقتی آنچه زیر متن است آن‌قدر شلوغ است که نه ضخامت و نه خط دور خوانایی کافی نمی‌دهند، از این گزینه استفاده کنید.",
-  "textPanel.strikethrough": "خط‌خورده",
-  "textPanel.stroke": "خط دور",
-  "textPanel.style": "سبک",
-  "textPanel.stylingTitle": "سبک‌دهی به کل عنوان. برای سبک‌دهی فقط به چند واژه، آن‌ها را در بالا انتخاب کنید.",
-  "textPanel.stylingWords": "سبک‌دهی به واژه‌های انتخاب‌شده",
-  "textPanel.textAlign": "تراز متن",
-  "textPanel.tracking": "ردیابی (Tracking)",
-  "textPanel.typography": "تایپوگرافی",
-  "textPanel.underline": "زیرخط",
-  "textPanel.unlockThePaddings": "باز کردن قفل حاشیه‌ها",
-  "textPanel.uppercase": "حروف بزرگ",
-  "textPanel.useForNewTitles": "استفاده برای عنوان‌های جدید",
-  "textPanel.vertical": "عمودی",
-  "textPanel.wholeTitle": "کل عنوان",
-  "timeline.deleteTrackClips": "این ترک و {0} کلیپ روی آن حذف می‌شوند. می‌توانید آن را برگردانید.",
-  "timeline.deleteTrackEmpty": "این ترک خالی حذف می‌شود. می‌توانید آن را برگردانید.",
-  "timeline.deleteTrackOneClip": "این ترک و کلیپ روی آن حذف می‌شوند. می‌توانید آن را برگردانید.",
-  "timeline.deleteTrackTitle": "ترک حذف شود؟",
-  "timelinePane.freeze": "فریز",
-  "timelinePane.mirror": "آینه",
-  "timelinePane.previewVideoAndAudio": "پیش‌نمایش ویدیو و صدا",
-  "timelinePane.previewVideoOnly": "پیش‌نمایش فقط ویدیو",
-  "timelinePane.rotate": "چرخش",
-  "titleBar.edit": "ویرایش",
-  "titleBar.file": "فایل",
-  "titleBar.view": "نمایش",
-  "trackHeader.hideLane": "مخفی کردن لاین",
-  "trackHeader.lockLane": "قفل کردن لاین",
-  "trackHeader.more": "بیشتر",
-  "trackHeader.muteLane": "بی‌صدا کردن لاین",
-  "trackHeader.rowHeight": "ارتفاع ردیف",
-  "trackHeader.showLane": "نمایش لاین",
-  "trackHeader.unlockLane": "باز کردن قفل لاین",
-  "trackHeader.unmuteLane": "فعال‌کردن صدا کردن لاین",
-  "tray.addTrack": "افزودن ترک",
-  "tray.addTrackBottom": "افزودن در پایین",
-  "tray.addTrackTop": "افزودن در بالا",
-  "tray.deleteSelected": "حذف موارد انتخاب‌شده",
-  "tray.freezeMirrorRotateSelected": "فریز، آینه یا چرخش کلیپ انتخاب‌شده",
-  "tray.generateCaptions": "ساخت زیرنویس‌ها",
-  "tray.hideMeters": "پنهان کردن نمایشگرهای سطح صدا",
-  "tray.linkage": "پیوند",
-  "tray.magneticTimelineDeletingTrimming": "تایم‌لاین مغناطیسی",
-  "tray.panTool": "ابزار جابه‌جایی ({0})",
-  "tray.playerFollowsResizePlayhead": "پخش‌کننده برش را دنبال می‌کند",
-  "tray.previewAxisOptions": "گزینه‌های محور پیش‌نمایش",
-  "tray.recordVoiceover": "ضبط صداگذاری",
-  "tray.redo": "انجام مجدد ({0})",
-  "tray.showMeters": "نمایش نمایشگرهای سطح صدا",
-  "tray.snapPlayhead": "چسبیدن نشانگر پخش",
-  "tray.splitAtPlayhead": "تقسیم در نشانگر پخش ({0})",
-  "tray.splitTool": "ابزار برش ({0})",
-  "tray.stopRecording": "توقف ضبط",
-  "tray.textToSpeech": "تبدیل متن به گفتار",
-  "tray.turnOffPreviewAxis": "خاموش کردن محور پیش‌نمایش ({0})",
-  "tray.turnOnPreviewAxis": "روشن کردن محور پیش‌نمایش ({0})",
-  "tray.undo": "واگرد ({0})",
-  "tray.zoomToFit": "بزرگ‌نمایی متناسب",
-  "voice.backgroundLevel": "پس‌زمینه",
-  "voice.downloading": "در حال دانلود مدل آواز… {0}٪",
-  "voice.isolating": "در حال جداسازی صدا… {0}٪",
-  "voice.keepOnly": "فقط صدا بماند",
-  "voice.music": "موسیقی",
-  "voice.remove": "حذف صدا",
-  "voice.song": "آهنگ",
-  "voice.sound": "صدا",
-  "voice.speech": "گفتار",
-  "voice.title": "جداسازی صدا",
-  "voice.vocals": "آواز",
-  "voice.voiceLevel": "صدا",
-  "voiceover.added": "صداگذاری به خط زمانی اضافه شد",
+  "studio.stillHasNoSound": "ØªØµÙÛØ± Ø«Ø§Ø¨Øª ØµØ¯Ø§ÛÛ Ø¨Ø±Ø§Û ÙÛÙØªØ± Ú©Ø±Ø¯Ù ÙØ¯Ø§Ø±Ø¯",
+  "studio.templateNoLongerAvailable": "Ø§ÛÙ Ø§ÙÚ¯Ù Ø¯ÛÚ¯Ø± Ø¯Ø± Ø¯Ø³ØªØ±Ø³ ÙÛØ³Øª.",
+  "studio.templateSlotWrongKind": "ÙØ§ÛÙ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù Ø§Ø² ÙÙØ¹ ÙÙØ§Ø³Ø¨ Ø¨Ø±Ø§Û Ø¬Ø§Û Â«{0}Â» ÙÛØ³Øª.",
+  "studio.textToSpeech": "ØªØ¨Ø¯ÛÙ ÙØªÙ Ø¨Ù Ú¯ÙØªØ§Ø±â¦",
+  "studio.timelineNowHdr": "{0} Ø§Ú©ÙÙÙ HDR (HLG) Ø§Ø³ØªØ Ø¨Ù Ø®Ø§Ø·Ø± ÙØ®Ø³ØªÛÙ Ú©ÙÛÙ¾ HDR Ø¢Ù. Ø¯Ø± Â«ÙÛØ±Ø§ÛØ´Â» ÙÛâØªÙØ§ÙÛØ¯ Ø¢Ù Ø±Ø§ Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙÛØ¯.",
+  "studio.track": "ØªØ±Ú© {0}",
+  "studio.undo": "ÙØ§Ú¯Ø±Ø¯",
+  "studio.unreadKept": "Ø¨Ø®Ø´Û Ø§Ø² Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø±Ø§ ÙÙÛâØªÙØ§Ù Ø§ÛÙØ¬Ø§ ÙØ´Ø§Ù Ø¯Ø§Ø¯: {0}. Concat Ø¢Ù Ø±Ø§ Ø¨Ø¯ÙÙ ØªØºÛÛØ± Ø¯Ø± ÙØ§ÛÙ ÙÚ¯Ù ÙÛâØ¯Ø§Ø±Ø¯. Ø§Ú¯Ø± Ù¾Ø±ÙÚÙ Ø§Ø² ÙØ³Ø®ÙÙ Ø¬Ø¯ÛØ¯ØªØ± Concat Ø§Ø³ØªØ Ø¨Ø±Ø§Û Ø¯ÛØ¯ÙØ´ Ø¨ÙâØ±ÙØ²Ø±Ø³Ø§ÙÛ Ú©ÙÛØ¯.",
+  "studio.upgradedEffects": "Ø¨Ø±Ø®Û Ø§ÙÚ©ØªâÙØ§Û Ø§ÛÙ Ù¾Ø±ÙÚÙ Ø¨ÙâØµÙØ±Øª Ø§ÙÚ©ØªâÙØ§Û Ø¬Ø§ÛÚ¯Ø²ÛÙØ´Ø§Ù Ø¨Ø§Ø² ÙÛâØ´ÙÙØ¯: {0}. Ø¨Ø±Ø§Û ÙÚ¯ÙâØ¯Ø§Ø´ØªÙ Ø§ÛÙ ØªØºÛÛØ± Ø°Ø®ÛØ±Ù Ú©ÙÛØ¯.",
+  "studio.voiceFailed": "Ø¬Ø¯Ø§Ø³Ø§Ø²Û ØµØ¯Ø§ ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "sysinfo.aiFeatures": "ÙØ§Ø¨ÙÛØªâÙØ§Û ÙÙØ´ ÙØµÙÙØ¹Û",
+  "sysinfo.aiNeedsMacos": "Ø¯Ø± Ø¯Ø³ØªØ±Ø³ ÙÛØ³Øª: macOS {0} ÛØ§ Ø¬Ø¯ÛØ¯ØªØ± ÙØ§Ø²Ù Ø§Ø³Øª",
+  "sysinfo.application": "Ø¨Ø±ÙØ§ÙÙ",
+  "sysinfo.build": "Ø³Ø§Ø®Øª",
+  "sysinfo.engine": "ÙÙØªÙØ±",
+  "sysinfo.graphics": "Ú¯Ø±Ø§ÙÛÚ©",
+  "sysinfo.operatingSystem": "Ø³ÛØ³ØªÙâØ¹Ø§ÙÙ",
+  "sysinfo.processor": "Ù¾Ø±Ø¯Ø§Ø²ÙØ¯Ù",
+  "sysinfo.renderer": "Ø±ÙØ¯Ø±Ø±",
+  "sysinfo.toolchain": "Ø²ÙØ¬ÛØ±Ù Ø§Ø¨Ø²Ø§Ø± (Toolchain)",
+  "textPanel.background": "Ù¾Ø³âØ²ÙÛÙÙ",
+  "textPanel.backgroundColor": "Ø±ÙÚ¯ Ù¾Ø³âØ²ÙÛÙÙ",
+  "textPanel.backgroundOpacity": "Ø´ÙØ§ÙÛØª Ù¾Ø³âØ²ÙÛÙÙ",
+  "textPanel.bold": "Ù¾Ø±Ø±ÙÚ¯",
+  "textPanel.center": "ÙØ±Ú©Ø²",
+  "textPanel.content": "ÙØ­ØªÙØ§",
+  "textPanel.cornerRadius": "Ø´Ø¹Ø§Ø¹ Ú¯ÙØ´Ù",
+  "textPanel.dropShadow": "Ø³Ø§ÛÙ Ø§ÙØªØ§Ø¯Ù",
+  "textPanel.editingTitles": "Ø¯Ø± Ø­Ø§Ù ÙÛØ±Ø§ÛØ´ {0} Ø¹ÙÙØ§Ù",
+  "textPanel.font": "ÙÙÙØª",
+  "textPanel.fontNotFound": "ÙÙÙØª Ù¾ÛØ¯Ø§ ÙØ´Ø¯",
+  "textPanel.fontNotFoundTip": "Ø§ÛÙ ÙÙÙØª Ø±ÙÛ Ø§ÛÙ Ø¯Ø³ØªÚ¯Ø§Ù ÙØµØ¨ ÙÛØ³ØªØ Ù¾Ø³ Ø¹ÙÙØ§Ù Ø¨Ø§ ÙÙÙØª Ø¬Ø§ÛÚ¯Ø²ÛÙ Ú©Ø´ÛØ¯Ù ÙÛâØ´ÙØ¯. Ø¢Ù Ø±Ø§ ÙØµØ¨ Ú©ÙÛØ¯ ÛØ§ ÙÙÙØª Ø¯ÛÚ¯Ø±Û Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "textPanel.fontWeight": "ÙØ²Ù ÙÙÙØª",
+  "textPanel.horizontal": "Ø§ÙÙÛ",
+  "textPanel.importFont": "ÙØ§Ø±Ø¯ Ú©Ø±Ø¯Ù ÙÙÙâ¦",
+  "textPanel.italic": "Ø§ÛØªØ§ÙÛÚ©",
+  "textPanel.layout": "ÚÛØ¯ÙØ§Ù",
+  "textPanel.letterCase": "Ø­Ø§ÙØª Ø­Ø±ÙÙ",
+  "textPanel.lineHeight": "Ø§Ø±ØªÙØ§Ø¹ Ø®Ø·",
+  "textPanel.lockThePaddingsTogether": "ÙÙÙ Ú©Ø±Ø¯Ù Ø¯Ù Ø­Ø§Ø´ÛÙ Ø¨Ù ÙÙ",
+  "textPanel.lowercase": "Ø­Ø±ÙÙ Ú©ÙÚÚ©",
+  "textPanel.newTitlesUseThisStyle": "Ø¹ÙÙØ§ÙâÙØ§ Ù Ø²ÛØ±ÙÙÛØ³âÙØ§Û Ø¬Ø¯ÛØ¯ Ø§Ø² Ø§ÛÙ Ø³Ø¨Ú© Ø§Ø³ØªÙØ§Ø¯Ù ÙÛâÚ©ÙÙØ¯",
+  "textPanel.noFontsMatch": "ÙÛÚ ÙÙÙØªÛ Ù¾ÛØ¯Ø§ ÙØ´Ø¯",
+  "textPanel.padding": "Ø­Ø§Ø´ÛÙÙ Ø¯Ø§Ø®ÙÛ",
+  "textPanel.position": "ÙÙÙØ¹ÛØª",
+  "textPanel.regular": "ÙØ¹ÙÙÙÛ",
+  "textPanel.resetWords": "Ø¨Ø§Ø²ÙØ´Ø§ÙÛ",
+  "textPanel.searchFonts": "Ø¬Ø³ØªØ¬ÙÛ ÙÙÙØªâÙØ§",
+  "textPanel.semibold": "ÙÛÙÙâÙ¾Ø±Ø±ÙÚ¯",
+  "textPanel.sentenceCase": "Ø­Ø§ÙØª Ø¬ÙÙÙ",
+  "textPanel.softShadowUnderWords": "ÛÚ© Ø³Ø§ÛÙ ÙØ±Ù Ø²ÛØ± ÙÙØ´ØªÙâÙØ§Ø ÙÙØ§Ø³Ø¨ Ø¹ÙÙØ§ÙÙØ§ÛÛ Ú©Ù Ø±ÙÛ ÙÛØ¯Ø¦ÙÛ Ø®Ø§Ù ØºÛØ±ÙØ§Ø¨ÙâÚ©ÙØªØ±Ù ÙØ±Ø§Ø± ÙÛâÚ¯ÛØ±ÙØ¯.",
+  "textPanel.solidBoxBehindWords": "ÛÚ© Ú©Ø§Ø¯Ø± ÛÚ©Ø¯Ø³Øª Ù¾Ø´Øª ÙÙØ´ØªÙâÙØ§. Ø³Ø§ÛÙ ØªØµÙÛØ± Ø±Ø§ ÙØ±Ù ÙÛâÚ©ÙØ¯ Ø§ÙØ§ Ù¾Ø³âØ²ÙÛÙÙ Ø¢Ù Ø±Ø§ ÙÛâÙ¾ÙØ´Ø§ÙØ¯Ø ÙÙØªÛ Ø¢ÙÚÙ Ø²ÛØ± ÙØªÙ Ø§Ø³Øª Ø¢ÙâÙØ¯Ø± Ø´ÙÙØº Ø§Ø³Øª Ú©Ù ÙÙ Ø¶Ø®Ø§ÙØª Ù ÙÙ Ø®Ø· Ø¯ÙØ± Ø®ÙØ§ÙØ§ÛÛ Ú©Ø§ÙÛ ÙÙÛâØ¯ÙÙØ¯Ø Ø§Ø² Ø§ÛÙ Ú¯Ø²ÛÙÙ Ø§Ø³ØªÙØ§Ø¯Ù Ú©ÙÛØ¯.",
+  "textPanel.strikethrough": "Ø®Ø·âØ®ÙØ±Ø¯Ù",
+  "textPanel.stroke": "Ø®Ø· Ø¯ÙØ±",
+  "textPanel.style": "Ø³Ø¨Ú©",
+  "textPanel.stylingTitle": "Ø³Ø¨Ú©âØ¯ÙÛ Ø¨Ù Ú©Ù Ø¹ÙÙØ§Ù. Ø¨Ø±Ø§Û Ø³Ø¨Ú©âØ¯ÙÛ ÙÙØ· Ø¨Ù ÚÙØ¯ ÙØ§ÚÙØ Ø¢ÙâÙØ§ Ø±Ø§ Ø¯Ø± Ø¨Ø§ÙØ§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯.",
+  "textPanel.stylingWords": "Ø³Ø¨Ú©âØ¯ÙÛ Ø¨Ù ÙØ§ÚÙâÙØ§Û Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù",
+  "textPanel.textAlign": "ØªØ±Ø§Ø² ÙØªÙ",
+  "textPanel.tracking": "Ø±Ø¯ÛØ§Ø¨Û (Tracking)",
+  "textPanel.typography": "ØªØ§ÛÙ¾ÙÚ¯Ø±Ø§ÙÛ",
+  "textPanel.underline": "Ø²ÛØ±Ø®Ø·",
+  "textPanel.unlockThePaddings": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù ÙÙÙ Ø­Ø§Ø´ÛÙâÙØ§",
+  "textPanel.uppercase": "Ø­Ø±ÙÙ Ø¨Ø²Ø±Ú¯",
+  "textPanel.useForNewTitles": "Ø§Ø³ØªÙØ§Ø¯Ù Ø¨Ø±Ø§Û Ø¹ÙÙØ§ÙâÙØ§Û Ø¬Ø¯ÛØ¯",
+  "textPanel.vertical": "Ø¹ÙÙØ¯Û",
+  "textPanel.wholeTitle": "Ú©Ù Ø¹ÙÙØ§Ù",
+  "timeline.deleteTrackClips": "Ø§ÛÙ ØªØ±Ú© Ù {0} Ú©ÙÛÙ¾ Ø±ÙÛ Ø¢Ù Ø­Ø°Ù ÙÛâØ´ÙÙØ¯. ÙÛâØªÙØ§ÙÛØ¯ Ø¢Ù Ø±Ø§ Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙÛØ¯.",
+  "timeline.deleteTrackEmpty": "Ø§ÛÙ ØªØ±Ú© Ø®Ø§ÙÛ Ø­Ø°Ù ÙÛâØ´ÙØ¯. ÙÛâØªÙØ§ÙÛØ¯ Ø¢Ù Ø±Ø§ Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙÛØ¯.",
+  "timeline.deleteTrackOneClip": "Ø§ÛÙ ØªØ±Ú© Ù Ú©ÙÛÙ¾ Ø±ÙÛ Ø¢Ù Ø­Ø°Ù ÙÛâØ´ÙÙØ¯. ÙÛâØªÙØ§ÙÛØ¯ Ø¢Ù Ø±Ø§ Ø¨Ø±Ú¯Ø±Ø¯Ø§ÙÛØ¯.",
+  "timeline.deleteTrackTitle": "ØªØ±Ú© Ø­Ø°Ù Ø´ÙØ¯Ø",
+  "timelinePane.freeze": "ÙØ±ÛØ²",
+  "timelinePane.mirror": "Ø¢ÛÙÙ",
+  "timelinePane.previewVideoAndAudio": "Ù¾ÛØ´âÙÙØ§ÛØ´ ÙÛØ¯ÛÙ Ù ØµØ¯Ø§",
+  "timelinePane.previewVideoOnly": "Ù¾ÛØ´âÙÙØ§ÛØ´ ÙÙØ· ÙÛØ¯ÛÙ",
+  "timelinePane.rotate": "ÚØ±Ø®Ø´",
+  "titleBar.edit": "ÙÛØ±Ø§ÛØ´",
+  "titleBar.file": "ÙØ§ÛÙ",
+  "titleBar.view": "ÙÙØ§ÛØ´",
+  "trackHeader.hideLane": "ÙØ®ÙÛ Ú©Ø±Ø¯Ù ÙØ§ÛÙ",
+  "trackHeader.lockLane": "ÙÙÙ Ú©Ø±Ø¯Ù ÙØ§ÛÙ",
+  "trackHeader.more": "Ø¨ÛØ´ØªØ±",
+  "trackHeader.muteLane": "Ø¨ÛâØµØ¯Ø§ Ú©Ø±Ø¯Ù ÙØ§ÛÙ",
+  "trackHeader.rowHeight": "Ø§Ø±ØªÙØ§Ø¹ Ø±Ø¯ÛÙ",
+  "trackHeader.showLane": "ÙÙØ§ÛØ´ ÙØ§ÛÙ",
+  "trackHeader.unlockLane": "Ø¨Ø§Ø² Ú©Ø±Ø¯Ù ÙÙÙ ÙØ§ÛÙ",
+  "trackHeader.unmuteLane": "ÙØ¹Ø§ÙâÚ©Ø±Ø¯Ù ØµØ¯Ø§ Ú©Ø±Ø¯Ù ÙØ§ÛÙ",
+  "tray.addTrack": "Ø§ÙØ²ÙØ¯Ù ØªØ±Ú©",
+  "tray.addTrackBottom": "Ø§ÙØ²ÙØ¯Ù Ø¯Ø± Ù¾Ø§ÛÛÙ",
+  "tray.addTrackTop": "Ø§ÙØ²ÙØ¯Ù Ø¯Ø± Ø¨Ø§ÙØ§",
+  "tray.deleteSelected": "Ø­Ø°Ù ÙÙØ§Ø±Ø¯ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù",
+  "tray.freezeMirrorRotateSelected": "ÙØ±ÛØ²Ø Ø¢ÛÙÙ ÛØ§ ÚØ±Ø®Ø´ Ú©ÙÛÙ¾ Ø§ÙØªØ®Ø§Ø¨âØ´Ø¯Ù",
+  "tray.generateCaptions": "Ø³Ø§Ø®Øª Ø²ÛØ±ÙÙÛØ³âÙØ§",
+  "tray.hideMeters": "Ù¾ÙÙØ§Ù Ú©Ø±Ø¯Ù ÙÙØ§ÛØ´Ú¯Ø±ÙØ§Û Ø³Ø·Ø­ ØµØ¯Ø§",
+  "tray.linkage": "Ù¾ÛÙÙØ¯",
+  "tray.magneticTimelineDeletingTrimming": "ØªØ§ÛÙâÙØ§ÛÙ ÙØºÙØ§Ø·ÛØ³Û",
+  "tray.panTool": "Ø§Ø¨Ø²Ø§Ø± Ø¬Ø§Ø¨ÙâØ¬Ø§ÛÛ ({0})",
+  "tray.playerFollowsResizePlayhead": "Ù¾Ø®Ø´âÚ©ÙÙØ¯Ù Ø¨Ø±Ø´ Ø±Ø§ Ø¯ÙØ¨Ø§Ù ÙÛâÚ©ÙØ¯",
+  "tray.previewAxisOptions": "Ú¯Ø²ÛÙÙâÙØ§Û ÙØ­ÙØ± Ù¾ÛØ´âÙÙØ§ÛØ´",
+  "tray.recordVoiceover": "Ø¶Ø¨Ø· ØµØ¯Ø§Ú¯Ø°Ø§Ø±Û",
+  "tray.redo": "Ø§ÙØ¬Ø§Ù ÙØ¬Ø¯Ø¯ ({0})",
+  "tray.showMeters": "ÙÙØ§ÛØ´ ÙÙØ§ÛØ´Ú¯Ø±ÙØ§Û Ø³Ø·Ø­ ØµØ¯Ø§",
+  "tray.snapPlayhead": "ÚØ³Ø¨ÛØ¯Ù ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´",
+  "tray.splitAtPlayhead": "ØªÙØ³ÛÙ Ø¯Ø± ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ ({0})",
+  "tray.splitTool": "Ø§Ø¨Ø²Ø§Ø± Ø¨Ø±Ø´ ({0})",
+  "tray.stopRecording": "ØªÙÙÙ Ø¶Ø¨Ø·",
+  "tray.textToSpeech": "ØªØ¨Ø¯ÛÙ ÙØªÙ Ø¨Ù Ú¯ÙØªØ§Ø±",
+  "tray.turnOffPreviewAxis": "Ø®Ø§ÙÙØ´ Ú©Ø±Ø¯Ù ÙØ­ÙØ± Ù¾ÛØ´âÙÙØ§ÛØ´ ({0})",
+  "tray.turnOnPreviewAxis": "Ø±ÙØ´Ù Ú©Ø±Ø¯Ù ÙØ­ÙØ± Ù¾ÛØ´âÙÙØ§ÛØ´ ({0})",
+  "tray.undo": "ÙØ§Ú¯Ø±Ø¯ ({0})",
+  "tray.zoomToFit": "Ø¨Ø²Ø±Ú¯âÙÙØ§ÛÛ ÙØªÙØ§Ø³Ø¨",
+  "voice.backgroundLevel": "Ù¾Ø³âØ²ÙÛÙÙ",
+  "voice.downloading": "Ø¯Ø± Ø­Ø§Ù Ø¯Ø§ÙÙÙØ¯ ÙØ¯Ù Ø¢ÙØ§Ø²â¦ {0}Ùª",
+  "voice.isolating": "Ø¯Ø± Ø­Ø§Ù Ø¬Ø¯Ø§Ø³Ø§Ø²Û ØµØ¯Ø§â¦ {0}Ùª",
+  "voice.keepOnly": "ÙÙØ· ØµØ¯Ø§ Ø¨ÙØ§ÙØ¯",
+  "voice.music": "ÙÙØ³ÛÙÛ",
+  "voice.remove": "Ø­Ø°Ù ØµØ¯Ø§",
+  "voice.song": "Ø¢ÙÙÚ¯",
+  "voice.sound": "ØµØ¯Ø§",
+  "voice.speech": "Ú¯ÙØªØ§Ø±",
+  "voice.title": "Ø¬Ø¯Ø§Ø³Ø§Ø²Û ØµØ¯Ø§",
+  "voice.vocals": "Ø¢ÙØ§Ø²",
+  "voice.voiceLevel": "ØµØ¯Ø§",
+  "voiceover.added": "ØµØ¯Ø§Ú¯Ø°Ø§Ø±Û Ø¨Ù Ø®Ø· Ø²ÙØ§ÙÛ Ø§Ø¶Ø§ÙÙ Ø´Ø¯",
   "voiceover.clip": "CLIP",
-  "voiceover.clipping": "اشباع: بهرهٔ ورودی را کم کنید",
-  "voiceover.close": "بستن",
-  "voiceover.closeKeeps": "توقف، نگه‌داشتن برداشت و بستن",
-  "voiceover.countIn": "شمارش معکوس 3 ثانیه",
-  "voiceover.failed": "ضبط ممکن نشد: {0}",
-  "voiceover.fast": "سریع",
-  "voiceover.inputGain": "بهرهٔ ورودی",
-  "voiceover.muteTimeline": "بی‌صدا کردن خط زمانی هنگام ضبط",
-  "voiceover.noMicrophone": "میکروفونی نیست",
-  "voiceover.opening": "در حال باز کردن میکروفون…",
-  "voiceover.pause": "مکث",
-  "voiceover.paused": "متوقف",
-  "voiceover.playheadHeld": "نشانگر پخش با برداشت می‌ماند. برای جابه‌جا کردنش، برداشت را متوقف کنید.",
-  "voiceover.putBackMany": "{0} صداگذاری که هنگام آخرین بسته شدن این پروژه هنوز در حال ضبط بودند، به رسانه برگشتند.",
-  "voiceover.putBackOne": "صداگذاری‌ای که هنگام آخرین بسته شدن این پروژه هنوز در حال ضبط بود، به رسانه برگشت.",
-  "voiceover.record": "ضبط",
-  "voiceover.recording": "در حال ضبط",
-  "voiceover.resume": "ادامه",
-  "voiceover.retake": "ضبط دوباره",
-  "voiceover.scriptPlaceholder": "آنچه را می‌خوانید تایپ یا جای‌گذاری کنید. متن هنگام ضبط پیمایش می‌شود.",
-  "voiceover.silent": "فقط سکوت به Concat می‌رسد. اگر سیستم میکروفون را از آن دریغ می‌کند، در تنظیمات سیستم در بخش «حریم خصوصی و امنیت › میکروفون» به Concat اجازه دهید.",
-  "voiceover.slow": "آهسته",
-  "voiceover.steady": "یکنواخت",
-  "voiceover.stop": "توقف",
-  "voiceover.teleprompter": "تله‌پرامپتر",
-  "voiceover.title": "صداگذاری",
-  "voiceover.tryAgain": "تلاش دوباره",
-  "voices.builtIn": "صداهای داخلی",
+  "voiceover.clipping": "Ø§Ø´Ø¨Ø§Ø¹: Ø¨ÙØ±ÙÙ ÙØ±ÙØ¯Û Ø±Ø§ Ú©Ù Ú©ÙÛØ¯",
+  "voiceover.close": "Ø¨Ø³ØªÙ",
+  "voiceover.closeKeeps": "ØªÙÙÙØ ÙÚ¯ÙâØ¯Ø§Ø´ØªÙ Ø¨Ø±Ø¯Ø§Ø´Øª Ù Ø¨Ø³ØªÙ",
+  "voiceover.countIn": "Ø´ÙØ§Ø±Ø´ ÙØ¹Ú©ÙØ³ 3 Ø«Ø§ÙÛÙ",
+  "voiceover.failed": "Ø¶Ø¨Ø· ÙÙÚ©Ù ÙØ´Ø¯: {0}",
+  "voiceover.fast": "Ø³Ø±ÛØ¹",
+  "voiceover.inputGain": "Ø¨ÙØ±ÙÙ ÙØ±ÙØ¯Û",
+  "voiceover.muteTimeline": "Ø¨ÛâØµØ¯Ø§ Ú©Ø±Ø¯Ù Ø®Ø· Ø²ÙØ§ÙÛ ÙÙÚ¯Ø§Ù Ø¶Ø¨Ø·",
+  "voiceover.noMicrophone": "ÙÛÚ©Ø±ÙÙÙÙÛ ÙÛØ³Øª",
+  "voiceover.opening": "Ø¯Ø± Ø­Ø§Ù Ø¨Ø§Ø² Ú©Ø±Ø¯Ù ÙÛÚ©Ø±ÙÙÙÙâ¦",
+  "voiceover.pause": "ÙÚ©Ø«",
+  "voiceover.paused": "ÙØªÙÙÙ",
+  "voiceover.playheadHeld": "ÙØ´Ø§ÙÚ¯Ø± Ù¾Ø®Ø´ Ø¨Ø§ Ø¨Ø±Ø¯Ø§Ø´Øª ÙÛâÙØ§ÙØ¯. Ø¨Ø±Ø§Û Ø¬Ø§Ø¨ÙâØ¬Ø§ Ú©Ø±Ø¯ÙØ´Ø Ø¨Ø±Ø¯Ø§Ø´Øª Ø±Ø§ ÙØªÙÙÙ Ú©ÙÛØ¯.",
+  "voiceover.putBackMany": "{0} ØµØ¯Ø§Ú¯Ø°Ø§Ø±Û Ú©Ù ÙÙÚ¯Ø§Ù Ø¢Ø®Ø±ÛÙ Ø¨Ø³ØªÙ Ø´Ø¯Ù Ø§ÛÙ Ù¾Ø±ÙÚÙ ÙÙÙØ² Ø¯Ø± Ø­Ø§Ù Ø¶Ø¨Ø· Ø¨ÙØ¯ÙØ¯Ø Ø¨Ù Ø±Ø³Ø§ÙÙ Ø¨Ø±Ú¯Ø´ØªÙØ¯.",
+  "voiceover.putBackOne": "ØµØ¯Ø§Ú¯Ø°Ø§Ø±ÛâØ§Û Ú©Ù ÙÙÚ¯Ø§Ù Ø¢Ø®Ø±ÛÙ Ø¨Ø³ØªÙ Ø´Ø¯Ù Ø§ÛÙ Ù¾Ø±ÙÚÙ ÙÙÙØ² Ø¯Ø± Ø­Ø§Ù Ø¶Ø¨Ø· Ø¨ÙØ¯Ø Ø¨Ù Ø±Ø³Ø§ÙÙ Ø¨Ø±Ú¯Ø´Øª.",
+  "voiceover.record": "Ø¶Ø¨Ø·",
+  "voiceover.recording": "Ø¯Ø± Ø­Ø§Ù Ø¶Ø¨Ø·",
+  "voiceover.resume": "Ø§Ø¯Ø§ÙÙ",
+  "voiceover.retake": "Ø¶Ø¨Ø· Ø¯ÙØ¨Ø§Ø±Ù",
+  "voiceover.scriptPlaceholder": "Ø¢ÙÚÙ Ø±Ø§ ÙÛâØ®ÙØ§ÙÛØ¯ ØªØ§ÛÙ¾ ÛØ§ Ø¬Ø§ÛâÚ¯Ø°Ø§Ø±Û Ú©ÙÛØ¯. ÙØªÙ ÙÙÚ¯Ø§Ù Ø¶Ø¨Ø· Ù¾ÛÙØ§ÛØ´ ÙÛâØ´ÙØ¯.",
+  "voiceover.silent": "ÙÙØ· Ø³Ú©ÙØª Ø¨Ù Concat ÙÛâØ±Ø³Ø¯. Ø§Ú¯Ø± Ø³ÛØ³ØªÙ ÙÛÚ©Ø±ÙÙÙÙ Ø±Ø§ Ø§Ø² Ø¢Ù Ø¯Ø±ÛØº ÙÛâÚ©ÙØ¯Ø Ø¯Ø± ØªÙØ¸ÛÙØ§Øª Ø³ÛØ³ØªÙ Ø¯Ø± Ø¨Ø®Ø´ Â«Ø­Ø±ÛÙ Ø®ØµÙØµÛ Ù Ø§ÙÙÛØª âº ÙÛÚ©Ø±ÙÙÙÙÂ» Ø¨Ù Concat Ø§Ø¬Ø§Ø²Ù Ø¯ÙÛØ¯.",
+  "voiceover.slow": "Ø¢ÙØ³ØªÙ",
+  "voiceover.steady": "ÛÚ©ÙÙØ§Ø®Øª",
+  "voiceover.stop": "ØªÙÙÙ",
+  "voiceover.teleprompter": "ØªÙÙâÙ¾Ø±Ø§ÙÙ¾ØªØ±",
+  "voiceover.title": "ØµØ¯Ø§Ú¯Ø°Ø§Ø±Û",
+  "voiceover.tryAgain": "ØªÙØ§Ø´ Ø¯ÙØ¨Ø§Ø±Ù",
+  "voices.builtIn": "ØµØ¯Ø§ÙØ§Û Ø¯Ø§Ø®ÙÛ",
   "voices.description": "Description",
-  "voices.descriptionPlaceholder": "Optional · a line about this voice",
-  "voices.hint": "روی یک صدا کلیک کنید تا در تبدیل متن به گفتار با آن بنویسید.",
+  "voices.descriptionPlaceholder": "Optional Â· a line about this voice",
+  "voices.hint": "Ø±ÙÛ ÛÚ© ØµØ¯Ø§ Ú©ÙÛÚ© Ú©ÙÛØ¯ ØªØ§ Ø¯Ø± ØªØ¨Ø¯ÛÙ ÙØªÙ Ø¨Ù Ú¯ÙØªØ§Ø± Ø¨Ø§ Ø¢Ù Ø¨ÙÙÛØ³ÛØ¯.",
   "voices.importVoice": "Import voice",
   "voices.keptHint": "The 12 seconds from here are kept as the voice, on this device. Nothing is uploaded.",
-  "voices.listening": "Listening for where the voice is…",
+  "voices.listening": "Listening for where the voice isâ¦",
   "voices.newVoice": "New voice",
-  "voices.noModel": "برای شنیدن صداهای داخلی، یک مدل صدا را از تنظیمات › گفتار دانلود کنید.",
-  "voices.noneSavedYet": "هنوز صدایی از خودتان ندارید. در تبدیل متن به گفتار، استفاده از صدای نمونه را روشن کنید، یک ضبط را انتخاب کنید و با یک نام ذخیره‌اش کنید. روی همین دستگاه می‌ماند.",
+  "voices.noModel": "Ø¨Ø±Ø§Û Ø´ÙÛØ¯Ù ØµØ¯Ø§ÙØ§Û Ø¯Ø§Ø®ÙÛØ ÛÚ© ÙØ¯Ù ØµØ¯Ø§ Ø±Ø§ Ø§Ø² ØªÙØ¸ÛÙØ§Øª âº Ú¯ÙØªØ§Ø± Ø¯Ø§ÙÙÙØ¯ Ú©ÙÛØ¯.",
+  "voices.noneSavedYet": "ÙÙÙØ² ØµØ¯Ø§ÛÛ Ø§Ø² Ø®ÙØ¯ØªØ§Ù ÙØ¯Ø§Ø±ÛØ¯. Ø¯Ø± ØªØ¨Ø¯ÛÙ ÙØªÙ Ø¨Ù Ú¯ÙØªØ§Ø±Ø Ø§Ø³ØªÙØ§Ø¯Ù Ø§Ø² ØµØ¯Ø§Û ÙÙÙÙÙ Ø±Ø§ Ø±ÙØ´Ù Ú©ÙÛØ¯Ø ÛÚ© Ø¶Ø¨Ø· Ø±Ø§ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯ Ù Ø¨Ø§ ÛÚ© ÙØ§Ù Ø°Ø®ÛØ±ÙâØ§Ø´ Ú©ÙÛØ¯. Ø±ÙÛ ÙÙÛÙ Ø¯Ø³ØªÚ¯Ø§Ù ÙÛâÙØ§ÙØ¯.",
   "voices.picture": "Picture",
   "voices.recordings": "Recordings",
-  "voices.removed": "صدای {0} حذف شد",
-  "voices.saved": "صدای {0} ذخیره شد. در فهرست صداهای هر پروژه هست.",
-  "voices.styleChipmunk": "سنجاب",
-  "voices.styleGiant": "غول",
-  "voices.styleMegaphone": "بلندگو",
-  "voices.styleRadio": "رادیو",
-  "voices.styleRobot": "ربات",
-  "voices.styleTelephone": "تلفن",
-  "voices.styles": "سبک‌ها",
-  "voices.stylesHint": "سبک، صدایی با افکت است. یکی را برای نوشتن انتخاب کنید: افکت‌ها روی کلیپ گفتار می‌نشینند و آنجا قابل تغییرند.",
-  "voices.voices": "صداهای گوینده",
-  "voices.yours": "صداهای شما"
+  "voices.removed": "ØµØ¯Ø§Û {0} Ø­Ø°Ù Ø´Ø¯",
+  "voices.saved": "ØµØ¯Ø§Û {0} Ø°Ø®ÛØ±Ù Ø´Ø¯. Ø¯Ø± ÙÙØ±Ø³Øª ØµØ¯Ø§ÙØ§Û ÙØ± Ù¾Ø±ÙÚÙ ÙØ³Øª.",
+  "voices.styleChipmunk": "Ø³ÙØ¬Ø§Ø¨",
+  "voices.styleGiant": "ØºÙÙ",
+  "voices.styleMegaphone": "Ø¨ÙÙØ¯Ú¯Ù",
+  "voices.styleRadio": "Ø±Ø§Ø¯ÛÙ",
+  "voices.styleRobot": "Ø±Ø¨Ø§Øª",
+  "voices.styleTelephone": "ØªÙÙÙ",
+  "voices.styles": "Ø³Ø¨Ú©âÙØ§",
+  "voices.stylesHint": "Ø³Ø¨Ú©Ø ØµØ¯Ø§ÛÛ Ø¨Ø§ Ø§ÙÚ©Øª Ø§Ø³Øª. ÛÚ©Û Ø±Ø§ Ø¨Ø±Ø§Û ÙÙØ´ØªÙ Ø§ÙØªØ®Ø§Ø¨ Ú©ÙÛØ¯: Ø§ÙÚ©ØªâÙØ§ Ø±ÙÛ Ú©ÙÛÙ¾ Ú¯ÙØªØ§Ø± ÙÛâÙØ´ÛÙÙØ¯ Ù Ø¢ÙØ¬Ø§ ÙØ§Ø¨Ù ØªØºÛÛØ±ÙØ¯.",
+  "voices.voices": "ØµØ¯Ø§ÙØ§Û Ú¯ÙÛÙØ¯Ù",
+  "voices.yours": "ØµØ¯Ø§ÙØ§Û Ø´ÙØ§"
 }
