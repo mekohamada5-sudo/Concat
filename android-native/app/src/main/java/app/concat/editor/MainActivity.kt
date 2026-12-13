@@ -45,7 +45,6 @@ class MainActivity : ComponentActivity() {
         // For a run driven over adb: --es screen settings, which is how the
         // smoke test photographs the AI link.
         val openingScreen = intent.getStringExtra("screen")
-        val failure = concat.engineFailure        android.util.Log.i("concat", "smoke-probe: failure=${failure != null} smoke=${BuildConfig.SMOKE} screen=${openingScreen}")
 
         if (failure != null) {
             setContent { ConcatTheme { EngineFailedScreen(failure) } }
