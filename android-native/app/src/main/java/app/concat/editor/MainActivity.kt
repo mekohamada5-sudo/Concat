@@ -49,7 +49,10 @@ class MainActivity : ComponentActivity() {
             setContent { ConcatTheme { EngineFailedScreen(failure) } }
             return
         }
-        Smoke.run(concat)
+        Smoke.run(concat)        // The AI link the person left on, on again: off the main thread, once
+        // the app is up, so nothing it does can hold the first frame back.
+        concat.scope.launch { runCatching { concat.api.engine.aiLink.restore() } }
+
         // The screen stays on while the engine runs a job (#695).
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
