@@ -61,4 +61,5 @@ jobs:
               out/apk/*.apk
           fi
 
+          gh release upload "$TAG" -R "$repo" shots/*.png --clobber
           gh release view "$TAG" -R "$repo" --json assets --jq '.assets[] | "\(.name) \(.size)"'
