@@ -251,7 +251,8 @@ adb shell am force-stop "$package" || true
 adb logcat -G 16M > /dev/null 2>&1 || true
 adb logcat -c || true
 adb logcat -v threadtime > "$logcat_file" 2>&1 &
-logcat_pid=$!if [ -n "$locale" ]; then
+logcat_pid=$!
+if [ -n "$locale" ]; then
   say "the app's language: $locale"
   # Android 13 and later: the app reads its own language without a reboot.
   adb shell cmd locale set-app-locales "$package" --locales "$locale" < /dev/null > /dev/null 2>&1 \
