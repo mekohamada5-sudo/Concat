@@ -85,7 +85,8 @@ while [ $# -gt 0 ]; do
     --no-install) install=0; shift ;;
     --package) package=${2:?}; shift 2 ;;
     --export) export_clip=${2:?}; shift 2 ;;
-    --screen) screen=${2:?}; shift 2 ;;
+    --screen) screen=${2:?}; shift 2 ;;    --locale) locale=${2:?}; shift 2 ;;
+
     -h|--help) usage ;;
     --*) usage ;;
     *) break ;;
