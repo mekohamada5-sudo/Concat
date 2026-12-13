@@ -1,0 +1,57 @@
+name: Publish smoke shots
+
+# Publishes the screenshots the emulator smokes leave behind, so they can be
+# looked at without signing in to GitHub. Started by hand from the Actions tab;
+# it builds nothing itself.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: The "Build for phones" run to take the screenshots from
+        required: true
+        default: "49037936225"
+      tag:
+        description: The release to put them on (created if it is missing)
+        required: true
+        default: "smoke-shots"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  shots:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: smoke-android-*
+          path: out
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: What was downloaded
+        run: find out -type f -printf '%p %s bytes\n' | sort | head -80
+      - name: Publish the screenshots
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          RUN: ${{ inputs.run_id }}
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          mkdir -p shots
+          shopt -s globstar nullglob
+          # Each artifact is unpacked into its own folder, and the folder path
+          # becomes the asset name: two runs both write screen.png, and the
+          # second must not replace the first.
+          for f in out/**/*.png; do
+            [ -f "$f" ] || continue
+            cp "$f" "shots/$(echo "$f" | sed 's#^out/##; s#/#-#g')"
+          done
+          ls -l shots
+          if ! gh release view "$TAG" -R "$repo" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$repo" --title "Smoke screenshots" \
+              --notes "Screenshots the emulator smokes of run $RUN left behind."
+          fi
+          gh release upload "$TAG" -R "$repo" shots/*.png --clobber
+          gh release view "$TAG" -R "$repo" --json assets --jq '.assets[] | "\(.name) \(.size)"'

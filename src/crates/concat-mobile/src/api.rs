@@ -34,6 +34,7 @@ pub trait ApiEvents: Send + Sync {
 /// The phone's own text-to-speech, as the app hands it over: the read-aloud
 /// "Phone voice". The engine calls [`PhoneVoice::say`] on a worker thread,
 /// once per piece of the text, and joins the files.
+
 #[uniffi::export(callback_interface)]
 pub trait PhoneVoice: Send + Sync {
     /// Says `text` into a WAV at `path`, at `rate` times the voice's own
@@ -727,5 +728,13 @@ mod tests {
         };
         assert_eq!(ended["event"], "export.done", "{ended}");
         assert!(std::fs::metadata(&output).is_ok_and(|file| file.len() > 0));
+    }
+}
+
+impl EditorApi {
+    /// The API this holds, for the AI link: the same one the screen edits
+    /// through, so an AI's call lands in the project that is open.
+    pub(crate) fn shared(&self) -> Arc<Mutex<Api>> {
+        Arc::clone(&self.api)
     }
 }

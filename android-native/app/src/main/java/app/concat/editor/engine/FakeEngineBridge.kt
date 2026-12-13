@@ -32,6 +32,8 @@ import org.json.JSONObject
  */
 class FakeEngineBridge(context: Context) : EngineBridge {
     override val isFake = true
+    override val aiLink: AiLinkBridge = NoAiLink(context)
+
 
     private val _events = MutableSharedFlow<String>(extraBufferCapacity = 256, onBufferOverflow = BufferOverflow.DROP_OLDEST)
     override val events: SharedFlow<String> = _events

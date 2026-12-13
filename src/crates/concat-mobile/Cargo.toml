@@ -21,6 +21,8 @@ concat-doc.workspace = true
 concat-export.workspace = true
 concat-media.workspace = true
 concat-speech.workspace = true
+concat-relay.workspace = true
+
 uniffi = "=0.32.2"
 thiserror.workspace = true
 log = "0.4"

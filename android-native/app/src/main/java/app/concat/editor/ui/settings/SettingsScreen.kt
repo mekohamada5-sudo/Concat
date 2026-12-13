@@ -67,7 +67,9 @@ import kotlinx.coroutines.launch
 
 class SettingsViewModel(application: Application) : AndroidViewModel(application) {
     private val app = application.concat
-    val models = app.models
+    val models = app.models    /** The AI link, as the whole app holds it. */
+    val link = app.api.engine.aiLink
+
     val fake get() = app.api.engine.isFake
     private val _version = MutableStateFlow<VersionInfo?>(null)
     val version: StateFlow<VersionInfo?> = _version
@@ -109,6 +111,9 @@ fun SettingsScreen(onBack: () -> Unit, model: SettingsViewModel = viewModel()) {
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             item { Heading(stringResource(R.string.settings_language)) }
+            item { Heading(stringResource(R.string.aiLink_heading)) }
+            item { AiLinkSection(model.link) }
+
             item { LanguageRow() }
             item { Heading(stringResource(R.string.phoneSettings_captionsModels)) }
             items(models.info.transcribers, key = { "t-${it.id}" }) { info ->

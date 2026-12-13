@@ -32,6 +32,9 @@ interface EngineBridge {
 
     /** The picture and sound of an open project. */
     fun preview(projectPath: String): PreviewBridge
+    /** The AI link: the socket an AI reaches the editor's API through. */
+    val aiLink: AiLinkBridge
+
 }
 
 /** One project's picture and sound. */

@@ -4,7 +4,7 @@
 # the phone build ever runs what it packages.
 #
 #   smoke-android.sh [--out DIR] [--wait SECS] [--ready REGEX] [--no-install]
-#                    [--package NAME] [--export CLIP] APK
+#                    [--package NAME] [--export CLIP] [--screen NAME] APK
 #
 # On whatever device adb talks to (ANDROID_SERIAL picks one of several):
 # waits for it to finish booting; checks the device can run one of the
@@ -69,10 +69,13 @@ ready=""
 install=1
 package=app.concat.editor
 export_clip=""
+screen=""
 wait_given=""
+locale=""
+
 
 usage() {
-  echo "usage: $0 [--out DIR] [--wait SECS] [--ready REGEX] [--no-install] [--package NAME] [--export CLIP] APK" >&2
+  echo "usage: $0 [--out DIR] [--wait SECS] [--ready REGEX] [--no-install] [--package NAME] [--export CLIP] [--screen NAME] APK" >&2
   exit 2
 }
 
@@ -84,6 +87,9 @@ while [ $# -gt 0 ]; do
     --no-install) install=0; shift ;;
     --package) package=${2:?}; shift 2 ;;
     --export) export_clip=${2:?}; shift 2 ;;
+    --screen) screen=${2:?}; shift 2 ;;
+    --locale) locale=${2:?}; shift 2 ;;
+
     -h|--help) usage ;;
     --*) usage ;;
     *) break ;;
@@ -248,7 +254,14 @@ adb logcat -G 16M > /dev/null 2>&1 || true
 adb logcat -c || true
 adb logcat -v threadtime > "$logcat_file" 2>&1 &
 logcat_pid=$!
-started=$(limit 180 adb shell am start -W -n "$activity" 2>&1 | tr -d '\r') \
+if [ -n "$locale" ]; then
+  say "the app's language: $locale"
+  # Android 13 and later: the app reads its own language without a reboot.
+  adb shell cmd locale set-app-locales "$package" --locales "$locale" < /dev/null > /dev/null 2>&1 \
+    || note "the device would not take $locale for $package"
+fi
+
+started=$(limit 180 adb shell am start -W -n "$activity" ${screen:+--es screen "$screen"} 2>&1 | tr -d '\r') \
   || fail "am start did not return within 180s"
 printf '%s\n' "$started"
 grep -q '^Status: ok' <<< "$started" || fail "am start did not report the launch as ok"

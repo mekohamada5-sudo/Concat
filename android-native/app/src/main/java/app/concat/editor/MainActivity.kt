@@ -41,12 +41,18 @@ class MainActivity : ComponentActivity() {
         // For a run driven over adb: --es open <project folder> [--es tool captions|speech]
         val opening = intent.getStringExtra("open")
         val openingTool = intent.getStringExtra("tool")
+        // For a run driven over adb: --es screen settings, which is how the
+        // smoke test photographs the AI link.
+        val openingScreen = intent.getStringExtra("screen")
         val failure = concat.engineFailure
         if (failure != null) {
             setContent { ConcatTheme { EngineFailedScreen(failure) } }
             return
         }
-        Smoke.run(concat)
+        Smoke.run(concat)        // The AI link the person left on, on again: off the main thread, once
+        // the app is up, so nothing it does can hold the first frame back.
+        concat.scope.launch { runCatching { concat.api.engine.aiLink.restore() } }
+
         // The screen stays on while the engine runs a job (#695).
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
@@ -65,7 +71,7 @@ class MainActivity : ComponentActivity() {
                 var tool by rememberSaveable { mutableStateOf(openingTool) }
                 // A new editor each time a project opens, even the same one again.
                 var session by rememberSaveable { mutableIntStateOf(0) }
-                var settings by rememberSaveable { mutableStateOf(false) }
+                var settings by rememberSaveable { mutableStateOf(openingScreen == "settings") }
                 val path = open
                 if (path == null && settings) {
                     SettingsScreen(onBack = { settings = false })
